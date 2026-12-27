@@ -9,7 +9,8 @@ A practice project that follows business loan money after approval. It compares 
 ## Status
 | Step | Status |
 |---|---|
-| Problem and causes | Mostly done |
+| Problem | Done for practice; not confirmed by a real bank |
+| Causes | Draft; evidence queries come next |
 | Solution and first architecture | First version |
 | Practice loans | 120 open loans with known answers |
 | Working tool | **Not built yet** |
@@ -28,11 +29,12 @@ A bill shows 9 weighing machines for Rs 1,84,500. A visit finds 3. So Rs 61,500 
 ## What is here
 | Folder | What it holds |
 |---|---|
+| `fde/` | The project step by step: status, problem definition, data queries and results |
 | `docs/` | Problems, causes, solution, agreement, data list and architecture |
 | `test_loans/` | Practice loans, the program that makes them and the checker |
 | `experiments/` | Small early tests, with their limits written down |
 
-Good places to start: [problems and solutions](docs/14_problems_and_solutions.md), [solution](docs/12_solution_before_tools.md), [architecture](docs/20_bank_architecture.md).
+Good places to start: [the problem](fde/01_problem_definition.md), [problems and solutions](docs/14_problems_and_solutions.md), [solution](docs/12_solution_before_tools.md), [architecture](docs/20_bank_architecture.md).
 
 Some documents mention files by number (such as file 13) that are background notes and are not in this repository.
 
@@ -40,6 +42,7 @@ Some documents mention files by number (such as file 13) that are background not
 Needs Python 3; nothing else to install.
 
 ```
+python fde/run_queries.py
 cd test_loans
 python check_test_loans.py open
 cd ..
