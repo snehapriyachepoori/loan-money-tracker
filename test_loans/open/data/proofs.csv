@@ -1,0 +1,765 @@
+﻿proof_id,loan_id,kind,proof_date,given_by,seller_name,item,quantity,amount,serial_numbers,what_was_seen
+F00001,L8085,bill,2026-02-09,seller,Royal Coral Supplies,Cooling unit,1,223500,CO159292,
+F00002,L8085,delivery note,2026-05-08,seller,Royal Coral Supplies,Cooling unit,1,,CO159292,
+F00003,L8085,visit,2026-05-20,outside checker,,Cooling unit,1,,CO159292,in place and working
+F00004,L8085,bill,2026-02-05,seller,River Eagle Supplies,Moulding machine,1,1734000,MO382240,
+F00005,L8085,delivery note,2026-04-22,seller,River Eagle Supplies,Moulding machine,1,,MO382240,
+F00006,L8085,photo,2026-04-25,borrower,,Moulding machine,1,,MO382240,in place and working
+F00007,L8085,bill,2026-02-11,seller,Prime Hill Supplies,Air compressor,2,292000,AI549192;AI622471,
+F00008,L8085,delivery note,2026-03-20,seller,Prime Hill Supplies,Air compressor,2,,AI549192;AI622471,
+F00009,L8085,visit,2026-03-31,outside checker,,Air compressor,2,,AI549192;AI622471,in place and working
+F00010,L9381,bill,2026-02-10,seller,Silver Hill Traders,Wood cutting machine,2,412000,WO289139;WO102679,
+F00011,L9381,delivery note,2026-04-23,seller,Silver Hill Traders,Wood cutting machine,2,,WO289139;WO102679,
+F00012,L9381,visit,2026-04-25,bank visitor,,Wood cutting machine,2,,WO289139;WO102679,in place and working
+F00013,L9381,bill,2026-02-17,seller,Prime Maple Works,Edge machine,1,238500,ED800202,
+F00014,L9381,delivery note,2026-04-08,seller,Prime Maple Works,Edge machine,1,,ED800202,
+F00015,L9381,photo,2026-04-19,borrower,,Edge machine,1,,ED800202,in place and working
+F00016,L9381,bill,2026-02-03,seller,Lotus Pearl Machines,Paint booth,1,393000,PA760404,
+F00017,L9381,delivery note,2026-04-01,seller,Lotus Pearl Machines,Paint booth,1,,PA760404,
+F00018,L9381,visit,2026-04-06,bank visitor,,Paint booth,1,,PA760404,in place and working
+F00019,L5159,bill,2026-02-01,seller,Eagle Sun Machines,Fabric cutter,2,224000,FA314104;FA476095,
+F00020,L5159,delivery note,2026-04-11,seller,Eagle Sun Machines,Fabric cutter,2,,FA314104;FA476095,
+F00021,L5159,visit,2026-04-15,outside checker,,Fabric cutter,2,,FA314104;FA476095,in place and working
+F00022,L5159,bill,2026-02-12,seller,Sun Green Tools,Button machine,4,306000,BU936946;BU964978;BU198140;BU717623,
+F00023,L5159,delivery note,2026-02-20,seller,Sun Green Tools,Button machine,4,,BU936946;BU964978;BU198140;BU717623,
+F00024,L5159,photo,2026-02-23,borrower,,Button machine,4,,BU936946;BU964978;BU198140;BU717623,in place and working
+F00025,L5159,bill,2026-01-28,seller,Star Coral Machines,Sewing machine,16,616000,SE170114;SE411448;SE579410;SE539271;SE761546;SE275905;SE741101;SE179845;SE919732;SE734789;SE646236;SE644558;SE219778;SE375745;SE200686;SE266834,
+F00026,L5159,delivery note,2026-03-12,seller,Star Coral Machines,Sewing machine,16,,SE170114;SE411448;SE579410;SE539271;SE761546;SE275905;SE741101;SE179845;SE919732;SE734789;SE646236;SE644558;SE219778;SE375745;SE200686;SE266834,
+F00027,L5159,photo,2026-03-21,borrower,,Sewing machine,16,,SE170114;SE411448;SE579410;SE539271;SE761546;SE275905;SE741101;SE179845;SE919732;SE734789;SE646236;SE644558;SE219778;SE375745;SE200686;SE266834,in place and working
+F00028,L2405,bill,2026-02-05,seller,Royal River Tools,Weighing machine,7,108500,WE955789;WE127377;WE901305;WE848009;WE379429;WE474926;WE494471,
+F00029,L2405,delivery note,2026-03-11,seller,Royal River Tools,Weighing machine,7,,WE955789;WE127377;WE901305;WE848009;WE379429;WE474926;WE494471,
+F00030,L2405,visit,2026-03-14,bank visitor,,Weighing machine,7,,WE955789;WE127377;WE901305;WE848009;WE379429;WE474926;WE494471,in place and working
+F00031,L2405,bill,2026-02-08,seller,Silver Bright Supplies,Cold storage unit,1,578500,CO670855,
+F00032,L2405,delivery note,2026-03-05,seller,Silver Bright Supplies,Cold storage unit,1,,CO670855,
+F00033,L2405,visit,2026-03-12,outside checker,,Cold storage unit,1,,CO670855,in place and working
+F00034,L2405,bill,2026-02-01,seller,Royal River Tools,Sealing machine,3,228000,SE173405;SE325218;SE361768,
+F00035,L2405,delivery note,2026-04-04,seller,Royal River Tools,Sealing machine,3,,SE173405;SE325218;SE361768,
+F00036,L2405,visit,2026-04-07,outside checker,,Sealing machine,3,,SE173405;SE325218;SE361768,in place and working
+F00037,L2405,bill,2026-02-03,seller,Lotus Delta Traders,Packing machine,2,739000,PA369991;PA393836,
+F00038,L2405,delivery note,2026-02-17,seller,Lotus Delta Traders,Packing machine,2,,PA369991;PA393836,
+F00039,L2405,photo,2026-02-20,borrower,,Packing machine,2,,PA369991;PA393836,in place and working
+F00040,L5618,bill,2026-09-03,seller,Union Hill Supplies,Cutting machine,1,506000,CU650296,
+F00041,L5618,delivery note,2026-11-02,seller,Union Hill Supplies,Cutting machine,1,,CU650296,
+F00042,L5618,photo,2026-11-08,borrower,,Cutting machine,1,,CU650296,in place and working
+F00043,L5618,bill,2026-09-02,seller,Pearl Royal Works,Lifting crane,1,336000,LI126636,
+F00044,L5618,delivery note,2026-09-12,seller,Pearl Royal Works,Lifting crane,1,,LI126636,
+F00045,L5618,photo,2026-09-18,borrower,,Lifting crane,1,,LI126636,in place and working
+F00046,L5618,bill,2026-08-18,seller,Royal Lotus Machines,Welding set,5,272500,WE659664;WE697566;WE271625;WE590135;WE364389,
+F00047,L5618,delivery note,2026-10-10,seller,Royal Lotus Machines,Welding set,5,,WE659664;WE697566;WE271625;WE590135;WE364389,
+F00048,L5618,visit,2026-10-12,outside checker,,Welding set,5,,WE659664;WE697566;WE271625;WE590135;WE364389,in place and working
+F00049,L5618,bill,2026-08-29,seller,Prime Silver Supplies,Lathe machine,2,1178000,LA437331;LA170086,
+F00050,L5618,delivery note,2026-10-17,seller,Prime Silver Supplies,Lathe machine,2,,LA437331;LA170086,
+F00051,L5618,visit,2026-10-22,outside checker,,Lathe machine,2,,LA437331;LA170086,in place and working
+F00052,L7487,bill,2026-03-30,seller,Union Hill Supplies,Welding set,4,248000,WE444816;WE961786;WE250680;WE767585,
+F00053,L7487,delivery note,2026-05-15,seller,Union Hill Supplies,Welding set,4,,WE444816;WE961786;WE250680;WE767585,
+F00054,L7487,visit,2026-05-18,bank visitor,,Welding set,4,,WE444816;WE961786;WE250680;WE767585,in place and working
+F00055,L7487,bill,2026-04-02,seller,Delta Lotus Works,Lifting crane,1,255500,LI980578,
+F00056,L7487,delivery note,2026-05-30,seller,Delta Lotus Works,Lifting crane,1,,LI980578,
+F00057,L7487,visit,2026-06-06,bank visitor,,Lifting crane,1,,LI980578,in place and working
+F00058,L7487,bill,2026-02-21,seller,Prime Summit Tools,Lathe machine,2,953000,LA282124;LA317156,
+F00059,L7487,bill,2026-04-02,seller,Maple Prime Tools,Cutting machine,1,448000,CU934992,
+F00060,L7487,delivery note,2026-05-23,seller,Maple Prime Tools,Cutting machine,1,,CU934992,
+F00061,L7487,photo,2026-05-30,borrower,,Cutting machine,1,,CU934992,in place and working
+F00062,L9920,bill,2026-01-08,seller,Lotus Delta Traders,Weighing machine,8,152000,WE905760;WE564189;WE226706;WE235256;WE983540;WE136372;WE393302;WE966675,
+F00063,L9920,delivery note,2026-02-11,seller,Lotus Delta Traders,Weighing machine,8,,WE905760;WE564189;WE226706;WE235256;WE983540;WE136372;WE393302;WE966675,
+F00064,L9920,photo,2026-02-17,borrower,,Weighing machine,8,,WE905760;WE564189;WE226706;WE235256;WE983540;WE136372;WE393302;WE966675,in place and working
+F00065,L9920,bill,2026-01-07,seller,Lotus Bright Works,Sealing machine,4,290000,SE740345;SE747358;SE210294;SE287640,
+F00066,L9920,bill,2026-01-29,seller,Royal River Tools,Cold storage unit,1,618500,CO263723,
+F00067,L9920,delivery note,2026-03-28,seller,Royal River Tools,Cold storage unit,1,,CO263723,
+F00068,L9920,visit,2026-04-04,outside checker,,Cold storage unit,1,,CO263723,in place and working
+F00069,L4227,bill,2026-03-01,seller,Silver Bright Supplies,Weighing machine,7,115500,WE540448;WE808522;WE479057;WE673524;WE237589;WE989132;WE574516,
+F00070,L4227,delivery note,2026-03-18,seller,Silver Bright Supplies,Weighing machine,7,,WE540448;WE808522;WE479057;WE673524;WE237589;WE989132;WE574516,
+F00071,L4227,visit,2026-03-22,bank visitor,,Weighing machine,7,,WE540448;WE808522;WE479057;WE673524;WE237589;WE989132;WE574516,in place and working
+F00072,L4227,bill,2026-03-08,seller,Bright Coral Works,Packing machine,2,737000,PA571072;PA935593,
+F00073,L4227,delivery note,2026-05-10,seller,Bright Coral Works,Packing machine,2,,PA571072;PA935593,
+F00074,L4227,photo,2026-05-12,borrower,,Packing machine,2,,PA571072;PA935593,in place and working
+F00075,L4227,bill,2026-03-18,seller,Silver Bright Supplies,Cold storage unit,1,549500,CO542278,
+F00076,L4227,delivery note,2026-05-13,seller,Silver Bright Supplies,Cold storage unit,1,,CO542278,
+F00077,L4227,visit,2026-05-16,outside checker,,Cold storage unit,1,,CO542278,in place and working
+F00078,L2567,bill,2026-02-20,seller,Maple Summit Tools,Fabric cutter,2,204000,FA546285;FA777180,
+F00079,L2567,delivery note,2026-03-02,seller,Maple Summit Tools,Fabric cutter,2,,FA546285;FA777180,
+F00080,L2567,visit,2026-03-07,outside checker,,Fabric cutter,2,,FA546285;FA777180,in place and working
+F00081,L2567,bill,2026-02-19,seller,Prime Prime Works,Button machine,4,360000,BU595241;BU246091;BU180732;BU572506,
+F00082,L2567,delivery note,2026-05-08,seller,Prime Prime Works,Button machine,4,,BU595241;BU246091;BU180732;BU572506,
+F00083,L2567,visit,2026-05-18,bank visitor,,Button machine,4,,BU595241;BU246091;BU180732;BU572506,in place and working
+F00084,L2567,bill,2026-03-02,seller,Star Coral Machines,Steam iron table,4,222000,ST885689;ST410824;ST544229;ST957859,
+F00085,L2567,delivery note,2026-04-13,seller,Star Coral Machines,Steam iron table,4,,ST885689;ST410824;ST544229;ST957859,
+F00086,L2567,visit,2026-04-22,bank visitor,,Steam iron table,4,,ST885689;ST410824;ST544229;ST957859,in place and working
+F00087,L2567,bill,2026-02-09,seller,Lotus Star Traders,Sewing machine,16,664000,SE259222;SE676012;SE549410;SE331843;SE108265;SE173403;SE624914;SE135206;SE642177;SE211552;SE600568;SE902857;SE107158;SE380745;SE510352;SE710267,
+F00088,L9823,bill,2026-04-19,seller,Silver Bright Traders,Drill machine,6,303000,DR430237;DR544553;DR183826;DR552936;DR855957;DR321942,
+F00089,L9823,delivery note,2026-06-16,seller,Silver Bright Traders,Drill machine,6,,DR430237;DR544553;DR183826;DR552936;DR855957;DR321942,
+F00090,L9823,visit,2026-06-28,outside checker,,Drill machine,6,,DR430237;DR544553;DR183826;DR552936;DR855957;DR321942,in place and working
+F00091,L9823,bill,2026-04-21,seller,Silver Hill Traders,Paint booth,1,450000,PA875829,
+F00092,L9823,delivery note,2026-05-24,seller,Silver Hill Traders,Paint booth,1,,PA875829,
+F00093,L9823,visit,2026-05-28,outside checker,,Paint booth,1,,PA875829,in place and working
+F00094,L9823,bill,2026-04-22,seller,Summit Lotus Supplies,Wood cutting machine,2,385000,WO910843;WO864039,
+F00095,L9823,delivery note,2026-04-30,seller,Summit Lotus Supplies,Wood cutting machine,2,,WO910843;WO864039,
+F00096,L9823,photo,2026-05-05,borrower,,Wood cutting machine,2,,WO910843;WO864039,in place and working
+F00097,L9823,bill,2026-04-19,seller,Silver Hill Traders,Edge machine,1,226500,ED477437,
+F00098,L9823,delivery note,2026-04-19,seller,Silver Hill Traders,Edge machine,1,,ED477437,
+F00099,L9823,visit,2026-05-01,outside checker,,Edge machine,1,,ED477437,in place and working
+F00100,L7961,bill,2026-03-28,seller,Green Summit Works,Sewing machine,16,552000,SE578515;SE284779;SE850302;SE522023;SE927012;SE997579;SE496012;SE113592;SE940625;SE321389;SE436281;SE821056;SE744651;SE795823;SE124196;SE566220,
+F00101,L7961,delivery note,2026-06-20,seller,Green Summit Works,Sewing machine,16,,SE578515;SE284779;SE850302;SE522023;SE927012;SE997579;SE496012;SE113592;SE940625;SE321389;SE436281;SE821056;SE744651;SE795823;SE124196;SE566220,
+F00102,L7961,visit,2026-06-23,outside checker,,Sewing machine,16,,SE578515;SE284779;SE850302;SE522023;SE927012;SE997579;SE496012;SE113592;SE940625;SE321389;SE436281;SE821056;SE744651;SE795823;SE124196;SE566220,in place and working
+F00103,L7961,bill,2026-03-26,seller,Summit Star Works,Steam iron table,8,412000,ST706144;ST683878;ST636099;ST842407;ST739491;ST547825;ST258938;ST853684,
+F00104,L7961,delivery note,2026-05-09,seller,Summit Star Works,Steam iron table,8,,ST706144;ST683878;ST636099;ST842407;ST739491;ST547825;ST258938;ST853684,
+F00105,L7961,photo,2026-05-18,borrower,,Steam iron table,8,,ST706144;ST683878;ST636099;ST842407;ST739491;ST547825;ST258938;ST853684,in place and working
+F00106,L7961,bill,2026-04-03,seller,Lotus Star Traders,Button machine,3,262500,BU265174;BU939584;BU790561,
+F00107,L7961,delivery note,2026-05-28,seller,Lotus Star Traders,Button machine,3,,BU265174;BU939584;BU790561,
+F00108,L7961,visit,2026-06-09,outside checker,,Button machine,3,,BU265174;BU939584;BU790561,in place and working
+F00109,L5881,bill,2026-06-21,seller,Prime Maple Works,Wood cutting machine,2,427000,WO385438;WO267962,
+F00110,L5881,delivery note,2026-08-25,seller,Prime Maple Works,Wood cutting machine,2,,WO385438;WO267962,
+F00111,L5881,visit,2026-08-29,bank visitor,,Wood cutting machine,2,,WO385438;WO267962,in place and working
+F00112,L5881,bill,2026-06-14,seller,Delta Prime Supplies,Edge machine,1,339500,ED515885,
+F00113,L5881,delivery note,2026-08-07,seller,Delta Prime Supplies,Edge machine,1,,ED515885,
+F00114,L5881,photo,2026-08-18,borrower,,Edge machine,1,,ED515885,in place and working
+F00115,L5881,bill,2026-06-14,seller,Silver Hill Traders,Paint booth,1,453500,PA294923,
+F00116,L5881,delivery note,2026-08-07,seller,Silver Hill Traders,Paint booth,1,,PA294923,
+F00117,L5881,visit,2026-08-11,outside checker,,Paint booth,1,,PA294923,in place and working
+F00118,L6375,bill,2026-07-21,seller,Pearl Bright Traders,Sewing machine,17,484500,SE301479;SE369302;SE132860;SE608913;SE770190;SE207631;SE843541;SE626237;SE448802;SE973719;SE677737;SE296708;SE474045;SE464593;SE325805;SE278334;SE436711,
+F00119,L6375,delivery note,2026-07-31,seller,Pearl Bright Traders,Sewing machine,17,,SE301479;SE369302;SE132860;SE608913;SE770190;SE207631;SE843541;SE626237;SE448802;SE973719;SE677737;SE296708;SE474045;SE464593;SE325805;SE278334;SE436711,
+F00120,L6375,visit,2026-08-06,outside checker,,Sewing machine,17,,SE301479;SE369302;SE132860;SE608913;SE770190;SE207631;SE843541;SE626237;SE448802;SE973719;SE677737;SE296708;SE474045;SE464593;SE325805;SE278334;SE436711,in place and working
+F00121,L6375,bill,2026-07-17,seller,Maple Summit Tools,Fabric cutter,2,239000,FA125016;FA629906,
+F00122,L6375,delivery note,2026-09-16,seller,Maple Summit Tools,Fabric cutter,2,,FA125016;FA629906,
+F00123,L6375,photo,2026-09-28,borrower,,Fabric cutter,2,,FA125016;FA629906,in place and working
+F00124,L6375,bill,2026-07-08,seller,Green Royal Machines,Steam iron table,6,276000,ST222987;ST517382;ST604095;ST918177;ST985301;ST481384,
+F00125,L6375,delivery note,2026-10-17,seller,Green Royal Machines,Steam iron table,6,,ST222987;ST517382;ST604095;ST918177;ST985301;ST481384,
+F00126,L6375,photo,2026-10-28,borrower,,Steam iron table,6,,ST222987;ST517382;ST604095;ST918177;ST985301;ST481384,in place and working
+F00127,L6375,bill,2026-07-08,seller,Prime Prime Works,Button machine,2,162000,BU348735;BU144284,
+F00128,L6375,delivery note,2026-08-27,seller,Prime Prime Works,Button machine,2,,BU348735;BU144284,
+F00129,L6375,visit,2026-09-08,bank visitor,,Button machine,2,,BU348735;BU144284,in place and working
+F00130,L8691,bill,2026-06-02,seller,Green Summit Works,Button machine,2,203000,BU495996;BU564546,
+F00131,L8691,delivery note,2026-08-23,seller,Green Summit Works,Button machine,2,,BU495996;BU564546,
+F00132,L8691,visit,2026-08-25,outside checker,,Button machine,2,,,"closed boxes, not opened"
+F00133,L8691,bill,2026-05-26,seller,Star Coral Machines,Sewing machine,26,923000,SE736077;SE355930;SE505604;SE692158;SE226372;SE784314;SE673499;SE724379;SE996101;SE717071;SE213441;SE744488;SE949038;SE222826;SE928149;SE108068;SE216933;SE561809;SE651007;SE708932;SE560521;SE594836;SE958215;SE157699;SE685101;SE911888,
+F00134,L8691,delivery note,2026-08-03,seller,Star Coral Machines,Sewing machine,26,,SE736077;SE355930;SE505604;SE692158;SE226372;SE784314;SE673499;SE724379;SE996101;SE717071;SE213441;SE744488;SE949038;SE222826;SE928149;SE108068;SE216933;SE561809;SE651007;SE708932;SE560521;SE594836;SE958215;SE157699;SE685101;SE911888,
+F00135,L8691,photo,2026-08-09,borrower,,Sewing machine,26,,SE736077;SE355930;SE505604;SE692158;SE226372;SE784314;SE673499;SE724379;SE996101;SE717071;SE213441;SE744488;SE949038;SE222826;SE928149;SE108068;SE216933;SE561809;SE651007;SE708932;SE560521;SE594836;SE958215;SE157699;SE685101;SE911888,in place and working
+F00136,L8691,bill,2026-05-27,seller,Sun Green Tools,Fabric cutter,2,182000,FA226439;FA620592,
+F00137,L8691,delivery note,2026-08-05,seller,Sun Green Tools,Fabric cutter,2,,FA226439;FA620592,
+F00138,L8691,photo,2026-08-14,borrower,,Fabric cutter,2,,FA226439;FA620592,in place and working
+F00139,L8691,bill,2026-05-22,seller,Lotus Star Traders,Steam iron table,8,316000,ST987037;ST383022;ST586081;ST227591;ST115171;ST482797;ST185229;ST508303,
+F00140,L8691,delivery note,2026-08-06,seller,Lotus Star Traders,Steam iron table,8,,ST987037;ST383022;ST586081;ST227591;ST115171;ST482797;ST185229;ST508303,
+F00141,L8691,photo,2026-08-12,borrower,,Steam iron table,8,,ST987037;ST383022;ST586081;ST227591;ST115171;ST482797;ST185229;ST508303,in place and working
+F00142,L7108,bill,2026-09-07,seller,Delta Prime Supplies,Edge machine,1,278500,ED500073,
+F00143,L7108,delivery note,2026-10-28,seller,Delta Prime Supplies,Edge machine,1,,ED500073,
+F00144,L7108,photo,2026-11-08,borrower,,Edge machine,1,,ED500073,in place and working
+F00145,L7108,bill,2026-09-15,seller,Summit Lotus Supplies,Drill machine,8,584000,DR235534;DR568743;DR601649;DR394428;DR371505;DR794455;DR111531;DR423966,
+F00146,L7108,delivery note,2026-10-27,seller,Summit Lotus Supplies,Drill machine,8,,DR235534;DR568743;DR601649;DR394428;DR371505;DR794455;DR111531;DR423966,
+F00147,L7108,visit,2026-11-08,bank visitor,,Drill machine,8,,DR235534;DR568743;DR601649;DR394428;DR371505;DR794455;DR111531;DR423966,in place and working
+F00148,L7108,bill,2026-09-17,seller,Eagle Metro Traders,Wood cutting machine,2,514000,WO209623;WO956291,
+F00149,L7108,delivery note,2026-10-03,seller,Eagle Metro Traders,Wood cutting machine,2,,WO209623;WO956291,
+F00150,L7108,photo,2026-10-06,borrower,,Wood cutting machine,2,,WO209623;WO956291,in place and working
+F00151,L4614,bill,2026-02-03,seller,River Eagle Supplies,Cooling unit,1,278000,CO696492,
+F00152,L4614,delivery note,2026-03-20,seller,River Eagle Supplies,Cooling unit,1,,CO696492,
+F00153,L4614,photo,2026-03-29,borrower,,Cooling unit,1,,CO696492,in place and working
+F00154,L4614,bill,2026-01-30,seller,Star Bright Tools,Moulding machine,1,1379500,MO886974,
+F00155,L4614,delivery note,2026-02-21,seller,Star Bright Tools,Moulding machine,1,,MO886974,
+F00156,L4614,visit,2026-03-02,bank visitor,,Moulding machine,1,,MO886974,in place and working
+F00157,L4614,bill,2026-02-09,seller,Star Bright Tools,Mould,5,670000,MO819004;MO587024;MO921014;MO335159;MO249721,
+F00158,L4614,delivery note,2026-02-28,seller,Star Bright Tools,Mould,5,,MO819004;MO587024;MO921014;MO335159;MO249721,
+F00159,L4614,photo,2026-03-11,borrower,,Mould,5,,MO819004;MO587024;MO921014;MO335159;MO249721,in place and working
+F00160,L3649,bill,2026-09-25,seller,Metro Royal Supplies,Lifting crane,1,321500,LI584832,
+F00161,L3649,delivery note,2026-11-06,seller,Metro Royal Supplies,Lifting crane,1,,LI584832,
+F00162,L3649,visit,2026-11-10,bank visitor,,Lifting crane,1,,LI584832,in place and working
+F00163,L3649,bill,2026-10-03,seller,Maple Prime Tools,Welding set,5,247500,WE583214;WE146899;WE984520;WE982170;WE425408,
+F00164,L3649,delivery note,2026-11-29,seller,Maple Prime Tools,Welding set,5,,WE583214;WE146899;WE984520;WE982170;WE425408,
+F00165,L3649,bill,2026-10-07,seller,Green Summit Traders,Lathe machine,2,1186000,LA609841;LA325691,
+F00166,L3649,delivery note,2026-11-21,seller,Green Summit Traders,Lathe machine,2,,LA609841;LA325691,
+F00167,L3649,photo,2026-11-25,borrower,,Lathe machine,2,,LA609841;LA325691,in place and working
+F00168,L6472,bill,2026-06-08,seller,Maple River Traders,Cold storage unit,1,414000,CO767441,
+F00169,L6472,delivery note,2026-08-09,seller,Maple River Traders,Cold storage unit,1,,CO767441,
+F00170,L6472,visit,2026-08-19,bank visitor,,Cold storage unit,1,,CO767441,in place and working
+F00171,L6472,bill,2026-06-10,seller,Lotus Delta Traders,Sealing machine,5,305000,SE502016;SE856359;SE530296;SE105722;SE769352,
+F00172,L6472,delivery note,2026-08-06,seller,Lotus Delta Traders,Sealing machine,5,,SE502016;SE856359;SE530296;SE105722;SE769352,
+F00173,L6472,visit,2026-08-09,outside checker,,Sealing machine,5,,SE502016;SE856359;SE530296;SE105722;SE769352,in place and working
+F00174,L6472,bill,2026-06-21,seller,Royal River Tools,Packing machine,2,715000,PA128771;PA595666,
+F00175,L6472,delivery note,2026-09-01,seller,Royal River Tools,Packing machine,2,,PA128771;PA595666,
+F00176,L6472,visit,2026-09-13,outside checker,,Packing machine,2,,PA128771;PA595666,in place and working
+F00177,L6472,bill,2026-06-08,seller,Lotus Delta Traders,Weighing machine,7,143500,WE761591;WE559670;WE148451;WE316476;WE657832;WE667440;WE636466,
+F00178,L6472,delivery note,2026-06-23,seller,Lotus Delta Traders,Weighing machine,7,,WE761591;WE559670;WE148451;WE316476;WE657832;WE667440;WE636466,
+F00179,L6472,photo,2026-06-29,borrower,,Weighing machine,7,,WE761591;WE559670;WE148451;WE316476;WE657832;WE667440;WE636466,in place and working
+F00180,L1435,bill,2026-06-11,seller,Lotus Pearl Machines,Paint booth,1,374500,PA347794,
+F00181,L1435,delivery note,2026-08-04,seller,Lotus Pearl Machines,Paint booth,1,,PA347794,
+F00182,L1435,visit,2026-08-07,bank visitor,,Paint booth,1,,PA347794,in place and working
+F00183,L1435,bill,2026-05-12,seller,Silver Delta Supplies,Drill machine,8,420000,DR294734;DR497720;DR112453;DR578010;DR309036;DR646149;DR786412;DR611860,
+F00184,L1435,delivery note,2026-08-21,seller,Silver Delta Supplies,Drill machine,8,,DR294734;DR497720;DR112453;DR578010;DR309036;DR646149;DR786412;DR611860,
+F00185,L1435,bill,2026-06-10,seller,Silver Hill Traders,Wood cutting machine,2,494000,WO418462;WO505777,
+F00186,L1435,delivery note,2026-07-11,seller,Silver Hill Traders,Wood cutting machine,2,,WO418462;WO505777,
+F00187,L1435,visit,2026-07-18,bank visitor,,Wood cutting machine,2,,WO418462;WO505777,in place and working
+F00188,L5555,bill,2026-01-07,seller,Hill Delta Tools,Cooling unit,1,181500,CO432252,
+F00189,L5555,delivery note,2026-03-21,seller,Hill Delta Tools,Cooling unit,1,,CO432252,
+F00190,L5555,visit,2026-03-28,bank visitor,,Cooling unit,1,,CO432252,in place and working
+F00191,L5555,bill,2026-01-07,seller,Star Bright Tools,Moulding machine,1,1685500,MO619799,
+F00192,L5555,delivery note,2026-02-23,seller,Star Bright Tools,Moulding machine,1,,MO619799,
+F00193,L5555,visit,2026-02-28,outside checker,,Moulding machine,1,,MO619799,in place and working
+F00194,L5555,bill,2026-01-18,seller,River Prime Machines,Air compressor,2,290000,AI759948;AI175097,
+F00195,L5555,delivery note,2026-03-06,seller,River Prime Machines,Air compressor,2,,AI759948;AI175097,
+F00196,L5555,photo,2026-03-18,borrower,,Air compressor,2,,AI759948;AI175097,in place and working
+F00197,L4788,bill,2026-03-19,seller,Prime Metro Machines,Edge machine,1,291500,ED817187,
+F00198,L4788,delivery note,2026-05-30,seller,Prime Metro Machines,Edge machine,1,,ED817187,
+F00199,L4788,visit,2026-06-09,outside checker,,Edge machine,1,,ED817187,in place and working
+F00200,L4788,bill,2026-03-08,seller,Prime Maple Works,Paint booth,1,371000,PA433125,
+F00201,L4788,delivery note,2026-05-17,seller,Prime Maple Works,Paint booth,1,,PA433125,
+F00202,L4788,photo,2026-05-19,borrower,,Paint booth,1,,PA343125,in place and working
+F00203,L4788,bill,2026-03-30,seller,Prime River Supplies,Drill machine,7,360500,DR906924;DR765899;DR281714;DR856799;DR961222;DR957585;DR431681,
+F00204,L4788,delivery note,2026-05-30,seller,Prime River Supplies,Drill machine,7,,DR906924;DR765899;DR281714;DR856799;DR961222;DR957585;DR431681,
+F00205,L4788,photo,2026-06-09,borrower,,Drill machine,7,,DR906924;DR765899;DR281714;DR856799;DR961222;DR957585;DR431681,in place and working
+F00206,L8398,bill,2026-08-12,seller,Maple Summit Tools,Fabric cutter,2,256000,FA769700;FA235927,
+F00207,L8398,delivery note,2026-10-23,seller,Maple Summit Tools,Fabric cutter,2,,FA769700;FA235927,
+F00208,L8398,visit,2026-11-04,bank visitor,,Fabric cutter,2,,FA769700;FA235927,in place and working
+F00209,L8398,bill,2026-08-23,seller,Maple Summit Tools,Steam iron table,5,242500,ST555498;ST448825;ST403720;ST942955;ST746733,
+F00210,L8398,delivery note,2026-09-22,seller,Maple Summit Tools,Steam iron table,5,,ST555498;ST448825;ST403720;ST942955;ST746733,
+F00211,L8398,visit,2026-09-25,outside checker,,Steam iron table,5,,ST555498;ST448825;ST403720;ST942955;ST746733,in place and working
+F00212,L8398,bill,2026-08-10,seller,Green Summit Works,Button machine,4,412000,BU523220;BU535236;BU682790;BU676086,
+F00213,L8398,delivery note,2026-09-28,seller,Green Summit Works,Button machine,4,,BU523220;BU535236;BU682790;BU676086,
+F00214,L8398,visit,2026-10-10,outside checker,,Button machine,4,,BU523220;BU535236;BU682790;BU676086,in place and working
+F00215,L8398,bill,2026-08-13,seller,Sun Green Tools,Sewing machine,21,672000,SE870323;SE406558;SE873530;SE313517;SE924477;SE623625;SE886171;SE198364;SE436981;SE735910;SE156445;SE458525;SE949706;SE422051;SE623167;SE971658;SE920118;SE670231;SE102720;SE534506;SE177401,
+F00216,L8398,delivery note,2026-10-27,seller,Sun Green Tools,Sewing machine,21,,SE870323;SE406558;SE873530;SE313517;SE924477;SE623625;SE886171;SE198364;SE436981;SE735910;SE156445;SE458525;SE949706;SE422051;SE623167;SE971658;SE920118;SE670231;SE102720;SE534506;SE177401,
+F00217,L8398,photo,2026-11-01,borrower,,Sewing machine,21,,SE870323;SE406558;SE873530;SE313517;SE924477;SE623625;SE886171;SE198364;SE436981;SE735910;SE156445;SE458525;SE949706;SE422051;SE623167;SE971658;SE920118;SE670231;SE102720;SE534506;SE177401,in place and working
+F00218,L3727,bill,2026-08-30,seller,Silver Bright Traders,Wood cutting machine,2,500000,WO458298;WO770378,
+F00219,L3727,delivery note,2026-10-01,seller,Silver Bright Traders,Wood cutting machine,2,,WO458298;WO770378,
+F00220,L3727,photo,2026-10-05,borrower,,Wood cutting machine,2,,WO458298;WO770378,in place and working
+F00221,L3727,bill,2026-09-05,seller,Prime Metro Machines,Paint booth,1,448500,PA386584,
+F00222,L3727,delivery note,2026-10-05,seller,Prime Metro Machines,Paint booth,1,,PA386584,
+F00223,L3727,photo,2026-10-10,borrower,,Paint booth,1,,PA386584,in place and working
+F00224,L3727,bill,2026-09-25,seller,Eagle Metro Traders,Drill machine,4,162000,DR764696;DR101434;DR354028;DR433238,
+F00225,L3727,delivery note,2026-10-04,seller,Eagle Metro Traders,Drill machine,4,,DR764696;DR101434;DR354028;DR433238,
+F00226,L3727,visit,2026-10-15,outside checker,,Drill machine,4,,DR764696;DR101434;DR354028;DR433238,in place and working
+F00227,L3727,bill,2026-09-01,seller,Silver Hill Traders,Edge machine,1,317000,ED656597,
+F00228,L3727,delivery note,2026-10-02,seller,Silver Hill Traders,Edge machine,1,,ED656597,
+F00229,L3727,visit,2026-10-05,outside checker,,Edge machine,1,,ED656597,in place and working
+F00230,L2302,bill,2026-08-17,seller,Union Hill Supplies,Lathe machine,2,970000,LA998810;LA934607,
+F00231,L2302,delivery note,2026-09-23,seller,Union Hill Supplies,Lathe machine,2,,LA998810;LA934607,
+F00232,L2302,visit,2026-09-29,bank visitor,,Lathe machine,2,,LA998810;LA934607,in place and working
+F00233,L2302,bill,2026-08-19,seller,Prime Silver Supplies,Cutting machine,1,420500,CU183549,
+F00234,L2302,delivery note,2026-08-21,seller,Prime Silver Supplies,Cutting machine,1,,CU183549,
+F00235,L2302,visit,2026-08-26,bank visitor,,Cutting machine,1,,CU183549,in place and working
+F00236,L2302,bill,2026-08-11,seller,Union Hill Supplies,Welding set,5,217500,WE907094;WE297898;WE662750;WE545413;WE193863,
+F00237,L2302,delivery note,2026-09-15,seller,Union Hill Supplies,Welding set,5,,WE907094;WE297898;WE662750;WE545413;WE193863,
+F00238,L2302,photo,2026-09-17,borrower,,Welding set,5,,WE907094;WE297898;WE662750;WE545413;WE193863,in place and working
+F00239,L2302,bill,2026-08-15,seller,Pearl Royal Works,Lifting crane,1,316000,LI152902,
+F00240,L2302,delivery note,2026-08-26,seller,Pearl Royal Works,Lifting crane,1,,LI152902,
+F00241,L2302,visit,2026-08-29,outside checker,,Lifting crane,1,,LI152902,in place and working
+F00242,L8643,bill,2026-09-30,seller,Prime Silver Supplies,Welding set,5,350000,WE516185;WE374069;WE879389;WE849291;WE183210,
+F00243,L8643,delivery note,2026-10-28,seller,Prime Silver Supplies,Welding set,5,,WE516185;WE374069;WE879389;WE849291;WE183210,
+F00244,L8643,visit,2026-11-04,outside checker,,Welding set,5,,WE516185;WE374069;WE879389;WE849291;WE183210,in place and working
+F00245,L8643,bill,2026-09-16,seller,Prime Silver Supplies,Lathe machine,2,1158000,LA913468;LA918898,
+F00246,L8643,delivery note,2026-11-10,seller,Prime Silver Supplies,Lathe machine,2,,LA913468;LA918898,
+F00247,L8643,photo,2026-11-13,borrower,,Lathe machine,2,,LA913468;LA918898,in place and working
+F00248,L8643,bill,2026-09-18,seller,Sun Royal Traders,Cutting machine,1,382000,CU556136,
+F00249,L8643,delivery note,2026-10-30,seller,Sun Royal Traders,Cutting machine,1,,CU556136,
+F00250,L8643,visit,2026-11-03,outside checker,,Cutting machine,1,,CU556136,in place and working
+F00251,L5797,bill,2026-01-14,seller,Royal Coral Supplies,Moulding machine,1,1427000,MO442813,
+F00252,L5797,delivery note,2026-01-28,seller,Royal Coral Supplies,Moulding machine,1,,MO442813,
+F00253,L5797,photo,2026-01-30,borrower,,Moulding machine,1,,MO442813,in place and working
+F00254,L5797,bill,2025-12-30,seller,Royal Coral Supplies,Air compressor,2,243000,AI759948;AI175097,
+F00255,L5797,delivery note,2026-03-05,seller,Royal Coral Supplies,Air compressor,2,,AI759948;AI175097,
+F00256,L5797,photo,2026-03-12,borrower,,Air compressor,2,,AI759948;AI175097,in place and working
+F00257,L5797,bill,2026-01-02,seller,Coral Eagle Tools,Mould,4,632000,MO772443;MO302775;MO476604;MO406796,
+F00258,L5797,delivery note,2026-03-16,seller,Coral Eagle Tools,Mould,4,,MO772443;MO302775;MO476604;MO406796,
+F00259,L5797,visit,2026-03-21,bank visitor,,Mould,4,,MO772443;MO302775;MO476604;MO406796,in place and working
+F00260,L5797,bill,2026-01-22,seller,River Sun Supplies,Cooling unit,1,197500,CO141266,
+F00261,L5797,delivery note,2026-02-27,seller,River Sun Supplies,Cooling unit,1,,CO141266,
+F00262,L5797,photo,2026-03-01,borrower,,Cooling unit,1,,CO141266,in place and working
+F00263,L1136,bill,2026-01-29,seller,Eagle Metro Traders,Edge machine,1,246500,ED501589,
+F00264,L1136,delivery note,2026-04-12,seller,Eagle Metro Traders,Edge machine,1,,ED501589,
+F00265,L1136,visit,2026-04-22,bank visitor,,Edge machine,1,,ED501589,in place and working
+F00266,L1136,bill,2026-01-18,seller,Silver Bright Traders,Drill machine,4,212000,DR758485;DR527621;DR236646;DR184906,
+F00267,L1136,delivery note,2026-03-20,seller,Silver Bright Traders,Drill machine,4,,DR758485;DR527621;DR236646;DR184906,
+F00268,L1136,visit,2026-03-24,outside checker,,Drill machine,4,,DR758485;DR527621;DR236646;DR184906,in place and working
+F00269,L1136,bill,2026-01-27,seller,Prime River Supplies,Paint booth,1,424000,PA962757,
+F00270,L1136,delivery note,2026-03-22,seller,Prime River Supplies,Paint booth,1,,PA962757,
+F00271,L1136,visit,2026-04-03,outside checker,,Paint booth,1,,PA962757,in place and working
+F00272,L5129,bill,2025-12-28,seller,Delta Hill Traders,Weighing machine,10,260000,WE812017;WE428209;WE827742;WE845653;WE225545;WE503426;WE166513;WE725510;WE501606;WE930971,
+F00273,L5129,delivery note,2026-02-10,seller,Delta Hill Traders,Weighing machine,10,,WE812017;WE428209;WE827742;WE845653;WE225545;WE503426;WE166513;WE725510;WE501606;WE930971,
+F00274,L5129,photo,2026-02-18,borrower,,Weighing machine,10,,WE812017;WE428209;WE827742;WE845653;WE225545;WE503426;WE166513;WE725510;WE501606;WE930971,in place and working
+F00275,L5129,bill,2025-12-11,seller,Silver Bright Supplies,Packing machine,2,1080000,PA952995;PA496371,
+F00276,L5129,delivery note,2026-02-17,seller,Silver Bright Supplies,Packing machine,2,,PA952995;PA496371,
+F00277,L5129,visit,2026-02-20,outside checker,,Packing machine,2,,PA952995;PA496371,in place and working
+F00278,L5129,bill,2025-12-19,seller,Metro Delta Machines,Cold storage unit,1,507000,CO559054,
+F00279,L5129,delivery note,2026-01-11,seller,Metro Delta Machines,Cold storage unit,1,,CO559054,
+F00280,L5129,visit,2026-01-18,outside checker,,Cold storage unit,1,,CO559054,in place and working
+F00281,L5129,bill,2025-12-22,seller,Bright Coral Works,Sealing machine,4,284000,SE640643;SE966385;SE371767;SE597973,
+F00282,L5129,delivery note,2026-01-07,seller,Bright Coral Works,Sealing machine,4,,SE640643;SE966385;SE371767;SE597973,
+F00283,L5129,visit,2026-01-09,outside checker,,Sealing machine,4,,SE640643;SE966385;SE371767;SE597973,in place and working
+F00284,L4822,bill,2026-08-15,seller,Bright Coral Works,Sealing machine,5,325000,SE907727;SE779464;SE651516;SE442960;SE323468,
+F00285,L4822,delivery note,2026-09-26,seller,Bright Coral Works,Sealing machine,5,,SE907727;SE779464;SE651516;SE442960;SE323468,
+F00286,L4822,visit,2026-09-30,outside checker,,Sealing machine,5,,SE907727;SE779464;SE651516;SE442960;SE323468,in place and working
+F00287,L4822,bill,2026-08-31,seller,Lotus Delta Traders,Cold storage unit,7,157500,CO640637;CO948356;CO658412;CO452991;CO944840;CO486345;CO690146,
+F00288,L4822,delivery note,2026-08-31,seller,Lotus Delta Traders,Cold storage unit,7,,CO640637;CO948356;CO658412;CO452991;CO944840;CO486345;CO690146,
+F00289,L4822,visit,2026-09-06,bank visitor,,Cold storage unit,7,,CO640637;CO948356;CO658412;CO452991;CO944840;CO486345;CO690146,in place and working
+F00290,L4822,bill,2026-09-04,seller,Bright Coral Works,Packing machine,2,898000,PA791947;PA453848,
+F00291,L4822,delivery note,2026-10-25,seller,Bright Coral Works,Packing machine,2,,PA791947;PA453848,
+F00292,L4822,visit,2026-10-28,bank visitor,,Packing machine,2,,PA791947;PA453848,in place and working
+F00293,L9507,bill,2026-06-27,seller,Royal Coral Supplies,Cooling unit,1,235000,CO459746,
+F00294,L9507,delivery note,2026-09-28,seller,Royal Coral Supplies,Cooling unit,1,,CO459746,
+F00295,L9507,photo,2026-10-05,borrower,,Cooling unit,1,,CO459746,in place and working
+F00296,L9507,bill,2026-07-09,seller,Hill Summit Machines,Mould,4,556000,MO749356;MO129065;MO969945;MO907629,
+F00297,L9507,delivery note,2026-08-23,seller,Hill Summit Machines,Mould,4,,MO749356;MO129065;MO969945;MO907629,
+F00298,L9507,visit,2026-08-31,outside checker,,Mould,4,,MO749356;MO129065;MO969945;MO907629,in place and working
+F00299,L9507,bill,2026-07-04,seller,River Sun Supplies,Air compressor,2,280000,AI652855;AI890169,
+F00300,L9507,delivery note,2026-08-12,seller,River Sun Supplies,Air compressor,2,,AI652855;AI890169,
+F00301,L9507,visit,2026-08-16,bank visitor,,Air compressor,2,,AI652855;AI890169,in place and working
+F00302,L9507,bill,2026-07-02,seller,Hill Delta Tools,Moulding machine,1,1675500,MO274174,
+F00303,L9507,delivery note,2026-09-12,seller,Hill Delta Tools,Moulding machine,1,,MO274174,
+F00304,L9507,photo,2026-09-17,borrower,,Moulding machine,1,,MO274174,in place and working
+F00305,L7007,bill,2026-02-08,seller,Lotus Delta Traders,Sealing machine,3,232500,SE554910;SE847309;SE238555,
+F00306,L7007,delivery note,2026-04-01,seller,Lotus Delta Traders,Sealing machine,3,,SE554910;SE847309;SE238555,
+F00307,L7007,visit,2026-04-09,bank visitor,,Sealing machine,3,,SE554910;SE847309;SE238555,in place and working
+F00308,L7007,bill,2026-02-20,seller,Delta Coral Works,Weighing machine,6,102000,WE654791;WE370385;WE220758;WE979040;WE473627;WE918731,
+F00309,L7007,delivery note,2026-04-08,seller,Delta Coral Works,Weighing machine,6,,WE654791;WE370385;WE220758;WE979040;WE473627;WE918731,
+F00310,L7007,visit,2026-04-19,bank visitor,,Weighing machine,6,,WE654791;WE370385;WE220758;WE979040;WE473627;WE918731,in place and working
+F00311,L7007,bill,2026-02-01,seller,Silver Bright Supplies,Packing machine,2,1088000,PA765411;PA840545,
+F00312,L7007,delivery note,2026-03-22,seller,Silver Bright Supplies,Packing machine,2,,PA765411;PA840545,
+F00313,L7007,visit,2026-04-02,outside checker,,Packing machine,2,,PA765411;PA840545,in place and working
+F00314,L2802,bill,2026-03-19,seller,Lotus Bright Works,Weighing machine,8,220000,WE330249;WE104312;WE378488;WE246093;WE960699;WE997247;WE866632;WE420000,
+F00315,L2802,delivery note,2026-04-28,seller,Lotus Bright Works,Weighing machine,8,,WE330249;WE104312;WE378488;WE246093;WE960699;WE997247;WE866632;WE420000,
+F00316,L2802,photo,2026-05-10,borrower,,Weighing machine,8,,WE330249;WE104312;WE378488;WE246093;WE960699;WE997247;WE866632;WE420000,in place and working
+F00317,L2802,bill,2026-04-08,seller,Delta Coral Works,Sealing machine,3,141000,SE614567;SE765440;SE907768,
+F00318,L2802,delivery note,2026-04-12,seller,Delta Coral Works,Sealing machine,3,,SE614567;SE765440;SE907768,
+F00319,L2802,visit,2026-04-20,outside checker,,Sealing machine,3,,SE614567;SE765440;SE907768,in place and working
+F00320,L2802,bill,2026-04-02,seller,Royal River Tools,Packing machine,2,824000,PA242283;PA393688,
+F00321,L2802,delivery note,2026-05-22,seller,Royal River Tools,Packing machine,2,,PA242283;PA393688,
+F00322,L2802,photo,2026-05-31,borrower,,Packing machine,2,,PA242283;PA393688,in place and working
+F00323,L4846,bill,2025-12-11,seller,Star Bright Tools,Cooling unit,1,252500,CO712047,
+F00324,L4846,delivery note,2025-12-29,seller,Star Bright Tools,Cooling unit,1,,CO712047,
+F00325,L4846,photo,2026-01-04,borrower,,Cooling unit,1,,CO172047,in place and working
+F00326,L4846,bill,2025-12-12,seller,River Eagle Supplies,Mould,5,807500,MO819004;MO587024;MO921014;MO335159;MO249721,
+F00327,L4846,delivery note,2026-02-18,seller,River Eagle Supplies,Mould,5,,MO819004;MO587024;MO921014;MO335159;MO249721,
+F00328,L4846,photo,2026-02-27,borrower,,Mould,5,,MO819004;MO587024;MO921014;MO335159;MO249721,in place and working
+F00329,L4846,bill,2025-12-04,seller,River Prime Machines,Air compressor,2,246000,AI501944;AI651722,
+F00330,L4846,delivery note,2026-02-26,seller,River Prime Machines,Air compressor,2,,AI501944;AI651722,
+F00331,L4846,visit,2026-03-01,outside checker,,Air compressor,2,,AI501944;AI651722,in place and working
+F00332,L4846,bill,2025-12-27,seller,Hill Delta Tools,Moulding machine,1,1321500,MO593131,
+F00333,L4846,delivery note,2026-03-14,seller,Hill Delta Tools,Moulding machine,1,,MO593131,
+F00334,L4846,visit,2026-03-24,outside checker,,Moulding machine,1,,MO593131,in place and working
+F00335,L9365,bill,2026-09-13,seller,Summit Star Works,Fabric cutter,2,276000,FA661788;FA279677,
+F00336,L9365,delivery note,2026-10-08,seller,Summit Star Works,Fabric cutter,2,,FA661788;FA279677,
+F00337,L9365,photo,2026-10-19,borrower,,Fabric cutter,2,,FA661788;FA279677,in place and working
+F00338,L9365,bill,2026-10-01,seller,Eagle Sun Machines,Power backup unit,20,830000,PO247822;PO818218;PO253980;PO717515;PO215389;PO959535;PO309844;PO122345;PO735221;PO213782;PO775831;PO868604;PO343179;PO300273;PO532230;PO776604;PO924008;PO260090;PO849013;PO609494,
+F00339,L9365,delivery note,2026-10-24,seller,Eagle Sun Machines,Power backup unit,20,,PO247822;PO818218;PO253980;PO717515;PO215389;PO959535;PO309844;PO122345;PO735221;PO213782;PO775831;PO868604;PO343179;PO300273;PO532230;PO776604;PO924008;PO260090;PO849013;PO609494,
+F00340,L9365,visit,2026-10-29,outside checker,,Power backup unit,20,,PO247822;PO818218;PO253980;PO717515;PO215389;PO959535;PO309844;PO122345;PO735221;PO213782;PO775831;PO868604;PO343179;PO300273;PO532230;PO776604;PO924008;PO260090;PO849013;PO609494,in place and working
+F00341,L9365,bill,2026-09-29,seller,Summit Star Works,Steam iron table,5,240000,ST805617;ST444076;ST857761;ST340203;ST905957,
+F00342,L9365,delivery note,2026-11-23,seller,Summit Star Works,Steam iron table,5,,ST805617;ST444076;ST857761;ST340203;ST905957,
+F00343,L9365,visit,2026-11-25,outside checker,,Steam iron table,5,,ST805617;ST444076;ST857761;ST340203;ST905957,in place and working
+F00344,L9365,bill,2026-09-22,seller,Maple Summit Tools,Button machine,3,229500,BU856175;BU908123;BU257168,
+F00345,L4145,bill,2026-08-25,seller,Lotus Bright Works,Packing machine,2,839000,PA706617;PA434339,
+F00346,L4145,delivery note,2026-10-02,seller,Lotus Bright Works,Packing machine,2,,PA706617;PA434339,
+F00347,L4145,visit,2026-10-09,outside checker,,Packing machine,2,,PA706617;PA434339,in place and working
+F00348,L4145,bill,2026-08-19,seller,Delta Coral Works,Weighing machine,8,172000,WE205012;WE124740;WE642811;WE876424;WE766774;WE130626;WE727335;WE172050,
+F00349,L4145,delivery note,2026-10-05,seller,Delta Coral Works,Weighing machine,8,,WE205012;WE124740;WE642811;WE876424;WE766774;WE130626;WE727335;WE172050,
+F00350,L4145,visit,2026-10-14,bank visitor,,Weighing machine,8,,WE205012;WE124740;WE642811;WE876424;WE766774;WE130626;WE727335;WE172050,in place and working
+F00351,L4145,bill,2026-08-19,seller,Maple River Traders,Sealing machine,3,223500,SE104384;SE685507;SE456289,
+F00352,L4145,delivery note,2026-10-16,seller,Maple River Traders,Sealing machine,3,,SE104384;SE685507;SE456289,
+F00353,L4145,visit,2026-10-28,outside checker,,Sealing machine,3,,SE104384;SE685507;SE456289,in place and working
+F00354,L4145,bill,2026-08-12,seller,Lotus Bright Works,Cold storage unit,1,555000,CO476227,
+F00355,L4145,delivery note,2026-08-31,seller,Lotus Bright Works,Cold storage unit,1,,CO476227,
+F00356,L4145,visit,2026-09-07,bank visitor,,Cold storage unit,1,,CO476227,in place and working
+F00357,L1356,bill,2026-09-24,seller,Star Bright Tools,Mould,4,740000,MO154974;MO328337;MO331680;MO861809,
+F00358,L1356,delivery note,2026-10-22,seller,Star Bright Tools,Mould,4,,MO154974;MO328337;MO331680;MO861809,
+F00359,L1356,visit,2026-11-01,bank visitor,,Mould,4,,,"closed boxes, not opened"
+F00360,L1356,bill,2026-09-12,seller,Hill Summit Machines,Moulding machine,1,1342000,MO732125,
+F00361,L1356,delivery note,2026-10-14,seller,Hill Summit Machines,Moulding machine,1,,MO732125,
+F00362,L1356,photo,2026-10-25,borrower,,Moulding machine,1,,MO732125,in place and working
+F00363,L1356,bill,2026-09-22,seller,Royal Coral Supplies,Cooling unit,1,246500,CO900643,
+F00364,L1356,delivery note,2026-11-05,seller,Royal Coral Supplies,Cooling unit,1,,CO900643,
+F00365,L1356,visit,2026-11-14,bank visitor,,Cooling unit,1,,CO900643,in place and working
+F00366,L2245,bill,2026-07-29,seller,Pearl Bright Traders,Button machine,3,222000,BU735891;BU594246;BU854858,
+F00367,L2245,delivery note,2026-10-11,seller,Pearl Bright Traders,Button machine,3,,BU735891;BU594246;BU854858,
+F00368,L2245,photo,2026-10-13,borrower,,Button machine,3,,BU735891;BU594246;BU854858,in place and working
+F00369,L2245,bill,2026-07-26,seller,Pearl Bright Traders,Fabric cutter,2,180000,FA370266;FA369515,
+F00370,L2245,delivery note,2026-10-13,seller,Pearl Bright Traders,Fabric cutter,2,,FA370266;FA369515,
+F00371,L2245,visit,2026-10-18,bank visitor,,Fabric cutter,2,,FA370266;FA369515,in place and working
+F00372,L2245,bill,2026-08-05,seller,Green Summit Works,Steam iron table,7,336000,ST757802;ST450633;ST792632;ST741797;ST220148;ST697269;ST574062,
+F00373,L2245,delivery note,2026-10-14,seller,Green Summit Works,Steam iron table,7,,ST757802;ST450633;ST792632;ST741797;ST220148;ST697269;ST574062,
+F00374,L2245,visit,2026-10-21,outside checker,,Steam iron table,7,,ST757802;ST450633;ST792632;ST741797;ST220148;ST697269;ST574062,in place and working
+F00375,L1882,bill,2026-06-06,seller,Lotus Pearl Machines,Paint booth,1,403000,PA107567,
+F00376,L1882,delivery note,2026-06-21,seller,Lotus Pearl Machines,Paint booth,1,,PA107567,
+F00377,L1882,visit,2026-06-28,outside checker,,Paint booth,1,,PA107567,in place and working
+F00378,L1882,bill,2026-05-24,seller,Lotus Pearl Machines,Wood cutting machine,2,560000,WO225321;WO850347,
+F00379,L1882,bill,2026-06-06,seller,Summit Lotus Supplies,Drill machine,5,240000,DR434391;DR253446;DR653938;DR370472;DR411139,
+F00380,L1882,delivery note,2026-08-06,seller,Summit Lotus Supplies,Drill machine,5,,DR434391;DR253446;DR653938;DR370472;DR411139,
+F00381,L1882,visit,2026-08-18,bank visitor,,Drill machine,5,,DR434391;DR253446;DR653938;DR370472;DR411139,in place and working
+F00382,L1882,bill,2026-05-22,seller,Delta Prime Supplies,Edge machine,1,255500,ED427501,
+F00383,L1882,delivery note,2026-08-03,seller,Delta Prime Supplies,Edge machine,1,,ED427501,
+F00384,L1882,photo,2026-08-08,borrower,,Edge machine,1,,ED427501,in place and working
+F00385,L6856,bill,2026-02-13,seller,Green Summit Works,Fabric cutter,2,225000,FA629874;FA831688,
+F00386,L6856,delivery note,2026-04-16,seller,Green Summit Works,Fabric cutter,2,,FA629874;FA831688,
+F00387,L6856,photo,2026-04-21,borrower,,Fabric cutter,2,,FA629874;FA831688,in place and working
+F00388,L6856,bill,2026-02-19,seller,Star Coral Machines,Sewing machine,25,912500,SE367585;SE900177;SE872368;SE264156;SE245043;SE481750;SE322755;SE671170;SE853938;SE649738;SE646057;SE534786;SE742836;SE918162;SE615725;SE429156;SE449535;SE681418;SE376492;SE962980;SE217095;SE290942;SE963145;SE182826;SE833605,
+F00389,L6856,delivery note,2026-03-27,seller,Star Coral Machines,Sewing machine,25,,SE367585;SE900177;SE872368;SE264156;SE245043;SE481750;SE322755;SE671170;SE853938;SE649738;SE646057;SE534786;SE742836;SE918162;SE615725;SE429156;SE449535;SE681418;SE376492;SE962980;SE217095;SE290942;SE963145;SE182826;SE833605,
+F00390,L6856,visit,2026-04-02,bank visitor,,Sewing machine,25,,SE367585;SE900177;SE872368;SE264156;SE245043;SE481750;SE322755;SE671170;SE853938;SE649738;SE646057;SE534786;SE742836;SE918162;SE615725;SE429156;SE449535;SE681418;SE376492;SE962980;SE217095;SE290942;SE963145;SE182826;SE833605,in place and working
+F00391,L6856,bill,2026-02-12,seller,Lotus Star Traders,Button machine,2,217000,BU256550;BU989573,
+F00392,L6856,delivery note,2026-04-04,seller,Lotus Star Traders,Button machine,2,,BU256550;BU989573,
+F00393,L6856,photo,2026-04-09,borrower,,Button machine,2,,BU526550;BU989573,in place and working
+F00394,L8462,bill,2026-05-02,seller,Summit Star Works,Fabric cutter,2,233000,FA729925;FA873755,
+F00395,L8462,delivery note,2026-07-13,seller,Summit Star Works,Fabric cutter,2,,FA729925;FA873755,
+F00396,L8462,visit,2026-07-22,outside checker,,Fabric cutter,2,,FA729925;FA873755,in place and working
+F00397,L8462,bill,2026-05-22,seller,Eagle Sun Machines,Button machine,4,340000,BU482097;BU103032;BU209926;BU635574,
+F00398,L8462,delivery note,2026-06-14,seller,Eagle Sun Machines,Button machine,4,,BU482097;BU103032;BU209926;BU635574,
+F00399,L8462,visit,2026-06-20,outside checker,,Button machine,4,,BU482097;BU103032;BU209926;BU635574,in place and working
+F00400,L8462,bill,2026-05-03,seller,Prime Prime Works,Sewing machine,20,720000,SE698557;SE349217;SE167339;SE291676;SE512509;SE985918;SE615911;SE359129;SE863623;SE246835;SE922427;SE811760;SE869612;SE550020;SE673771;SE489292;SE361073;SE348615;SE349873;SE527686,
+F00401,L8462,delivery note,2026-06-13,seller,Prime Prime Works,Sewing machine,20,,SE698557;SE349217;SE167339;SE291676;SE512509;SE985918;SE615911;SE359129;SE863623;SE246835;SE922427;SE811760;SE869612;SE550020;SE673771;SE489292;SE361073;SE348615;SE349873;SE527686,
+F00402,L8462,visit,2026-06-21,bank visitor,,Sewing machine,20,,SE698557;SE349217;SE167339;SE291676;SE512509;SE985918;SE615911;SE359129;SE863623;SE246835;SE922427;SE811760;SE869612;SE550020;SE673771;SE489292;SE361073;SE348615;SE349873;SE527686,in place and working
+F00403,L4310,bill,2026-09-19,seller,Coral Eagle Tools,Cooling unit,1,242000,CO542758,
+F00404,L4310,delivery note,2026-11-01,seller,Coral Eagle Tools,Cooling unit,1,,CO542758,
+F00405,L4310,visit,2026-11-07,outside checker,,Cooling unit,1,,CO542758,in place and working
+F00406,L4310,bill,2026-09-06,seller,Hill Delta Tools,Air compressor,2,213000,AI791452;AI924570,
+F00407,L4310,delivery note,2026-10-12,seller,Hill Delta Tools,Air compressor,2,,AI791452;AI924570,
+F00408,L4310,photo,2026-10-15,borrower,,Air compressor,2,,AI791452;AI924570,in place and working
+F00409,L4310,bill,2026-09-18,seller,Royal Coral Supplies,Moulding machine,1,1473500,MO750499,
+F00410,L4310,delivery note,2026-11-13,seller,Royal Coral Supplies,Moulding machine,1,,MO750499,
+F00411,L4310,photo,2026-11-15,borrower,,Moulding machine,1,,MO750499,in place and working
+F00412,L6061,bill,2026-10-01,seller,Silver Hill Traders,Drill machine,7,360500,DR630139;DR902766;DR689142;DR144605;DR783202;DR590602;DR719294,
+F00413,L6061,bill,2026-10-12,seller,Silver Hill Traders,Paint booth,1,388000,PA897909,
+F00414,L6061,delivery note,2026-11-27,seller,Silver Hill Traders,Paint booth,1,,PA897909,
+F00415,L6061,bill,2026-09-30,seller,Lotus Pearl Machines,Edge machine,1,309000,ED342772,
+F00416,L6061,delivery note,2026-10-16,seller,Lotus Pearl Machines,Edge machine,1,,ED342772,
+F00417,L6061,visit,2026-10-28,outside checker,,Edge machine,1,,ED342772,in place and working
+F00418,L9393,bill,2026-01-02,seller,Prime Metro Machines,Wood cutting machine,2,426000,WO742394;WO832034,
+F00419,L9393,delivery note,2026-01-22,seller,Prime Metro Machines,Wood cutting machine,2,,WO742394;WO832034,
+F00420,L9393,visit,2026-01-25,outside checker,,Wood cutting machine,1,,WO742394,in place and working
+F00421,L9393,bill,2026-01-04,seller,Silver Hill Traders,Edge machine,1,330000,ED533333,
+F00422,L9393,delivery note,2026-03-16,seller,Silver Hill Traders,Edge machine,1,,ED533333,
+F00423,L9393,photo,2026-03-18,borrower,,Edge machine,1,,ED533333,in place and working
+F00424,L9393,bill,2026-01-04,seller,Prime Metro Machines,Paint booth,1,375000,PA621728,
+F00425,L9393,delivery note,2026-01-17,seller,Prime Metro Machines,Paint booth,1,,PA621728,
+F00426,L9393,photo,2026-01-20,borrower,,Paint booth,1,,PA621728,in place and working
+F00427,L6616,bill,2026-11-04,seller,Lotus Bright Works,Sealing machine,5,317500,SE830836;SE323574;SE176923;SE273940;SE962195,
+F00428,L6616,bill,2026-10-25,seller,Lotus Bright Works,Packing machine,2,889000,PA132023;PA982672,
+F00429,L6616,delivery note,2026-11-19,seller,Lotus Bright Works,Packing machine,2,,PA132023;PA982672,
+F00430,L6616,photo,2026-11-27,borrower,,Packing machine,2,,PA132023;PA982672,in place and working
+F00431,L4174,bill,2026-10-12,seller,Summit Green Machines,Cold storage unit,1,489500,CO839054,
+F00432,L4174,bill,2026-10-12,seller,Summit Green Machines,Packing machine,2,755000,PA667663;PA181625,
+F00433,L4174,bill,2026-09-29,seller,Summit Green Machines,Sealing machine,3,213000,SE588480;SE152361;SE434282,
+F00434,L1060,bill,2026-09-25,seller,Star Bright Tools,Air compressor,2,252000,AI689278;AI711747,
+F00435,L1060,bill,2026-09-24,seller,River Prime Machines,Cooling unit,1,244000,CO668890,
+F00436,L1060,bill,2026-09-22,seller,River Sun Supplies,Mould,4,702000,MO430455;MO700237;MO943868;MO443514,
+F00437,L1060,delivery note,2026-11-25,seller,River Sun Supplies,Mould,4,,MO430455;MO700237;MO943868;MO443514,
+F00438,L1060,bill,2026-10-15,seller,Coral Eagle Tools,Moulding machine,1,1632000,MO154374,
+F00439,L3520,bill,2026-06-10,seller,Royal Coral Supplies,Mould,5,732500,MO604288;MO319848;MO666638;MO604276;MO502480,
+F00440,L3520,delivery note,2026-08-01,seller,Royal Coral Supplies,Mould,5,,MO604288;MO319848;MO666638;MO604276;MO502480,
+F00441,L3520,photo,2026-08-12,borrower,,Mould,5,,MO604288;MO319848;MO666638;MO604276;MO502480,in place and working
+F00442,L3520,bill,2026-06-01,seller,River Eagle Supplies,Air compressor,2,232000,AI764613;AI655894,
+F00443,L3520,delivery note,2026-08-03,seller,River Eagle Supplies,Air compressor,2,,AI764613;AI655894,
+F00444,L3520,photo,2026-08-06,borrower,,Air compressor,2,,AI764613;AI655894,in place and working
+F00445,L3520,bill,2026-06-15,seller,River Sun Supplies,Moulding machine,1,1686000,MO205649,
+F00446,L3520,delivery note,2026-06-29,seller,River Sun Supplies,Moulding machine,1,,MO205649,
+F00447,L3520,photo,2026-07-01,borrower,,Moulding machine,1,,MO205649,in place and working
+F00448,L3520,bill,2026-05-19,seller,River Eagle Supplies,Cooling unit,1,237000,CO670522,
+F00449,L4178,bill,2026-10-08,seller,Hill Summit Machines,Mould,5,710000,MO881153;MO418776;MO289799;MO130016;MO340891,
+F00450,L4178,delivery note,2026-11-12,seller,Hill Summit Machines,Mould,5,,MO881153;MO418776;MO289799;MO130016;MO340891,
+F00451,L4178,visit,2026-11-14,bank visitor,,Mould,5,,MO881153;MO418776;MO289799;MO130016;MO340891,in place and working
+F00452,L4178,bill,2026-09-29,seller,Hill Summit Machines,Air compressor,2,272000,AI811937;AI684109,
+F00453,L4178,delivery note,2026-11-04,seller,Hill Summit Machines,Air compressor,2,,AI811937;AI684109,
+F00454,L4178,visit,2026-11-10,outside checker,,Air compressor,2,,AI811937;AI684109,in place and working
+F00455,L4178,bill,2026-09-17,seller,Hill Summit Machines,Cooling unit,1,248500,CO611962,
+F00456,L4178,delivery note,2026-11-14,seller,Hill Summit Machines,Cooling unit,1,,CO611962,
+F00457,L4178,visit,2026-11-25,bank visitor,,Cooling unit,1,,CO611962,in place and working
+F00458,L6900,bill,2026-01-17,seller,Lotus Pearl Machines,Paint booth,1,401500,PA617638,
+F00459,L6900,delivery note,2026-02-12,seller,Lotus Pearl Machines,Paint booth,1,,PA617638,
+F00460,L6900,photo,2026-02-16,borrower,,Paint booth,1,,PA167638,in place and working
+F00461,L6900,bill,2026-01-14,seller,Lotus Pearl Machines,Drill machine,5,155000,DR508576;DR307119;DR579783;DR344479;DR296785,
+F00462,L6900,delivery note,2026-01-15,seller,Lotus Pearl Machines,Drill machine,5,,DR508576;DR307119;DR579783;DR344479;DR296785,
+F00463,L6900,photo,2026-01-22,borrower,,Drill machine,5,,DR508576;DR307119;DR579783;DR344479;DR296785,in place and working
+F00464,L6900,bill,2025-12-30,seller,Eagle Metro Traders,Edge machine,1,282000,ED665269,
+F00465,L6900,delivery note,2026-02-13,seller,Eagle Metro Traders,Edge machine,1,,ED665269,
+F00466,L6900,visit,2026-02-16,bank visitor,,Edge machine,1,,ED665269,in place and working
+F00467,L6900,bill,2026-01-08,seller,Silver Hill Traders,Wood cutting machine,2,376000,WO546084;WO712139,
+F00468,L6900,delivery note,2026-02-16,seller,Silver Hill Traders,Wood cutting machine,2,,WO546084;WO712139,
+F00469,L6900,visit,2026-02-19,bank visitor,,Wood cutting machine,2,,WO546084;WO712139,in place and working
+F00470,L7137,bill,2026-01-16,seller,Metro Royal Supplies,Cutting machine,1,466500,CU882168,
+F00471,L7137,delivery note,2026-03-28,seller,Metro Royal Supplies,Cutting machine,1,,CU882168,
+F00472,L7137,photo,2026-04-06,borrower,,Cutting machine,1,,CU882168,in place and working
+F00473,L7137,bill,2025-12-28,seller,Royal Lotus Machines,Welding set,4,180000,WE334295;WE876029;WE889912;WE727169,
+F00474,L7137,delivery note,2026-02-25,seller,Royal Lotus Machines,Welding set,4,,WE334295;WE876029;WE889912;WE727169,
+F00475,L7137,photo,2026-03-07,borrower,,Welding set,4,,WE334295;WE876029;WE889912;WE727169,in place and working
+F00476,L7137,bill,2025-12-31,seller,Pearl Royal Works,Lathe machine,2,1198000,LA520659;LA905372,
+F00477,L7137,delivery note,2026-02-13,seller,Pearl Royal Works,Lathe machine,2,,LA520659;LA905372,
+F00478,L7137,visit,2026-02-24,bank visitor,,Lathe machine,2,,LA520659;LA905372,in place and working
+F00479,L5716,bill,2026-03-26,seller,Prime Maple Works,Edge machine,1,318000,ED795210,
+F00480,L5716,delivery note,2026-05-03,seller,Prime Maple Works,Edge machine,1,,ED795210,
+F00481,L5716,visit,2026-05-11,outside checker,,Edge machine,1,,ED795210,in place and working
+F00482,L5716,bill,2026-03-05,seller,Summit Lotus Supplies,Paint booth,1,354000,PA869956,
+F00483,L5716,delivery note,2026-05-19,seller,Summit Lotus Supplies,Paint booth,1,,PA869956,
+F00484,L5716,visit,2026-05-29,outside checker,,Paint booth,1,,PA869956,in place and working
+F00485,L5716,bill,2026-03-15,seller,Delta Prime Supplies,Drill machine,7,227500,DR839994;DR392388;DR740233;DR190189;DR255960;DR991723;DR207323,
+F00486,L5716,delivery note,2026-04-03,seller,Delta Prime Supplies,Drill machine,7,,DR839994;DR392388;DR740233;DR190189;DR255960;DR991723;DR207323,
+F00487,L5716,visit,2026-04-13,outside checker,,Drill machine,7,,DR839994;DR392388;DR740233;DR190189;DR255960;DR991723;DR207323,in place and working
+F00488,L2954,bill,2026-08-23,seller,Eagle Metro Traders,Edge machine,1,323500,ED708971,
+F00489,L2954,delivery note,2026-09-06,seller,Eagle Metro Traders,Edge machine,1,,ED708971,
+F00490,L2954,visit,2026-09-12,bank visitor,,Edge machine,1,,ED708971,in place and working
+F00491,L2954,bill,2026-08-08,seller,Silver Bright Traders,Wood cutting machine,2,522000,WO857646;WO512854,
+F00492,L2954,delivery note,2026-11-03,seller,Silver Bright Traders,Wood cutting machine,2,,WO857646;WO512854,
+F00493,L2954,visit,2026-11-08,bank visitor,,Wood cutting machine,2,,WO857646;WO512854,in place and working
+F00494,L2954,bill,2026-08-19,seller,Lotus Pearl Machines,Drill machine,6,246000,DR133419;DR455263;DR572749;DR212295;DR896508;DR668323,
+F00495,L2954,delivery note,2026-09-24,seller,Lotus Pearl Machines,Drill machine,6,,DR133419;DR455263;DR572749;DR212295;DR896508;DR668323,
+F00496,L2954,visit,2026-10-05,bank visitor,,Drill machine,6,,DR133419;DR455263;DR572749;DR212295;DR896508;DR668323,in place and working
+F00497,L2954,bill,2026-08-13,seller,Silver Bright Traders,Paint booth,1,400500,PA732983,
+F00498,L2954,delivery note,2026-09-24,seller,Silver Bright Traders,Paint booth,1,,PA732983,
+F00499,L2954,visit,2026-09-28,outside checker,,Paint booth,1,,PA732983,in place and working
+F00500,L2103,bill,2026-04-23,seller,Lotus River Supplies,Button machine,2,145000,BU454871;BU586481,
+F00501,L2103,delivery note,2026-08-07,seller,Lotus River Supplies,Button machine,2,,BU454871;BU586481,
+F00502,L2103,bill,2026-04-29,seller,Lotus River Supplies,Sewing machine,15,570000,SE770270;SE156476;SE877521;SE136961;SE424143;SE899315;SE381703;SE207505;SE881174;SE595531;SE725312;SE143203;SE870523;SE503705;SE798009,
+F00503,L2103,delivery note,2026-07-19,seller,Lotus River Supplies,Sewing machine,15,,SE770270;SE156476;SE877521;SE136961;SE424143;SE899315;SE381703;SE207505;SE881174;SE595531;SE725312;SE143203;SE870523;SE503705;SE798009,
+F00504,L2103,bill,2026-05-03,seller,Lotus River Supplies,Fabric cutter,2,181000,FA287198;FA150703,
+F00505,L8750,bill,2026-07-24,seller,Hill Summit Machines,Mould,3,496500,MO307207;MO166027;MO452356,
+F00506,L8750,delivery note,2026-09-16,seller,Hill Summit Machines,Mould,3,,MO307207;MO166027;MO452356,
+F00507,L8750,photo,2026-09-18,borrower,,Mould,3,,MO307207;MO166027;MO452356,in place and working
+F00508,L8750,bill,2026-07-09,seller,River Prime Machines,Moulding machine,1,245000,MO225851,
+F00509,L8750,delivery note,2026-09-17,seller,River Prime Machines,Moulding machine,1,,MO225851,
+F00510,L8750,visit,2026-09-23,bank visitor,,Moulding machine,1,,MO225851,in place and working
+F00511,L8750,bill,2026-07-11,seller,River Eagle Supplies,Air compressor,2,182000,AI246503;AI874002,
+F00512,L8750,delivery note,2026-09-17,seller,River Eagle Supplies,Air compressor,2,,AI246503;AI874002,
+F00513,L8750,photo,2026-09-22,borrower,,Air compressor,2,,AI246503;AI874002,in place and working
+F00514,L8745,bill,2026-10-15,seller,Prime Hill Supplies,Moulding machine,1,2493000,MO365751,
+F00515,L8745,bill,2026-10-27,seller,Royal Coral Supplies,Cooling unit,1,240000,CO324156,
+F00516,L8745,bill,2026-10-31,seller,Royal Coral Supplies,Air compressor,2,181000,AI207277;AI903631,
+F00517,L6593,bill,2026-02-14,seller,Union Pearl Works,Lifting crane,1,304500,LI874337,
+F00518,L6593,delivery note,2026-04-29,seller,Union Pearl Works,Lifting crane,1,,LI874337,
+F00519,L6593,bill,2026-03-06,seller,Maple Prime Tools,Lathe machine,2,925000,LA963866;LA766887,
+F00520,L6593,delivery note,2026-03-29,seller,Maple Prime Tools,Lathe machine,2,,LA963866;LA766887,
+F00521,L6593,visit,2026-04-06,bank visitor,,Lathe machine,2,,LA963866;LA766887,in place and working
+F00522,L6593,bill,2026-03-15,seller,Maple Prime Tools,Cutting machine,1,492000,CU312001,
+F00523,L6593,delivery note,2026-04-02,seller,Maple Prime Tools,Cutting machine,1,,CU312001,
+F00524,L6593,visit,2026-04-09,bank visitor,,Cutting machine,1,,CU312001,in place and working
+F00525,L2833,bill,2026-03-30,seller,Silver Bright Supplies,Cold storage unit,1,894500,CO619797,
+F00526,L2833,delivery note,2026-07-02,seller,Silver Bright Supplies,Cold storage unit,1,,CO619797,
+F00527,L2833,photo,2026-07-10,borrower,,Cold storage unit,1,,CO619797,in place and working
+F00528,L2833,bill,2026-04-04,seller,Delta Hill Traders,Weighing machine,8,140000,WE213261;WE485891;WE246335;WE256411;WE874865;WE430231;WE797335;WE112420,
+F00529,L2833,delivery note,2026-06-20,seller,Delta Hill Traders,Weighing machine,8,,WE213261;WE485891;WE246335;WE256411;WE874865;WE430231;WE797335;WE112420,
+F00530,L2833,visit,2026-06-25,bank visitor,,Weighing machine,8,,WE213261;WE485891;WE246335;WE256411;WE874865;WE430231;WE797335;WE112420,in place and working
+F00531,L2833,bill,2026-04-14,seller,Royal River Tools,Packing machine,2,1051000,PA666289;PA667576,
+F00532,L2833,delivery note,2026-05-26,seller,Royal River Tools,Packing machine,2,,PA666289;PA667576,
+F00533,L2833,visit,2026-06-06,outside checker,,Packing machine,2,,PA666289;PA667576,in place and working
+F00534,L2833,bill,2026-03-29,seller,Royal River Tools,Sealing machine,5,285000,SE958757;SE804250;SE752542;SE914249;SE342052,
+F00535,L2833,delivery note,2026-05-03,seller,Royal River Tools,Sealing machine,5,,SE958757;SE804250;SE752542;SE914249;SE342052,
+F00536,L2833,visit,2026-05-14,outside checker,,Sealing machine,5,,SE958757;SE804250;SE752542;SE914249;SE342052,in place and working
+F00537,L6745,bill,2026-07-29,seller,Maple Prime Tools,Welding set,6,393000,WE767958;WE722927;WE778646;WE801728;WE309521;WE473992,
+F00538,L6745,delivery note,2026-09-03,seller,Maple Prime Tools,Welding set,6,,WE767958;WE722927;WE778646;WE801728;WE309521;WE473992,
+F00539,L6745,photo,2026-09-15,borrower,,Welding set,6,,WE767958;WE722927;WE778646;WE801728;WE309521;WE473992,in place and working
+F00540,L6745,bill,2026-08-21,seller,Metro Royal Supplies,Cutting machine,1,489000,CU787290,
+F00541,L6745,delivery note,2026-10-03,seller,Metro Royal Supplies,Cutting machine,1,,CU787290,
+F00542,L6745,visit,2026-10-10,outside checker,,Cutting machine,1,,CU787290,in place and working
+F00543,L6745,bill,2026-08-16,seller,Prime Silver Supplies,Lathe machine,2,917000,LA941931;LA561779,
+F00544,L6745,delivery note,2026-10-11,seller,Prime Silver Supplies,Lathe machine,2,,LA941931;LA561779,
+F00545,L6745,visit,2026-10-17,outside checker,,Lathe machine,2,,LA941931;LA561779,in place and working
+F00546,L6745,bill,2026-07-29,seller,Pearl Royal Works,Lifting crane,1,270500,LI206179,
+F00547,L6745,delivery note,2026-08-20,seller,Pearl Royal Works,Lifting crane,1,,LI206179,
+F00548,L6745,visit,2026-08-25,bank visitor,,Lifting crane,1,,LI206179,in place and working
+F00549,L8394,bill,2026-09-23,seller,Lotus Bright Works,Weighing machine,7,171500,WE657560;WE916425;WE759985;WE950550;WE699796;WE257849;WE912021,
+F00550,L8394,delivery note,2026-09-24,seller,Lotus Bright Works,Weighing machine,7,,WE657560;WE916425;WE759985;WE950550;WE699796;WE257849;WE912021,
+F00551,L8394,visit,2026-10-05,bank visitor,,Weighing machine,6,,WE657560;WE916425;WE759985;WE950550;WE699796;WE257849,in place and working
+F00552,L8394,bill,2026-09-09,seller,Maple River Traders,Cold storage unit,1,567500,CO672940,
+F00553,L8394,delivery note,2026-11-09,seller,Maple River Traders,Cold storage unit,1,,CO672940,
+F00554,L8394,visit,2026-11-12,bank visitor,,Cold storage unit,1,,CO672940,in place and working
+F00555,L8394,bill,2026-09-19,seller,Eagle Summit Supplies,Packing machine,2,936000,PA429316;PA212276,
+F00556,L8394,delivery note,2026-09-27,seller,Eagle Summit Supplies,Packing machine,2,,PA429316;PA212276,
+F00557,L8394,visit,2026-10-01,outside checker,,Packing machine,2,,PA429316;PA212276,in place and working
+F00558,L7598,bill,2026-02-24,seller,Union Delta Machines,Cutting machine,1,525500,CU519120,
+F00559,L7598,delivery note,2026-04-10,seller,Union Delta Machines,Cutting machine,1,,CU519120,
+F00560,L7598,photo,2026-04-21,borrower,,Cutting machine,1,,CU519120,in place and working
+F00561,L7598,bill,2026-02-14,seller,Prime Silver Supplies,Welding set,6,402000,WE399714;WE462435;WE726749;WE842600;WE673541;WE867614,
+F00562,L7598,delivery note,2026-03-18,seller,Prime Silver Supplies,Welding set,6,,WE399714;WE462435;WE726749;WE842600;WE673541;WE867614,
+F00563,L7598,visit,2026-03-27,bank visitor,,Welding set,6,,WE399714;WE462435;WE726749;WE842600;WE673541;WE867614,in place and working
+F00564,L7598,bill,2026-02-21,seller,Union Hill Supplies,Lathe machine,2,1064000,LA635223;LA906628,
+F00565,L7598,delivery note,2026-03-18,seller,Union Hill Supplies,Lathe machine,2,,LA635223;LA906628,
+F00566,L7598,visit,2026-03-26,bank visitor,,Lathe machine,2,,LA635223;LA906628,in place and working
+F00567,L8192,bill,2026-03-10,seller,Coral Eagle Tools,Air compressor,2,192000,AI427960;AI538625,
+F00568,L8192,delivery note,2026-04-23,seller,Coral Eagle Tools,Air compressor,2,,AI427960;AI538625,
+F00569,L8192,visit,2026-04-30,bank visitor,,Air compressor,2,,AI427960;AI538625,in place and working
+F00570,L8192,bill,2026-03-09,seller,Star Bright Tools,Moulding machine,5,952500,MO128560;MO938896;MO632656;MO814485;MO844709,
+F00571,L8192,delivery note,2026-03-22,seller,Star Bright Tools,Moulding machine,5,,MO128560;MO938896;MO632656;MO814485;MO844709,
+F00572,L8192,visit,2026-04-03,outside checker,,Moulding machine,5,,MO128560;MO938896;MO632656;MO814485;MO844709,in place and working
+F00573,L8192,bill,2026-02-18,seller,Hill Delta Tools,Cooling unit,1,229500,CO528962,
+F00574,L8192,delivery note,2026-05-16,seller,Hill Delta Tools,Cooling unit,1,,CO528962,
+F00575,L8192,visit,2026-05-27,outside checker,,Cooling unit,1,,CO528962,in place and working
+F00576,L2212,bill,2026-04-28,seller,Eagle Sun Machines,Steam iron table,5,275000,ST803404;ST465442;ST844492;ST276307;ST869439,
+F00577,L2212,delivery note,2026-05-28,seller,Eagle Sun Machines,Steam iron table,5,,ST803404;ST465442;ST844492;ST276307;ST869439,
+F00578,L2212,visit,2026-06-08,outside checker,,Steam iron table,5,,ST803404;ST465442;ST844492;ST276307;ST869439,in place and working
+F00579,L2212,bill,2026-04-22,seller,Eagle Sun Machines,Button machine,3,276000,BU609270;BU491237;BU511790,
+F00580,L2212,delivery note,2026-06-13,seller,Eagle Sun Machines,Button machine,3,,BU609270;BU491237;BU511790,
+F00581,L2212,visit,2026-06-23,outside checker,,Button machine,3,,BU609270;BU491237;BU511790,in place and working
+F00582,L2212,bill,2026-04-22,seller,Star Coral Machines,Fabric cutter,2,209000,FA928632;FA472020,
+F00583,L2212,delivery note,2026-05-23,seller,Star Coral Machines,Fabric cutter,2,,FA928632;FA472020,
+F00584,L2212,photo,2026-05-29,borrower,,Fabric cutter,2,,FA928632;FA472020,in place and working
+F00585,L1679,bill,2026-09-20,seller,Maple Union Supplies,Drill machine,5,267500,DR522759;DR179505;DR829807;DR253637;DR707920,
+F00586,L1679,bill,2026-09-27,seller,Maple Union Supplies,Wood cutting machine,2,431000,WO554323;WO959644,
+F00587,L1679,bill,2026-09-19,seller,Maple Union Supplies,Paint booth,1,453500,PA138676,
+F00588,L1679,delivery note,2026-10-25,seller,Maple Union Supplies,Paint booth,1,,PA138676,
+F00589,L9915,bill,2026-06-28,seller,Delta Lotus Works,Power backup unit,2,1286000,PO521642;PO498265,
+F00590,L9915,delivery note,2026-08-26,seller,Delta Lotus Works,Power backup unit,2,,PO521642;PO498265,
+F00591,L9915,visit,2026-09-03,bank visitor,,Power backup unit,2,,PO521642;PO498265,in place and working
+F00592,L9915,bill,2026-06-28,seller,Maple Prime Tools,Lifting crane,1,255000,LI379319,
+F00593,L9915,delivery note,2026-08-02,seller,Maple Prime Tools,Lifting crane,1,,LI379319,
+F00594,L9915,photo,2026-08-04,borrower,,Lifting crane,1,,LI379319,in place and working
+F00595,L9915,bill,2026-06-13,seller,Delta Lotus Works,Welding set,5,245000,WE625951;WE181796;WE843852;WE656592;WE738304,
+F00596,L9915,delivery note,2026-07-29,seller,Delta Lotus Works,Welding set,5,,WE625951;WE181796;WE843852;WE656592;WE738304,
+F00597,L9915,photo,2026-08-03,borrower,,Welding set,5,,WE625951;WE181796;WE843852;WE656592;WE738304,in place and working
+F00598,L9915,bill,2026-07-01,seller,Union Hill Supplies,Cutting machine,1,460000,CU886194,
+F00599,L9915,delivery note,2026-07-06,seller,Union Hill Supplies,Cutting machine,1,,CU886194,
+F00600,L9915,visit,2026-07-08,bank visitor,,Cutting machine,1,,CU886194,in place and working
+F00601,L1204,bill,2026-04-19,seller,Eagle Sun Machines,Sewing machine,16,496000,SE948405;SE735826;SE780090;SE778397;SE638625;SE338705;SE906914;SE362716;SE457858;SE427865;SE540849;SE512847;SE354498;SE868678;SE852965;SE622124,
+F00602,L1204,delivery note,2026-05-26,seller,Eagle Sun Machines,Sewing machine,16,,SE948405;SE735826;SE780090;SE778397;SE638625;SE338705;SE906914;SE362716;SE457858;SE427865;SE540849;SE512847;SE354498;SE868678;SE852965;SE622124,
+F00603,L1204,photo,2026-06-05,borrower,,Sewing machine,16,,SE948405;SE735826;SE780090;SE778397;SE638625;SE338705;SE906914;SE362716;SE457858;SE427865;SE540849;SE512847;SE354498;SE868678;SE852965;SE622124,in place and working
+F00604,L1204,bill,2026-03-29,seller,Eagle Sun Machines,Button machine,2,219000,BU716672;BU393587,
+F00605,L1204,delivery note,2026-05-17,seller,Eagle Sun Machines,Button machine,2,,BU716672;BU393587,
+F00606,L1204,photo,2026-05-26,borrower,,Button machine,2,,BU716672;BU393587,in place and working
+F00607,L1204,bill,2026-04-23,seller,Lotus Star Traders,Power backup unit,2,225000,PO644246;PO166792,
+F00608,L1204,delivery note,2026-06-22,seller,Lotus Star Traders,Power backup unit,2,,PO644246;PO166792,
+F00609,L1204,visit,2026-07-03,outside checker,,Power backup unit,2,,PO644246;PO166792,in place and working
+F00610,L1204,bill,2026-04-22,seller,Prime Prime Works,Steam iron table,7,371000,ST570601;ST322422;ST767388;ST554173;ST410332;ST772326;ST500082,
+F00611,L1204,delivery note,2026-05-30,seller,Prime Prime Works,Steam iron table,7,,ST570601;ST322422;ST767388;ST554173;ST410332;ST772326;ST500082,
+F00612,L1204,visit,2026-06-11,outside checker,,Steam iron table,7,,ST570601;ST322422;ST767388;ST554173;ST410332;ST772326;ST500082,in place and working
+F00613,L2941,bill,2026-10-21,seller,Prime Silver Supplies,Power backup unit,1,263500,PO329219,
+F00614,L2941,delivery note,2026-11-03,seller,Prime Silver Supplies,Power backup unit,1,,PO329219,
+F00615,L2941,visit,2026-11-14,outside checker,,Power backup unit,1,,PO329219,in place and working
+F00616,L2941,bill,2026-10-01,seller,Maple Prime Tools,Cutting machine,1,540000,CU797342,
+F00617,L2941,delivery note,2026-10-29,seller,Maple Prime Tools,Cutting machine,1,,CU797342,
+F00618,L2941,visit,2026-11-01,bank visitor,,Cutting machine,1,,CU797342,in place and working
+F00619,L2941,bill,2026-09-29,seller,Prime Silver Supplies,Welding set,5,362500,WE290194;WE790129;WE878424;WE224464;WE211278,
+F00620,L2941,delivery note,2026-11-02,seller,Prime Silver Supplies,Welding set,5,,WE290194;WE790129;WE878424;WE224464;WE211278,
+F00621,L2941,visit,2026-11-10,outside checker,,Welding set,5,,WE290194;WE790129;WE878424;WE224464;WE211278,in place and working
+F00622,L2941,bill,2026-10-11,seller,Maple Prime Tools,Lathe machine,2,1133000,LA553363;LA959778,
+F00623,L2941,delivery note,2026-11-04,seller,Maple Prime Tools,Lathe machine,2,,LA553363;LA959778,
+F00624,L2941,visit,2026-11-16,bank visitor,,Lathe machine,2,,LA553363;LA959778,in place and working
+F00625,L2585,bill,2026-05-14,seller,Summit Star Works,Button machine,4,320000,BU750670;BU185578;BU126019;BU573405,
+F00626,L2585,delivery note,2026-06-05,seller,Summit Star Works,Button machine,4,,BU750670;BU185578;BU126019;BU573405,
+F00627,L2585,visit,2026-06-07,bank visitor,,Button machine,4,,BU750670;BU185578;BU126019;BU573405,in place and working
+F00628,L2585,bill,2026-05-19,seller,Prime Prime Works,Steam iron table,4,204000,ST477993;ST142016;ST681280;ST646310,
+F00629,L2585,delivery note,2026-07-21,seller,Prime Prime Works,Steam iron table,4,,ST477993;ST142016;ST681280;ST646310,
+F00630,L2585,visit,2026-07-27,outside checker,,Steam iron table,4,,ST477993;ST142016;ST681280;ST646310,in place and working
+F00631,L2585,bill,2026-04-30,seller,Lotus Star Traders,Sewing machine,26,1079000,SE741885;SE665202;SE848455;SE544241;SE543721;SE608962;SE684267;SE467480;SE513312;SE803099;SE507304;SE379404;SE282340;SE173873;SE845673;SE744871;SE543104;SE843003;SE629560;SE465622;SE511923;SE887270;SE387028;SE446756;SE882204;SE716719,
+F00632,L2585,delivery note,2026-05-20,seller,Lotus Star Traders,Sewing machine,26,,SE741885;SE665202;SE848455;SE544241;SE543721;SE608962;SE684267;SE467480;SE513312;SE803099;SE507304;SE379404;SE282340;SE173873;SE845673;SE744871;SE543104;SE843003;SE629560;SE465622;SE511923;SE887270;SE387028;SE446756;SE882204;SE716719,
+F00633,L2585,visit,2026-05-25,bank visitor,,Sewing machine,26,,SE741885;SE665202;SE848455;SE544241;SE543721;SE608962;SE684267;SE467480;SE513312;SE803099;SE507304;SE379404;SE282340;SE173873;SE845673;SE744871;SE543104;SE843003;SE629560;SE465622;SE511923;SE887270;SE387028;SE446756;SE882204;SE716719,in place and working
+F00634,L9974,bill,2026-03-30,seller,Star Bright Tools,Mould,5,902500,MO541007;MO603343;MO264057;MO636173;MO846747,
+F00635,L9974,delivery note,2026-05-18,seller,Star Bright Tools,Mould,5,,MO541007;MO603343;MO264057;MO636173;MO846747,
+F00636,L9974,visit,2026-05-28,bank visitor,,Mould,5,,MO541007;MO603343;MO264057;MO636173;MO846747,in place and working
+F00637,L9974,bill,2026-03-09,seller,River Sun Supplies,Moulding machine,1,1226500,MO800467,
+F00638,L9974,delivery note,2026-04-05,seller,River Sun Supplies,Moulding machine,1,,MO800467,
+F00639,L9974,photo,2026-04-07,borrower,,Moulding machine,1,,MO800467,in place and working
+F00640,L9974,bill,2026-03-19,seller,Hill Delta Tools,Air compressor,2,224000,AI903722;AI325365,
+F00641,L9974,delivery note,2026-05-08,seller,Hill Delta Tools,Air compressor,2,,AI903722;AI325365,
+F00642,L9974,photo,2026-05-15,borrower,,Air compressor,2,,AI903722;AI325365,in place and working
+F00643,L1096,bill,2026-03-02,seller,Sun Green Tools,Steam iron table,4,210000,ST161103;ST885828;ST134378;ST307468,
+F00644,L1096,delivery note,2026-03-18,seller,Sun Green Tools,Steam iron table,4,,ST161103;ST885828;ST134378;ST307468,
+F00645,L1096,photo,2026-03-30,borrower,,Steam iron table,4,,ST161103;ST885828;ST134378;ST307468,in place and working
+F00646,L1096,bill,2026-02-21,seller,Maple Summit Tools,Power backup unit,15,495000,PO214811;PO333135;PO288043;PO273219;PO539427;PO384458;PO975322;PO231572;PO282967;PO354640;PO870673;PO587158;PO676500;PO903891;PO263178,
+F00647,L1096,delivery note,2026-03-09,seller,Maple Summit Tools,Power backup unit,15,,PO214811;PO333135;PO288043;PO273219;PO539427;PO384458;PO975322;PO231572;PO282967;PO354640;PO870673;PO587158;PO676500;PO903891;PO263178,
+F00648,L1096,visit,2026-03-16,outside checker,,Power backup unit,15,,PO214811;PO333135;PO288043;PO273219;PO539427;PO384458;PO975322;PO231572;PO282967;PO354640;PO870673;PO587158;PO676500;PO903891;PO263178,in place and working
+F00649,L1096,bill,2026-03-10,seller,Green Summit Works,Fabric cutter,2,189000,FA397643;FA772177,
+F00650,L1096,delivery note,2026-05-18,seller,Green Summit Works,Fabric cutter,2,,FA397643;FA772177,
+F00651,L1096,visit,2026-05-28,outside checker,,Fabric cutter,2,,FA397643;FA772177,in place and working
+F00652,L1096,bill,2026-03-07,seller,Star Coral Machines,Button machine,2,211000,BU562497;BU211301,
+F00653,L1096,delivery note,2026-04-20,seller,Star Coral Machines,Button machine,2,,BU562497;BU211301,
+F00654,L1096,visit,2026-04-30,outside checker,,Button machine,2,,BU562497;BU211301,in place and working
+F00655,L8212,bill,2025-12-30,seller,Summit Lotus Supplies,Edge machine,1,280000,ED389113,
+F00656,L8212,delivery note,2026-02-13,seller,Summit Lotus Supplies,Edge machine,1,,ED389113,
+F00657,L8212,photo,2026-02-21,borrower,,Edge machine,1,,ED389113,in place and working
+F00658,L8212,bill,2025-12-20,seller,Delta Prime Supplies,Power backup unit,1,366500,PO804062,
+F00659,L8212,delivery note,2026-01-31,seller,Delta Prime Supplies,Power backup unit,1,,PO804062,
+F00660,L8212,visit,2026-02-05,outside checker,,Power backup unit,1,,PO804062,in place and working
+F00661,L8212,bill,2026-01-10,seller,Lotus Pearl Machines,Drill machine,4,198000,DR747582;DR977165;DR478865;DR654702,
+F00662,L8212,delivery note,2026-01-27,seller,Lotus Pearl Machines,Drill machine,4,,DR747582;DR977165;DR478865;DR654702,
+F00663,L8212,visit,2026-01-30,bank visitor,,Drill machine,4,,DR747582;DR977165;DR478865;DR654702,in place and working
+F00664,L8212,bill,2026-01-09,seller,Lotus Pearl Machines,Wood cutting machine,2,450000,WO718822;WO804559,
+F00665,L8212,delivery note,2026-02-15,seller,Lotus Pearl Machines,Wood cutting machine,2,,WO718822;WO804559,
+F00666,L8212,visit,2026-02-17,bank visitor,,Wood cutting machine,2,,WO718822;WO804559,in place and working
+F00667,L4328,bill,2026-06-29,seller,Eagle Summit Supplies,Weighing machine,9,184500,WE907500;WE713064;WE445806;WE507746;WE595003;WE756614;WE748792;WE849169;WE911137,
+F00668,L4328,delivery note,2026-09-19,seller,Eagle Summit Supplies,Weighing machine,9,,WE907500;WE713064;WE445806;WE507746;WE595003;WE756614;WE748792;WE849169;WE911137,
+F00669,L4328,visit,2026-09-28,outside checker,,Weighing machine,3,,WE907500;WE713064;WE445806,in place and working
+F00670,L4328,bill,2026-07-16,seller,Lotus Delta Traders,Sealing machine,5,345000,SE505880;SE318132;SE636079;SE349558;SE123904,
+F00671,L4328,delivery note,2026-07-17,seller,Lotus Delta Traders,Sealing machine,5,,SE505880;SE318132;SE636079;SE349558;SE123904,
+F00672,L4328,visit,2026-07-28,outside checker,,Sealing machine,5,,SE505880;SE318132;SE636079;SE349558;SE123904,in place and working
+F00673,L4328,bill,2026-07-08,seller,Eagle Summit Supplies,Cold storage unit,1,606500,CO726421,
+F00674,L4328,delivery note,2026-08-29,seller,Eagle Summit Supplies,Cold storage unit,1,,CO726421,
+F00675,L4328,visit,2026-09-08,outside checker,,Cold storage unit,1,,CO726421,in place and working
+F00676,L4328,bill,2026-07-19,seller,Silver Bright Supplies,Packing machine,2,1006000,PA476160;PA666044,
+F00677,L4328,delivery note,2026-08-24,seller,Silver Bright Supplies,Packing machine,2,,PA476160;PA666044,
+F00678,L4328,photo,2026-08-28,borrower,,Packing machine,2,,PA476160;PA666044,in place and working
+F00679,L8689,bill,2026-06-23,seller,Royal River Tools,Packing machine,2,1062000,PA617319;PA992534,
+F00680,L8689,delivery note,2026-08-27,seller,Royal River Tools,Packing machine,2,,PA617319;PA992534,
+F00681,L8689,photo,2026-09-06,borrower,,Packing machine,2,,PA617319;PA992534,in place and working
+F00682,L8689,bill,2026-06-20,seller,Bright Coral Works,Sealing machine,4,294000,SE635013;SE821833;SE954673;SE707539,
+F00683,L8689,delivery note,2026-07-05,seller,Bright Coral Works,Sealing machine,4,,SE635013;SE821833;SE954673;SE707539,
+F00684,L8689,visit,2026-07-13,outside checker,,Sealing machine,4,,SE635013;SE821833;SE954673;SE707539,in place and working
+F00685,L8689,bill,2026-06-17,seller,Lotus Bright Works,Cold storage unit,1,474500,CO728533,
+F00686,L8689,delivery note,2026-07-22,seller,Lotus Bright Works,Cold storage unit,1,,CO728533,
+F00687,L8689,visit,2026-07-28,bank visitor,,Cold storage unit,1,,CO728533,in place and working
+F00688,L8689,bill,2026-07-03,seller,Silver Bright Supplies,Weighing machine,8,396000,WE770216;WE564495;WE327128;WE677925;WE638250;WE669121;WE486034;WE971395,
+F00689,L8689,delivery note,2026-07-26,seller,Silver Bright Supplies,Weighing machine,8,,WE770216;WE564495;WE327128;WE677925;WE638250;WE669121;WE486034;WE971395,
+F00690,L8689,visit,2026-08-03,outside checker,,Weighing machine,8,,WE770216;WE564495;WE327128;WE677925;WE638250;WE669121;WE486034;WE971395,in place and working
+F00691,L2266,bill,2026-01-10,seller,Summit Star Works,Sewing machine,18,702000,SE443722;SE820200;SE342580;SE675658;SE861268;SE420678;SE863389;SE563543;SE895991;SE900858;SE859414;SE643572;SE181613;SE963405;SE286000;SE836410;SE859034;SE573613,
+F00692,L2266,delivery note,2026-04-01,seller,Summit Star Works,Sewing machine,18,,SE443722;SE820200;SE342580;SE675658;SE861268;SE420678;SE863389;SE563543;SE895991;SE900858;SE859414;SE643572;SE181613;SE963405;SE286000;SE836410;SE859034;SE573613,
+F00693,L2266,visit,2026-04-03,bank visitor,,Sewing machine,18,,SE443722;SE820200;SE342580;SE675658;SE861268;SE420678;SE863389;SE563543;SE895991;SE900858;SE859414;SE643572;SE181613;SE963405;SE286000;SE836410;SE859034;SE573613,in place and working
+F00694,L2266,bill,2026-01-24,seller,Eagle Sun Machines,Button machine,2,371000,BU632848;BU774143,
+F00695,L2266,delivery note,2026-02-10,seller,Eagle Sun Machines,Button machine,2,,BU632848;BU774143,
+F00696,L2266,photo,2026-02-16,borrower,,Button machine,2,,BU632848;BU774143,in place and working
+F00697,L2266,bill,2026-01-04,seller,Green Summit Works,Fabric cutter,2,181000,FA460058;FA847789,
+F00698,L2266,delivery note,2026-03-07,seller,Green Summit Works,Fabric cutter,2,,FA460058;FA847789,
+F00699,L2266,visit,2026-03-12,outside checker,,Fabric cutter,2,,FA460058;FA847789,in place and working
+F00700,L7315,bill,2026-02-21,seller,River Sun Supplies,Mould,3,366000,MO972279;MO309613;MO576668,
+F00701,L7315,delivery note,2026-03-18,seller,River Sun Supplies,Mould,3,,MO972279;MO309613;MO576668,
+F00702,L7315,photo,2026-03-27,borrower,,Mould,3,,MO972279;MO309613;MO576668,in place and working
+F00703,L7315,bill,2026-02-08,seller,Coral Eagle Tools,Cooling unit,1,256500,CO460275,
+F00704,L7315,delivery note,2026-05-12,seller,Coral Eagle Tools,Cooling unit,1,,CO460275,
+F00705,L7315,photo,2026-05-18,borrower,,Cooling unit,1,,CO460275,in place and working
+F00706,L7315,bill,2026-02-26,seller,Hill Summit Machines,Moulding machine,1,1260000,MO939142,
+F00707,L7315,delivery note,2026-04-06,seller,Hill Summit Machines,Moulding machine,1,,MO939142,
+F00708,L7315,photo,2026-04-10,borrower,,Moulding machine,1,,MO939142,in place and working
+F00709,L1778,bill,2026-07-09,seller,Metro Hill Supplies,Edge machine,1,271000,ED349687,
+F00710,L1778,bill,2026-08-05,seller,Prime Maple Works,Paint booth,1,374000,PA183473,
+F00711,L1778,delivery note,2026-08-30,seller,Prime Maple Works,Paint booth,1,,PA183473,
+F00712,L1778,photo,2026-09-04,borrower,,Paint booth,1,,PA183473,in place and working
+F00713,L1778,bill,2026-08-11,seller,Eagle Metro Traders,Drill machine,4,158000,DR176068;DR704522;DR214582;DR650613,
+F00714,L1778,delivery note,2026-09-18,seller,Eagle Metro Traders,Drill machine,4,,DR176068;DR704522;DR214582;DR650613,
+F00715,L1778,visit,2026-09-26,outside checker,,Drill machine,4,,DR176068;DR704522;DR214582;DR650613,in place and working
+F00716,L1778,bill,2026-08-08,seller,Prime Maple Works,Wood cutting machine,2,365000,WO166686;WO100731,
+F00717,L1778,delivery note,2026-09-15,seller,Prime Maple Works,Wood cutting machine,2,,WO166686;WO100731,
+F00718,L1778,visit,2026-09-22,outside checker,,Wood cutting machine,2,,WO166686;WO100731,in place and working
+F00719,L7111,bill,2025-12-27,seller,Sun Green Tools,Sewing machine,14,518000,SE905544;SE985425;SE567710;SE263364;SE794079;SE517768;SE329157;SE419722;SE746581;SE446606;SE425081;SE367872;SE236532;SE357005,
+F00720,L7111,delivery note,2026-02-01,seller,Sun Green Tools,Sewing machine,14,,SE905544;SE985425;SE567710;SE263364;SE794079;SE517768;SE329157;SE419722;SE746581;SE446606;SE425081;SE367872;SE236532;SE357005,
+F00721,L7111,photo,2026-02-09,borrower,,Sewing machine,14,,SE905544;SE985425;SE567710;SE263364;SE794079;SE517768;SE329157;SE419722;SE746581;SE446606;SE425081;SE367872;SE236532;SE357005,in place and working
+F00722,L7111,bill,2025-12-03,seller,Green Summit Works,Fabric cutter,2,211000,FA356732;FA162132,
+F00723,L7111,bill,2025-12-22,seller,Lotus Star Traders,Steam iron table,7,297500,ST852006;ST833050;ST569497;ST433376;ST413218;ST702993;ST161977,
+F00724,L7111,delivery note,2026-02-25,seller,Lotus Star Traders,Steam iron table,7,,ST852006;ST833050;ST569497;ST433376;ST413218;ST702993;ST161977,
+F00725,L7111,visit,2026-03-08,bank visitor,,Steam iron table,7,,ST852006;ST833050;ST569497;ST433376;ST413218;ST702993;ST161977,in place and working
+F00726,L8508,bill,2026-05-27,seller,Lotus Bright Works,Weighing machine,9,216000,WE619661;WE786583;WE844965;WE514137;WE917191;WE347448;WE229537;WE689696;WE111959,
+F00727,L8508,delivery note,2026-06-11,seller,Lotus Bright Works,Weighing machine,9,,WE619661;WE786583;WE844965;WE514137;WE917191;WE347448;WE229537;WE689696;WE111959,
+F00728,L8508,photo,2026-06-13,borrower,,Weighing machine,9,,WE619661;WE786583;WE844965;WE514137;WE917191;WE347448;WE229537;WE689696;WE111959,in place and working
+F00729,L8508,bill,2026-05-28,seller,Bright Coral Works,Cold storage unit,1,557000,CO856269,
+F00730,L8508,delivery note,2026-06-22,seller,Bright Coral Works,Cold storage unit,1,,CO856269,
+F00731,L8508,visit,2026-06-29,outside checker,,Cold storage unit,1,,CO856269,in place and working
+F00732,L8508,bill,2026-06-02,seller,Silver Bright Supplies,Sealing machine,4,222000,SE470836;SE124547;SE591869;SE778780,
+F00733,L8508,delivery note,2026-06-02,seller,Silver Bright Supplies,Sealing machine,4,,SE470836;SE124547;SE591869;SE778780,
+F00734,L8508,visit,2026-06-09,bank visitor,,Sealing machine,4,,SE470836;SE124547;SE591869;SE778780,in place and working
+F00735,L8851,bill,2025-12-03,seller,Lotus Star Traders,Sewing machine,20,600000,SE406063;SE993645;SE794527;SE659625;SE161250;SE792790;SE583349;SE701809;SE175163;SE166030;SE224352;SE883757;SE900713;SE135453;SE648451;SE735225;SE582768;SE302482;SE335335;SE266071,
+F00736,L8851,delivery note,2025-12-26,seller,Lotus Star Traders,Sewing machine,20,,SE406063;SE993645;SE794527;SE659625;SE161250;SE792790;SE583349;SE701809;SE175163;SE166030;SE224352;SE883757;SE900713;SE135453;SE648451;SE735225;SE582768;SE302482;SE335335;SE266071,
+F00737,L8851,photo,2026-01-02,borrower,,Sewing machine,20,,SE406063;SE993645;SE794527;SE659625;SE161250;SE792790;SE583349;SE701809;SE175163;SE166030;SE224352;SE883757;SE900713;SE135453;SE648451;SE735225;SE582768;SE302482;SE335335;SE266071,in place and working
+F00738,L8851,bill,2025-12-12,seller,Lotus Star Traders,Fabric cutter,2,460000,FA427133;FA786828,
+F00739,L8851,delivery note,2026-02-14,seller,Lotus Star Traders,Fabric cutter,2,,FA427133;FA786828,
+F00740,L8851,visit,2026-02-21,bank visitor,,Fabric cutter,2,,FA427133;FA786828,in place and working
+F00741,L8851,bill,2025-12-01,seller,Maple Summit Tools,Steam iron table,4,204000,ST585677;ST180106;ST522483;ST712748,
+F00742,L8851,delivery note,2026-01-01,seller,Maple Summit Tools,Steam iron table,4,,ST585677;ST180106;ST522483;ST712748,
+F00743,L8851,photo,2026-01-09,borrower,,Steam iron table,4,,ST585677;ST180106;ST522483;ST712748,in place and working
+F00744,L5124,bill,2026-06-08,seller,Sun Green Tools,Sewing machine,19,779000,SE182347;SE259349;SE700944;SE552576;SE969910;SE807426;SE142791;SE362220;SE409761;SE223277;SE208411;SE622415;SE854250;SE500406;SE523690;SE172088;SE379284;SE457212;SE478821,
+F00745,L5124,delivery note,2026-08-08,seller,Sun Green Tools,Sewing machine,19,,SE182347;SE259349;SE700944;SE552576;SE969910;SE807426;SE142791;SE362220;SE409761;SE223277;SE208411;SE622415;SE854250;SE500406;SE523690;SE172088;SE379284;SE457212;SE478821,
+F00746,L5124,photo,2026-08-15,borrower,,Sewing machine,19,,SE182347;SE259349;SE700944;SE552576;SE969910;SE807426;SE142791;SE362220;SE409761;SE223277;SE208411;SE622415;SE854250;SE500406;SE523690;SE172088;SE379284;SE457212;SE478821,in place and working
+F00747,L5124,bill,2026-06-05,seller,Lotus Star Traders,Button machine,3,294000,BU810185;BU868441;BU321943,
+F00748,L5124,delivery note,2026-07-24,seller,Lotus Star Traders,Button machine,3,,BU810185;BU868441;BU321943,
+F00749,L5124,visit,2026-08-04,bank visitor,,Button machine,3,,BU810185;BU868441;BU321943,in place and working
+F00750,L5124,bill,2026-06-16,seller,Pearl Bright Traders,Steam iron table,7,294000,ST196901;ST192525;ST748623;ST513387;ST315606;ST780492;ST977593,
+F00751,L5124,delivery note,2026-09-06,seller,Pearl Bright Traders,Steam iron table,7,,ST196901;ST192525;ST748623;ST513387;ST315606;ST780492;ST977593,
+F00752,L5124,photo,2026-09-08,borrower,,Steam iron table,7,,ST196901;ST192525;ST748623;ST513387;ST315606;ST780492;ST977593,in place and working
+F00753,L8506,bill,2026-09-14,seller,Lotus Delta Traders,Packing machine,2,740000,PA891082;PA148222,
+F00754,L8506,delivery note,2026-10-18,seller,Lotus Delta Traders,Packing machine,2,,PA891082;PA148222,
+F00755,L8506,visit,2026-10-29,bank visitor,,Packing machine,2,,PA891082;PA148222,in place and working
+F00756,L8506,bill,2026-10-01,seller,Silver Bright Supplies,Sealing machine,5,232500,SE528718;SE930844;SE730980;SE381847;SE708570,
+F00757,L8506,delivery note,2026-11-10,seller,Silver Bright Supplies,Sealing machine,5,,SE528718;SE930844;SE730980;SE381847;SE708570,
+F00758,L8506,photo,2026-11-12,borrower,,Sealing machine,5,,SE528718;SE930844;SE730980;SE381847;SE708570,in place and working
+F00759,L8506,bill,2026-09-19,seller,Maple River Traders,Cold storage unit,1,646000,CO839365,
+F00760,L8506,delivery note,2026-11-05,seller,Maple River Traders,Cold storage unit,1,,CO839365,
+F00761,L8506,photo,2026-11-16,borrower,,Cold storage unit,1,,CO839365,in place and working
+F00762,L8506,bill,2026-10-07,seller,Silver Bright Supplies,Weighing machine,9,225000,WE556942;WE588869;WE261779;WE557244;WE370029;WE399522;WE253950;WE589995;WE665715,
+F00763,L8506,delivery note,2026-11-11,seller,Silver Bright Supplies,Weighing machine,9,,WE556942;WE588869;WE261779;WE557244;WE370029;WE399522;WE253950;WE589995;WE665715,
+F00764,L8506,visit,2026-11-20,bank visitor,,Weighing machine,9,,WE556942;WE588869;WE261779;WE557244;WE370029;WE399522;WE253950;WE589995;WE665715,in place and working

@@ -1,0 +1,121 @@
+﻿borrower_id,business_name,owner_name,trade,started_on,address,phone
+B1060,Royal Delta Products,Zoya Iyer,Plastic parts,2018-04-10,307 Industrial Area 2,0045477772
+B1096,Green Prime Enterprises,Lata Thomas,Garments,2022-02-10,213 Canal Side,0040789281
+B1136,Silver Eagle Products,Zoya Shah,Furniture,2016-04-10,274 Station Road,0033617109
+B1199,Union Royal Enterprises,Arun Patel,Plastic parts,2017-01-10,186 Industrial Area 2,0064918968
+B1204,Maple Coral Industries,Farid Shah,Garments,2019-04-10,283 Lake Road,0086475973
+B1356,Silver Hill Enterprises,Esha Das,Plastic parts,2023-04-10,10 Industrial Area 2,0059376091
+B1385,Silver Bright Industries,Lata Nair,Garments,2010-03-10,228 Lake Road,0053613529
+B1435,Coral Bright Enterprises,Anil George,Furniture,2014-02-10,176 Old Town,0036747823
+B1679,Green Maple Makers,Sara Patel,Furniture,2021-02-10,331 Lake Road,0049369187
+B1778,Pearl Green Industries,Tara George,Furniture,2010-09-10,10 Market Street,0083337795
+B1882,Metro Coral Enterprises,Uma Rao,Furniture,2016-02-10,110 North Estate,0078707094
+B2103,Eagle Silver Enterprises,Beena Patel,Garments,2017-04-10,391 Old Town,0072902640
+B2181,Delta Pearl Products,Charan George,Food packing,2020-06-10,336 Lake Road,0059433407
+B2212,Star Star Enterprises,Charan Rao,Garments,2019-02-10,330 Station Road,0044794760
+B2245,Union River Industries,Omar Nair,Garments,2013-06-10,84 Old Town,0013085993
+B2266,Summit Union Enterprises,Imran Verma,Garments,2012-03-10,360 Industrial Area 2,0052412763
+B2302,Prime Hill Enterprises,Hari Rao,Metal work,2013-04-10,381 Market Street,0029399958
+B2383,Star Green Products,Arun Shah,Food packing,2009-03-10,285 Station Road,0037474663
+B2405,Maple Silver Makers,Charan Thomas,Food packing,2022-04-10,223 Station Road,0035847531
+B2419,Green Hill Makers,Uma Das,Metal work,2009-08-10,159 Station Road,0039642460
+B2480,Pearl Bright Enterprises,Hari Ali,Plastic parts,2024-07-10,103 Market Street,0088567063
+B2567,Star Metro Enterprises,Lata Kulkarni,Garments,2014-06-10,252 Station Road,0065593194
+B2585,Sun Pearl Enterprises,Arun Mehta,Garments,2013-01-10,395 North Estate,0062321019
+B2620,Maple Silver Enterprises,Omar Ali,Furniture,2019-09-10,345 Lake Road,0078857889
+B2802,Sun Bright Makers,Dev Mehta,Food packing,2014-06-10,143 Station Road,0025441673
+B2833,Hill Union Makers,Arun Singh,Food packing,2016-06-10,204 Lake Road,0016651986
+B2941,Prime Bright Makers,Sara Ali,Metal work,2022-08-10,21 Market Street,0034413954
+B2954,Silver Union Industries,Gita Rao,Furniture,2020-07-10,284 Market Street,0073754617
+B2991,Sun Silver Industries,Yash Das,Metal work,2018-09-10,210 Canal Side,0093277734
+B3083,Pearl Summit Makers,Beena Patel,Furniture,2023-03-10,331 Market Street,0074817057
+B3327,Star Lotus Products,Anil Patel,Garments,2015-03-10,6 Industrial Area 2,0079422173
+B3520,Hill Pearl Industries,Bala Verma,Plastic parts,2009-02-10,240 Station Road,0061702980
+B3649,Silver Sun Makers,Charan Shah,Metal work,2014-06-10,309 Old Town,0075126044
+B3658,Delta River Products,Nisha Mehta,Furniture,2015-01-10,97 North Estate,0085710154
+B3702,Metro Delta Enterprises,Tara Iyer,Garments,2024-10-10,76 Market Street,0092078357
+B3727,Silver Coral Industries,Zoya Khan,Furniture,2012-01-10,106 Canal Side,0085917387
+B3803,Prime Union Makers,Bala Das,Garments,2008-03-10,349 Market Street,0072870646
+B3963,Star Silver Enterprises,Nisha Patel,Furniture,2015-06-10,318 Station Road,0045817403
+B4035,Silver Star Makers,Farid Ali,Garments,2018-04-10,363 Canal Side,0061461990
+B4145,Lotus Maple Makers,Lata Khan,Food packing,2016-09-10,52 Old Town,0025719537
+B4174,Star Metro Products,Gita Verma,Food packing,2010-09-10,356 Old Town,0010333971
+B4178,Eagle Metro Enterprises,Lata Iyer,Plastic parts,2018-05-10,37 Canal Side,0069411437
+B4191,Star Maple Products,Hari Ali,Plastic parts,2012-10-10,153 Old Town,0042031534
+B4227,Lotus Lotus Enterprises,Joseph Rao,Food packing,2010-06-10,148 North Estate,0092613331
+B4310,Maple Lotus Makers,Ravi Reddy,Plastic parts,2021-10-10,74 Canal Side,0044546557
+B4328,Delta Union Products,Kavya Iyer,Food packing,2009-04-10,212 North Estate,0098632637
+B4380,Coral Prime Enterprises,Kavya Khan,Furniture,2009-02-10,97 Canal Side,0060675569
+B4614,Green Green Enterprises,Yash Bose,Plastic parts,2012-10-10,372 Station Road,0034297101
+B4788,River Prime Enterprises,Tara Nair,Furniture,2015-01-10,326 Market Street,0073847096
+B4821,Lotus Green Products,Arun Ali,Plastic parts,2010-01-10,196 Old Town,0085245177
+B4822,River Royal Products,Esha Kulkarni,Food packing,2019-09-10,268 Old Town,0080107626
+B4846,River Green Makers,Joseph Khan,Plastic parts,2020-07-10,269 Lake Road,0017034331
+B4945,Union River Enterprises,Mary Patel,Food packing,2019-06-10,382 North Estate,0058358515
+B5062,Bright Prime Makers,Arun Rao,Plastic parts,2018-10-10,178 Lake Road,0094660892
+B5077,Royal Coral Products,Yash Bose,Food packing,2010-01-10,149 Canal Side,0087763352
+B5124,Sun Metro Makers,Beena Bose,Garments,2010-01-10,11 North Estate,0058497408
+B5129,Prime Bright Products,Arun Mehta,Food packing,2014-03-10,344 Old Town,0028627210
+B5146,Coral Royal Makers,Yash Reddy,Garments,2018-05-10,196 North Estate,0048212447
+B5159,Bright Bright Makers,Vijay Nair,Garments,2022-07-10,279 Station Road,0083378354
+B5230,Maple Hill Makers,Anil Das,Food packing,2017-10-10,159 North Estate,0033507120
+B5555,River Pearl Makers,Joseph Bose,Plastic parts,2010-04-10,136 North Estate,0067508703
+B5581,Silver River Makers,Indu Iyer,Garments,2012-01-10,127 Industrial Area 2,0012726279
+B5618,River Bright Industries,Dev Kulkarni,Metal work,2016-09-10,272 Industrial Area 2,0027059769
+B5716,Metro Summit Products,Deepa Iyer,Furniture,2009-10-10,97 Station Road,0017635335
+B5797,Union Bright Industries,Arun Reddy,Plastic parts,2020-04-10,159 Old Town,0092906722
+B5881,Coral Lotus Products,Uma Verma,Furniture,2019-07-10,206 Canal Side,0014757415
+B5973,Sun Union Enterprises,Gita Verma,Metal work,2011-09-10,111 Station Road,0026411044
+B6061,Prime Bright Industries,Yash Nair,Furniture,2016-05-10,234 Market Street,0091578287
+B6135,Summit River Products,Kavya Mehta,Plastic parts,2017-05-10,8 Market Street,0075896256
+B6375,Green Star Enterprises,Anil Ali,Garments,2012-05-10,44 Lake Road,0088845991
+B6472,Summit Green Industries,Dev Thomas,Food packing,2015-05-10,287 Lake Road,0056707353
+B6527,Maple Pearl Products,Bala Khan,Furniture,2020-10-10,354 Lake Road,0088668387
+B6593,Union Lotus Makers,Beena Khan,Metal work,2023-01-10,152 Market Street,0053641683
+B6616,Coral River Makers,Charan Verma,Food packing,2008-06-10,255 Canal Side,0088077142
+B6745,Delta Metro Products,Joseph Shah,Metal work,2023-05-10,1 Station Road,0091738109
+B6856,Pearl Coral Products,Hari Das,Garments,2012-06-10,97 Market Street,0039290390
+B6900,Maple Green Products,Lata Rao,Furniture,2016-09-10,267 Industrial Area 2,0057156184
+B7007,Summit Summit Makers,Dev Patel,Food packing,2012-09-10,173 Old Town,0060887564
+B7108,Union Pearl Enterprises,Dev Khan,Furniture,2022-03-10,235 Canal Side,0080061901
+B7111,Eagle Green Enterprises,Hari Verma,Garments,2021-08-10,149 Old Town,0097964041
+B7137,Maple Sun Makers,Tara George,Metal work,2013-07-10,85 Market Street,0071080162
+B7315,Bright Coral Industries,Farid Verma,Plastic parts,2008-03-10,226 Industrial Area 2,0040816828
+B7461,Sun Prime Enterprises,Manoj Thomas,Plastic parts,2021-04-10,353 North Estate,0031927547
+B7487,Summit River Makers,Zoya Iyer,Metal work,2020-10-10,296 Industrial Area 2,0069157169
+B7540,Prime Pearl Products,Esha Singh,Metal work,2008-02-10,94 Old Town,0039960833
+B7598,Sun Coral Enterprises,Farid George,Metal work,2009-06-10,336 Old Town,0079423626
+B7620,Royal Pearl Industries,Joseph Singh,Food packing,2010-09-10,191 Market Street,0068280161
+B7728,Silver Bright Enterprises,Priya Nair,Garments,2024-03-10,397 Market Street,0067109574
+B7930,River River Products,Sara Bose,Plastic parts,2024-06-10,335 Canal Side,0050073897
+B7961,Green Star Makers,Kavya Bose,Garments,2021-05-10,266 Lake Road,0094961831
+B8085,Metro Green Industries,Ravi Singh,Plastic parts,2009-04-10,30 Station Road,0074048286
+B8192,Coral Summit Industries,Uma Khan,Plastic parts,2024-03-10,270 Station Road,0051122124
+B8212,Maple Lotus Enterprises,Imran Thomas,Furniture,2023-09-10,67 Industrial Area 2,0081961655
+B8286,Eagle Star Makers,Hari Thomas,Food packing,2021-02-10,16 Market Street,0017320094
+B8394,Star Prime Enterprises,Yash Mehta,Food packing,2025-01-10,18 Market Street,0018567752
+B8398,Metro Star Industries,Yash Bose,Garments,2025-03-10,168 North Estate,0013831379
+B8462,Summit Metro Industries,Uma Kulkarni,Garments,2008-09-10,102 Market Street,0065146342
+B8506,Summit Silver Products,Lata Kulkarni,Food packing,2020-02-10,167 Old Town,0025924605
+B8508,Summit Star Products,Lata Mehta,Food packing,2012-05-10,177 Station Road,0039444327
+B8563,Green Coral Makers,Bala Rao,Garments,2008-03-10,70 Lake Road,0060709006
+B8640,Bright Silver Makers,Arun Bose,Garments,2013-07-10,50 Canal Side,0052596942
+B8643,Sun Summit Products,Nisha Patel,Metal work,2011-09-10,237 Market Street,0070756487
+B8689,Metro Royal Products,Mary Reddy,Food packing,2008-05-10,36 Old Town,0091204064
+B8691,Star Lotus Enterprises,Uma George,Garments,2025-05-10,165 Station Road,0074234968
+B8745,Prime Maple Products,Sara Rao,Plastic parts,2009-02-10,87 Lake Road,0028017300
+B8750,Hill Metro Industries,Manoj Patel,Plastic parts,2025-05-10,164 Industrial Area 2,0031943003
+B8812,River Royal Makers,Beena Patel,Garments,2024-07-10,257 Old Town,0088674597
+B8851,Royal Metro Industries,Esha Bose,Garments,2014-06-10,28 North Estate,0052159141
+B8877,Pearl Metro Products,Beena Das,Furniture,2022-02-10,133 Old Town,0017358534
+B8884,Bright Maple Makers,Gita Reddy,Food packing,2020-06-10,60 North Estate,0087301934
+B9196,River Hill Industries,Beena Rao,Garments,2023-05-10,19 North Estate,0099850366
+B9365,Summit Maple Industries,Yash George,Garments,2021-06-10,157 Lake Road,0012055210
+B9381,Prime Green Industries,Farid Das,Furniture,2013-02-10,347 Station Road,0090622318
+B9393,Star Union Makers,Sara Thomas,Furniture,2018-04-10,333 Industrial Area 2,0014317459
+B9507,Delta Lotus Products,Esha Thomas,Plastic parts,2016-04-10,297 Industrial Area 2,0012932253
+B9650,River Prime Products,Tara Thomas,Food packing,2011-02-10,103 Lake Road,0025217962
+B9823,Hill Lotus Makers,Zoya Verma,Furniture,2014-10-10,128 Market Street,0036227351
+B9915,River Eagle Products,Bala Mehta,Metal work,2020-02-10,240 North Estate,0016577062
+B9920,Lotus Coral Products,Lata Singh,Food packing,2020-09-10,284 Industrial Area 2,0020158298
+B9974,Summit Maple Makers,Deepa Rao,Plastic parts,2012-02-10,72 Market Street,0085565206

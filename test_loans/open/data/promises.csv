@@ -1,0 +1,282 @@
+﻿loan_id,item_no,item,quantity,agreed_amount,seller_name,expected_by
+L8085,1,Cooling unit,1,223500,Royal Coral Supplies,
+L8085,2,Moulding machine,1,1734000,River Eagle Supplies,2026-04-19
+L8085,3,Air compressor,2,292000,Prime Hill Supplies,2026-03-30
+L9381,1,Wood cutting machine,2,412000,Silver Hill Traders,
+L9381,2,Edge machine,1,238500,Prime Maple Works,2026-03-31
+L9381,3,Paint booth,1,393000,Lotus Pearl Machines,2026-03-24
+L5159,1,Fabric cutter,2,224000,Eagle Sun Machines,2026-04-12
+L5159,2,Button machine,4,306000,Sun Green Tools,2026-02-22
+L5159,3,Sewing machine,16,616000,Star Coral Machines,2026-03-10
+L2405,1,Weighing machine,7,108500,Royal River Tools,2026-03-23
+L2405,2,Cold storage unit,1,578500,Silver Bright Supplies,2026-03-07
+L2405,3,Sealing machine,3,228000,Royal River Tools,2026-04-10
+L2405,4,Packing machine,2,739000,Lotus Delta Traders,2026-02-24
+L5618,1,Cutting machine,1,506000,Union Hill Supplies,2026-11-01
+L5618,2,Lifting crane,1,336000,Pearl Royal Works,2026-09-14
+L5618,3,Welding set,5,272500,,2026-10-13
+L5618,4,Lathe machine,2,1178000,Prime Silver Supplies,2026-10-21
+L7487,1,Welding set,4,248000,Union Hill Supplies,2026-05-10
+L7487,2,Lifting crane,1,255500,Delta Lotus Works,2026-05-27
+L7487,3,Lathe machine,2,953000,Prime Summit Tools,2026-04-10
+L7487,4,Cutting machine,1,448000,Maple Prime Tools,2026-05-22
+L9920,1,Weighing machine,8,152000,Lotus Delta Traders,2026-02-06
+L9920,2,Sealing machine,4,290000,Lotus Bright Works,
+L9920,3,Cold storage unit,1,618500,Royal River Tools,2026-03-20
+L4227,1,Weighing machine,7,115500,,2026-03-30
+L4227,2,Packing machine,2,737000,Bright Coral Works,2026-05-12
+L4227,3,Cold storage unit,1,549500,Silver Bright Supplies,2026-05-06
+L2567,1,Fabric cutter,2,204000,Maple Summit Tools,2026-03-12
+L2567,2,Button machine,4,360000,Prime Prime Works,2026-05-02
+L2567,3,Steam iron table,4,222000,Star Coral Machines,2026-04-15
+L2567,4,Sewing machine,16,664000,Lotus Star Traders,2026-04-28
+L9823,1,Drill machine,6,303000,,2026-06-08
+L9823,2,Paint booth,1,450000,Silver Hill Traders,2026-05-31
+L9823,3,Wood cutting machine,2,385000,Summit Lotus Supplies,2026-05-02
+L9823,4,Edge machine,1,226500,Silver Hill Traders,2026-05-01
+L7961,1,Sewing machine,16,552000,Green Summit Works,
+L7961,2,Steam iron table,8,412000,,2026-05-04
+L7961,3,Button machine,3,262500,,2026-05-24
+L7961,4,Wages and first material,1,439000,,2026-04-15
+L5881,1,Wood cutting machine,2,427000,,2026-08-27
+L5881,2,Edge machine,1,339500,Delta Prime Supplies,2026-08-16
+L5881,3,Paint booth,1,453500,Silver Hill Traders,2026-08-15
+L6375,1,Sewing machine,17,484500,Pearl Bright Traders,2026-08-07
+L6375,2,Fabric cutter,2,239000,Maple Summit Tools,2026-09-19
+L6375,3,Steam iron table,6,276000,Green Royal Machines,
+L6375,4,Button machine,2,162000,Prime Prime Works,2026-09-06
+L8691,1,Button machine,2,203000,Green Summit Works,
+L8691,2,Sewing machine,26,923000,Star Coral Machines,2026-08-07
+L8691,3,Fabric cutter,2,182000,Sun Green Tools,2026-07-30
+L8691,4,Steam iron table,8,316000,Lotus Star Traders,2026-08-11
+L7108,1,Edge machine,1,278500,Delta Prime Supplies,2026-11-02
+L7108,2,Drill machine,8,584000,Summit Lotus Supplies,2026-10-19
+L7108,3,Wood cutting machine,2,514000,Eagle Metro Traders,2026-10-15
+L4614,1,Cooling unit,1,278000,River Eagle Supplies,2026-03-26
+L4614,2,Moulding machine,1,1379500,Star Bright Tools,2026-02-18
+L4614,3,Mould,5,670000,,2026-03-12
+L3649,1,Lifting crane,1,321500,Metro Royal Supplies,2026-11-18
+L3649,2,Welding set,5,247500,Maple Prime Tools,2026-12-04
+L3649,3,Lathe machine,2,1186000,Green Summit Traders,2026-11-27
+L6472,1,Cold storage unit,1,414000,Maple River Traders,2026-08-11
+L6472,2,Sealing machine,5,305000,Lotus Delta Traders,2026-08-06
+L6472,3,Packing machine,2,715000,Royal River Tools,2026-08-28
+L6472,4,Weighing machine,7,143500,Lotus Delta Traders,2026-07-04
+L1435,1,Paint booth,1,374500,Lotus Pearl Machines,2026-07-28
+L1435,2,Drill machine,8,420000,Silver Delta Supplies,2026-08-21
+L1435,3,Wood cutting machine,2,494000,Silver Hill Traders,2026-07-23
+L5555,1,Cooling unit,1,181500,,2026-03-13
+L5555,2,Moulding machine,1,1685500,Star Bright Tools,2026-03-02
+L5555,3,Air compressor,2,290000,River Prime Machines,2026-03-08
+L4788,1,Edge machine,1,291500,Prime Metro Machines,2026-05-25
+L4788,2,Paint booth,1,371000,Prime Maple Works,2026-05-20
+L4788,3,Drill machine,7,360500,Prime River Supplies,2026-05-26
+L8398,1,Fabric cutter,2,256000,Maple Summit Tools,2026-10-23
+L8398,2,Steam iron table,5,242500,Maple Summit Tools,2026-09-23
+L8398,3,Button machine,4,412000,Green Summit Works,2026-09-22
+L8398,4,Sewing machine,21,672000,Sun Green Tools,2026-10-22
+L3727,1,Wood cutting machine,2,500000,Silver Bright Traders,2026-09-26
+L3727,2,Paint booth,1,448500,,2026-10-01
+L3727,3,Drill machine,4,162000,Eagle Metro Traders,2026-10-05
+L3727,4,Edge machine,1,317000,Silver Hill Traders,2026-09-27
+L2302,1,Lathe machine,2,970000,,2026-09-29
+L2302,2,Cutting machine,1,420500,Prime Silver Supplies,2026-09-01
+L2302,3,Welding set,5,217500,Union Hill Supplies,2026-09-27
+L2302,4,Lifting crane,1,316000,Pearl Royal Works,2026-08-29
+L8643,1,Welding set,5,350000,Prime Silver Supplies,2026-10-24
+L8643,2,Lathe machine,2,1158000,Prime Silver Supplies,2026-11-22
+L8643,3,Cutting machine,1,382000,Sun Royal Traders,2026-11-04
+L5797,1,Moulding machine,1,1427000,Royal Coral Supplies,2026-02-09
+L5797,2,Air compressor,2,243000,Royal Coral Supplies,2026-03-02
+L5797,3,Mould,4,632000,Coral Eagle Tools,2026-03-10
+L5797,4,Cooling unit,1,197500,River Sun Supplies,2026-03-02
+L5797,5,Wages and first material,1,876000,,2026-02-27
+L1136,1,Edge machine,1,246500,Eagle Metro Traders,
+L1136,2,Drill machine,4,212000,Silver Bright Traders,2026-03-21
+L1136,3,Paint booth,1,424000,Prime River Supplies,2026-03-14
+L5129,1,Weighing machine,10,260000,Delta Hill Traders,2026-02-08
+L5129,2,Packing machine,2,1080000,Silver Bright Supplies,2026-02-11
+L5129,3,Cold storage unit,1,507000,Metro Delta Machines,2026-01-05
+L5129,4,Sealing machine,4,284000,Bright Coral Works,2026-01-17
+L4822,1,Sealing machine,5,325000,Bright Coral Works,2026-09-28
+L4822,2,Weighing machine,7,157500,Lotus Delta Traders,2026-09-10
+L4822,3,Packing machine,2,898000,Bright Coral Works,2026-10-28
+L9507,1,Cooling unit,1,235000,Royal Coral Supplies,
+L9507,2,Mould,4,556000,Hill Summit Machines,2026-08-17
+L9507,3,Air compressor,2,280000,River Sun Supplies,2026-08-19
+L9507,4,Moulding machine,1,1675500,Hill Delta Tools,2026-09-17
+L7007,1,Sealing machine,3,232500,Lotus Delta Traders,2026-04-02
+L7007,2,Weighing machine,6,102000,,2026-04-07
+L7007,3,Packing machine,2,1088000,Silver Bright Supplies,2026-03-24
+L7007,4,Wages and first material,1,477000,,2026-02-27
+L2802,1,Weighing machine,8,220000,Lotus Bright Works,2026-05-03
+L2802,2,Sealing machine,3,141000,,2026-04-11
+L2802,3,Packing machine,2,824000,,2026-05-27
+L4846,1,Cooling unit,1,252500,Star Bright Tools,2026-01-09
+L4846,2,Mould,5,807500,River Eagle Supplies,2026-02-17
+L4846,3,Air compressor,2,246000,River Prime Machines,2026-02-28
+L4846,4,Moulding machine,1,1321500,Hill Delta Tools,
+L9365,1,Fabric cutter,2,276000,,2026-10-17
+L9365,2,Sewing machine,20,830000,,2026-10-16
+L9365,3,Steam iron table,5,240000,Summit Star Works,2026-11-18
+L9365,4,Button machine,3,229500,Maple Summit Tools,
+L4145,1,Packing machine,2,839000,Lotus Bright Works,2026-10-02
+L4145,2,Weighing machine,8,172000,Delta Coral Works,2026-10-04
+L4145,3,Sealing machine,3,223500,Maple River Traders,2026-10-12
+L4145,4,Cold storage unit,1,555000,Lotus Bright Works,2026-08-29
+L1356,1,Mould,4,740000,Star Bright Tools,2026-10-25
+L1356,2,Moulding machine,1,1342000,Hill Summit Machines,2026-10-17
+L1356,3,Cooling unit,1,246500,Royal Coral Supplies,2026-11-10
+L2245,1,Button machine,3,222000,Pearl Bright Traders,
+L2245,2,Fabric cutter,2,180000,Pearl Bright Traders,
+L2245,3,Steam iron table,7,336000,,
+L1882,1,Paint booth,1,403000,Lotus Pearl Machines,2026-06-20
+L1882,2,Wood cutting machine,2,560000,Lotus Pearl Machines,
+L1882,3,Drill machine,5,240000,,2026-08-13
+L1882,4,Edge machine,1,255500,Delta Prime Supplies,2026-07-29
+L6856,1,Fabric cutter,2,225000,Green Summit Works,2026-04-14
+L6856,2,Sewing machine,25,912500,Star Coral Machines,2026-03-20
+L6856,3,Button machine,2,217000,Lotus Star Traders,2026-03-28
+L8462,1,Fabric cutter,2,233000,Summit Star Works,2026-07-25
+L8462,2,Button machine,4,340000,Eagle Sun Machines,2026-06-06
+L8462,3,Sewing machine,20,720000,Prime Prime Works,2026-06-13
+L4310,1,Cooling unit,1,242000,Coral Eagle Tools,2026-11-03
+L4310,2,Air compressor,2,213000,,2026-10-22
+L4310,3,Moulding machine,1,1473500,Royal Coral Supplies,2026-11-17
+L6061,1,Drill machine,7,360500,Silver Hill Traders,
+L6061,2,Paint booth,1,388000,Silver Hill Traders,2026-11-24
+L6061,3,Edge machine,1,309000,Lotus Pearl Machines,2026-10-23
+L9393,1,Wood cutting machine,2,426000,Prime Metro Machines,2026-02-03
+L9393,2,Edge machine,1,330000,Silver Hill Traders,
+L9393,3,Paint booth,1,375000,Prime Metro Machines,2026-01-18
+L6616,1,Sealing machine,5,317500,Lotus Bright Works,2026-12-28
+L6616,2,Cold storage unit,1,548500,Eagle Summit Supplies,2026-12-17
+L6616,3,Packing machine,2,889000,Lotus Bright Works,2026-11-12
+L4174,1,Cold storage unit,1,489500,Summit Green Machines,2026-11-22
+L4174,2,Packing machine,2,755000,Summit Green Machines,
+L4174,3,Sealing machine,3,213000,Summit Green Machines,2026-12-09
+L1060,1,Air compressor,2,252000,,
+L1060,2,Cooling unit,1,244000,River Prime Machines,
+L1060,3,Mould,4,702000,River Sun Supplies,2026-11-25
+L1060,4,Moulding machine,1,1632000,Coral Eagle Tools,2026-11-27
+L3520,1,Mould,5,732500,Royal Coral Supplies,2026-08-06
+L3520,2,Air compressor,2,232000,River Eagle Supplies,2026-08-08
+L3520,3,Moulding machine,1,1686000,,2026-06-30
+L3520,4,Cooling unit,1,237000,River Eagle Supplies,
+L4178,1,Mould,5,710000,Hill Summit Machines,2026-11-22
+L4178,2,Air compressor,2,272000,Hill Summit Machines,2026-11-16
+L4178,3,Cooling unit,1,248500,Hill Summit Machines,2026-11-16
+L6900,1,Paint booth,1,401500,Lotus Pearl Machines,2026-02-09
+L6900,2,Drill machine,5,155000,Lotus Pearl Machines,2026-01-20
+L6900,3,Edge machine,1,282000,Eagle Metro Traders,2026-02-15
+L6900,4,Wood cutting machine,2,376000,Silver Hill Traders,2026-02-18
+L7137,1,Cutting machine,1,466500,Metro Royal Supplies,
+L7137,2,Welding set,4,180000,Royal Lotus Machines,2026-02-21
+L7137,3,Lathe machine,2,1198000,Pearl Royal Works,2026-02-09
+L5716,1,Edge machine,1,318000,Prime Maple Works,2026-05-07
+L5716,2,Paint booth,1,354000,Summit Lotus Supplies,2026-05-15
+L5716,3,Drill machine,7,227500,Delta Prime Supplies,2026-03-28
+L5716,4,Wood cutting machine,2,481000,,2026-04-17
+L2954,1,Edge machine,1,323500,Eagle Metro Traders,2026-09-04
+L2954,2,Wood cutting machine,2,522000,Silver Bright Traders,
+L2954,3,Drill machine,6,246000,Lotus Pearl Machines,2026-10-04
+L2954,4,Paint booth,1,400500,,2026-09-30
+L2103,1,Button machine,2,145000,Lotus River Supplies,
+L2103,2,Sewing machine,15,570000,Lotus River Supplies,2026-07-19
+L2103,3,Fabric cutter,2,181000,Lotus River Supplies,2026-05-29
+L8750,1,Mould,3,496500,Hill Summit Machines,2026-09-12
+L8750,2,Cooling unit,1,245000,River Prime Machines,2026-09-20
+L8750,3,Air compressor,2,182000,River Eagle Supplies,2026-09-24
+L8745,1,Moulding machine,1,2493000,,2027-01-01
+L8745,2,Cooling unit,1,240000,Royal Coral Supplies,2026-12-10
+L8745,3,Air compressor,2,181000,Royal Coral Supplies,2026-12-12
+L6593,1,Lifting crane,1,304500,Union Pearl Works,2026-04-29
+L6593,2,Lathe machine,2,925000,Maple Prime Tools,2026-03-25
+L6593,3,Cutting machine,1,492000,Maple Prime Tools,2026-04-05
+L2833,1,Cold storage unit,1,894500,Silver Bright Supplies,
+L2833,2,Weighing machine,8,140000,Delta Hill Traders,
+L2833,3,Packing machine,2,1051000,Royal River Tools,2026-06-07
+L2833,4,Sealing machine,5,285000,Royal River Tools,2026-05-08
+L6745,1,Welding set,6,393000,Maple Prime Tools,2026-09-13
+L6745,2,Cutting machine,1,489000,Metro Royal Supplies,2026-10-08
+L6745,3,Lathe machine,2,917000,Prime Silver Supplies,2026-10-20
+L6745,4,Lifting crane,1,270500,Pearl Royal Works,2026-08-25
+L6745,5,Wages and first material,1,762000,,2026-10-11
+L8394,1,Weighing machine,7,171500,Lotus Bright Works,2026-09-26
+L8394,2,Cold storage unit,1,567500,,2026-11-05
+L8394,3,Packing machine,2,936000,Eagle Summit Supplies,2026-09-24
+L7598,1,Cutting machine,1,525500,Union Delta Machines,2026-04-02
+L7598,2,Welding set,6,402000,Prime Silver Supplies,2026-03-24
+L7598,3,Lifting crane,1,268500,Prime Silver Supplies,2026-03-13
+L7598,4,Lathe machine,2,1064000,Union Hill Supplies,2026-03-14
+L8192,1,Air compressor,2,192000,Coral Eagle Tools,2026-04-25
+L8192,2,Mould,5,952500,Star Bright Tools,2026-03-28
+L8192,3,Cooling unit,1,229500,Hill Delta Tools,2026-05-12
+L2212,1,Steam iron table,5,275000,Eagle Sun Machines,2026-05-24
+L2212,2,Button machine,3,276000,Eagle Sun Machines,2026-06-16
+L2212,3,Fabric cutter,2,209000,Star Coral Machines,2026-05-20
+L2212,4,Sewing machine,25,1012500,Prime Prime Works,
+L1679,1,Drill machine,5,267500,Maple Union Supplies,2026-12-17
+L1679,2,Wood cutting machine,2,431000,Maple Union Supplies,2026-11-06
+L1679,3,Paint booth,1,453500,Maple Union Supplies,2026-10-25
+L9915,1,Lathe machine,2,1286000,Delta Lotus Works,2026-08-26
+L9915,2,Lifting crane,1,255000,Maple Prime Tools,2026-07-25
+L9915,3,Welding set,5,245000,Delta Lotus Works,2026-08-01
+L9915,4,Cutting machine,1,460000,Union Hill Supplies,2026-07-16
+L1204,1,Sewing machine,16,496000,Eagle Sun Machines,2026-06-06
+L1204,2,Button machine,2,219000,Eagle Sun Machines,2026-05-24
+L1204,3,Fabric cutter,2,225000,,
+L1204,4,Steam iron table,7,371000,Prime Prime Works,2026-05-28
+L2941,1,Lifting crane,1,263500,Prime Silver Supplies,2026-11-01
+L2941,2,Cutting machine,1,540000,Maple Prime Tools,2026-10-30
+L2941,3,Welding set,5,362500,Prime Silver Supplies,2026-11-01
+L2941,4,Lathe machine,2,1133000,Maple Prime Tools,2026-11-04
+L2585,1,Button machine,4,320000,Summit Star Works,2026-06-05
+L2585,2,Steam iron table,4,204000,Prime Prime Works,
+L2585,3,Sewing machine,26,1079000,Lotus Star Traders,2026-05-21
+L9974,1,Mould,5,902500,Star Bright Tools,2026-05-15
+L9974,2,Moulding machine,1,1226500,River Sun Supplies,2026-04-04
+L9974,3,Air compressor,2,224000,Hill Delta Tools,2026-05-16
+L1096,1,Steam iron table,4,210000,Sun Green Tools,2026-03-19
+L1096,2,Sewing machine,15,495000,Maple Summit Tools,2026-03-11
+L1096,3,Fabric cutter,2,189000,Green Summit Works,
+L1096,4,Button machine,2,211000,Star Coral Machines,2026-04-12
+L8212,1,Edge machine,1,280000,Summit Lotus Supplies,2026-02-07
+L8212,2,Paint booth,1,366500,Delta Prime Supplies,2026-02-01
+L8212,3,Drill machine,4,198000,Lotus Pearl Machines,2026-01-20
+L8212,4,Wood cutting machine,2,450000,Lotus Pearl Machines,2026-02-08
+L4328,1,Weighing machine,9,184500,Eagle Summit Supplies,2026-09-18
+L4328,2,Sealing machine,5,345000,Lotus Delta Traders,2026-07-27
+L4328,3,Cold storage unit,1,606500,Eagle Summit Supplies,2026-08-21
+L4328,4,Packing machine,2,1006000,Silver Bright Supplies,2026-08-31
+L8689,1,Packing machine,2,1062000,Royal River Tools,2026-08-27
+L8689,2,Sealing machine,4,294000,Bright Coral Works,2026-07-16
+L8689,3,Cold storage unit,1,474500,,2026-07-31
+L8689,4,Weighing machine,8,396000,Silver Bright Supplies,2026-07-19
+L2266,1,Sewing machine,18,702000,,
+L2266,2,Button machine,2,371000,Eagle Sun Machines,2026-02-15
+L2266,3,Fabric cutter,2,181000,Green Summit Works,2026-03-17
+L7315,1,Mould,3,366000,,2026-03-21
+L7315,2,Cooling unit,1,256500,Coral Eagle Tools,
+L7315,3,Moulding machine,1,1260000,Hill Summit Machines,2026-04-16
+L1778,1,Edge machine,1,271000,Metro Hill Supplies,2026-09-12
+L1778,2,Paint booth,1,374000,Prime Maple Works,2026-09-04
+L1778,3,Drill machine,4,158000,,2026-09-30
+L1778,4,Wood cutting machine,2,365000,Prime Maple Works,2026-09-18
+L7111,1,Sewing machine,14,518000,Sun Green Tools,2026-02-07
+L7111,2,Fabric cutter,2,211000,Green Summit Works,2026-01-14
+L7111,3,Steam iron table,7,297500,Lotus Star Traders,2026-02-20
+L8508,1,Weighing machine,9,216000,Lotus Bright Works,2026-06-11
+L8508,2,Cold storage unit,1,557000,Bright Coral Works,2026-06-27
+L8508,3,Sealing machine,4,222000,Silver Bright Supplies,2026-06-11
+L8508,4,Packing machine,2,1022000,Maple River Traders,2026-06-28
+L8851,1,Sewing machine,20,600000,,2026-01-02
+L8851,2,Fabric cutter,2,460000,Lotus Star Traders,2026-02-10
+L8851,3,Steam iron table,4,204000,Maple Summit Tools,2026-01-08
+L5124,1,Sewing machine,19,779000,Sun Green Tools,2026-07-31
+L5124,2,Button machine,3,294000,Lotus Star Traders,2026-08-05
+L5124,3,Steam iron table,7,294000,Pearl Bright Traders,
+L8506,1,Packing machine,2,740000,Lotus Delta Traders,2026-10-27
+L8506,2,Sealing machine,5,232500,Silver Bright Supplies,2026-11-19
+L8506,3,Cold storage unit,1,646000,Maple River Traders,2026-11-04
+L8506,4,Weighing machine,9,225000,Silver Bright Supplies,2026-11-19

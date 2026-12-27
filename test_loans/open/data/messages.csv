@@ -1,0 +1,14 @@
+﻿loan_id,sent_on,from_whom,text,bank_accepted
+L9920,2026-04-17,borrower,Sealing machine is delayed by the seller. New date 2026-12-18.,yes
+L2567,2026-05-03,borrower,Sewing machine is delayed by the seller. New date 2026-12-15.,yes
+L7108,2026-08-08,borrower,Drill machine costs more because we need the larger size.,yes
+L4822,2026-08-17,borrower,"We will buy Cold storage unit instead of Weighing machine. Same seller, same amount.",yes
+L1882,2026-08-31,borrower,Wood cutting machine is delayed by the seller. New date 2026-12-16.,yes
+L3520,2026-09-02,borrower,Cooling unit is delayed by the seller. New date 2026-12-24.,yes
+L8745,2026-09-16,borrower,Moulding machine costs more because we need the larger size.,yes
+L2833,2026-02-27,borrower,Cold storage unit costs more because we need the larger size.,yes
+L8192,2026-02-16,borrower,"We will buy Moulding machine instead of Mould. Same seller, same amount.",yes
+L9915,2026-06-07,borrower,"We will buy Power backup unit instead of Lathe machine. Same seller, same amount.",yes
+L2941,2026-09-30,borrower,"We will buy Power backup unit instead of Lifting crane. Same seller, same amount.",yes
+L8212,2025-11-29,borrower,"We will buy Power backup unit instead of Paint booth. Same seller, same amount.",yes
+L7111,2026-01-19,borrower,Fabric cutter is delayed by the seller. New date 2027-01-03.,yes

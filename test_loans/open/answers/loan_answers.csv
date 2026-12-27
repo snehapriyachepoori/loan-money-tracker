@@ -1,0 +1,121 @@
+﻿loan_id,story,truth,expected_action,visible_in_data
+L1060,clean,honest,none,yes
+L1096,change_not_told,honest,ask,yes
+L1136,clean,honest,none,yes
+L1199,d_clean,honest,none,yes
+L1204,change_not_told,honest,ask,yes
+L1356,closed_box,misuse,ask,yes
+L1385,d_fail,honest failure,ask,yes
+L1435,fake_seller,misuse,ask,yes
+L1679,unknown_borrower,misuse,ask,yes
+L1778,fake_seller,misuse,ask,yes
+L1882,late_told,honest,look,yes
+L2103,unknown_borrower,misuse,ask,yes
+L2181,d_personal,misuse,ask,yes
+L2212,other_loan,misuse,ask,yes
+L2245,clean,honest,none,yes
+L2266,price_high,misuse,ask,yes
+L2302,clean,honest,none,yes
+L2383,d_clean,honest,none,yes
+L2405,clean,honest,none,yes
+L2419,d_cash,honest,look,yes
+L2480,d_personal,misuse,ask,yes
+L2567,late_told,honest,look,yes
+L2585,honest_fail,honest failure,none,no
+L2620,d_false_stock,misuse,ask,yes
+L2802,honest_fail,honest failure,ask,yes
+L2833,high_reason,honest,none,yes
+L2941,change_told,honest,none,yes
+L2954,clean,honest,none,yes
+L2991,d_renewed,honest failure,ask,yes
+L3083,d_clean,honest,none,yes
+L3327,d_clean,honest,none,yes
+L3520,late_told,honest,look,yes
+L3649,clean,honest,none,yes
+L3658,d_clean,honest,none,yes
+L3702,d_clean,honest,none,yes
+L3727,clean,honest,none,yes
+L3803,d_season,honest,none,yes
+L3963,d_clean,honest,none,yes
+L4035,d_clean,honest,none,yes
+L4145,clean,honest,none,yes
+L4174,unknown_borrower,misuse,ask,yes
+L4178,perfect_papers,misuse,none,no
+L4191,d_renewed,honest failure,ask,yes
+L4227,honest_fail,honest failure,ask,yes
+L4310,clean,honest,none,yes
+L4328,fewer,misuse,ask,yes
+L4380,d_clean,honest,none,yes
+L4614,copied_serial,misuse,ask,yes
+L4788,serial_typo,honest,look,yes
+L4821,d_cash,honest,look,yes
+L4822,change_told,honest,none,yes
+L4846,serial_typo,honest,look,yes
+L4945,d_clean,honest,none,yes
+L5062,d_clean,honest,none,yes
+L5077,d_clean,honest,none,yes
+L5124,clean,honest,none,yes
+L5129,new_seller,honest,none,yes
+L5146,d_personal,misuse,ask,yes
+L5159,honest_fail,honest failure,ask,yes
+L5230,d_season,honest,none,yes
+L5555,copied_serial,misuse,ask,yes
+L5581,d_cash,honest,look,yes
+L5618,clean,honest,none,yes
+L5716,other_loan,misuse,ask,yes
+L5797,cash_part,honest,look,yes
+L5881,clean,honest,none,yes
+L5973,d_clean,honest,none,yes
+L6061,clean,honest,none,yes
+L6135,d_clean,honest,none,yes
+L6375,new_seller,honest,none,yes
+L6472,clean,honest,none,yes
+L6527,d_false_stock,misuse,ask,yes
+L6593,fake_seller,misuse,ask,yes
+L6616,personal,misuse,ask,yes
+L6745,cash_part,honest,look,yes
+L6856,serial_typo,honest,look,yes
+L6900,serial_typo,honest,look,yes
+L7007,cash_part,honest,look,yes
+L7108,high_reason,honest,none,yes
+L7111,late_told,honest,look,yes
+L7137,clean,honest,none,yes
+L7315,clean,honest,none,yes
+L7461,d_circle,misuse,ask,yes
+L7487,fake_seller,misuse,ask,yes
+L7540,d_fail,honest failure,ask,yes
+L7598,personal,misuse,ask,yes
+L7620,d_season,honest,none,yes
+L7728,d_fail,honest failure,ask,yes
+L7930,d_circle,misuse,ask,yes
+L7961,cash_part,honest,look,yes
+L8085,clean,honest,none,yes
+L8192,change_told,honest,none,yes
+L8212,change_told,honest,none,yes
+L8286,d_clean,honest,none,yes
+L8394,fewer,misuse,ask,yes
+L8398,clean,honest,none,yes
+L8462,clean,honest,none,yes
+L8506,clean,honest,none,yes
+L8508,personal,misuse,ask,yes
+L8563,d_circle,misuse,ask,yes
+L8640,d_clean,honest,none,yes
+L8643,new_seller,honest,none,yes
+L8689,price_high,misuse,ask,yes
+L8691,closed_box,misuse,ask,yes
+L8745,high_reason,honest,none,yes
+L8750,change_not_told,honest,ask,yes
+L8812,d_fail,honest failure,ask,yes
+L8851,price_high,misuse,ask,yes
+L8877,d_season,honest,none,yes
+L8884,d_clean,honest,none,yes
+L9196,d_clean,honest,none,yes
+L9365,change_not_told,honest,ask,yes
+L9381,clean,honest,none,yes
+L9393,fewer,misuse,ask,yes
+L9507,clean,honest,none,yes
+L9650,d_season,honest,none,yes
+L9823,clean,honest,none,yes
+L9915,change_told,honest,none,yes
+L9920,late_told,honest,look,yes
+L9974,honest_fail,honest failure,ask,yes

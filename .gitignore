@@ -1,0 +1,12 @@
+# secrets
+.env
+*.key
+*.pem
+# never publish the locked test
+locked_do_not_open/
+# made by programs
+__pycache__/
+.venv/
+.pytest_cache/
+# office lock files
+~$*

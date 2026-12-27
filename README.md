@@ -1,0 +1,50 @@
+# Loan Money Tracker
+
+**Which business loan money is not explained yet, and what should a person do next?**
+
+A practice project that follows business loan money after approval. It compares what was **promised**, **paid** and **proved**.
+
+> **Please read first:** Meridian Bank, its people and all loan data are invented. No real customer data is used. No bank, lawyer or independent tester has checked this work. It is built with help from AI (Claude).
+
+## Status
+| Step | Status |
+|---|---|
+| Problem and causes | Mostly done |
+| Solution and first architecture | First version |
+| Practice loans | 120 open loans with known answers |
+| Working tool | **Not built yet** |
+| Independent test | Not done |
+
+## The idea
+Promise → Check → Pay → Prove → Compare → Ask → Decide → Learn
+
+- Fixed rules do the counting.
+- AI may read papers and help find information.
+- **A person makes every decision.** The tool never says "fraud".
+
+## Example (invented loan)
+A bill shows 9 weighing machines for Rs 1,84,500. A visit finds 3. So Rs 61,500 is explained and Rs 1,23,000 is not explained yet.
+
+## What is here
+| Folder | What it holds |
+|---|---|
+| `docs/` | Problems, causes, solution, agreement, data list and architecture |
+| `test_loans/` | Practice loans, the program that makes them and the checker |
+| `experiments/` | Small early tests, with their limits written down |
+
+Good places to start: [problems and solutions](docs/14_problems_and_solutions.md), [solution](docs/12_solution_before_tools.md), [architecture](docs/20_bank_architecture.md).
+
+Some documents mention files by number (such as file 13) that are background notes and are not in this repository.
+
+## Try it
+Needs Python 3; nothing else to install.
+
+```
+cd test_loans
+python check_test_loans.py open
+cd ..
+python experiments/circle_rule_first_try.py
+python experiments/score_circle_rule.py
+```
+
+The circle score is **not a fair test**: its limits were chosen after seeing how the practice circles were made.
