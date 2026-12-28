@@ -173,7 +173,7 @@ Prices are from [AWS's public price list](https://pricing.us-east-1.amazonaws.co
 If Bedrock is tested: use only a model that stays in India, choose the mode that keeps nothing, and get the bank's approval.
 
 ## 10. Using our own AWS account for practice
-Do this only in step 5, after the tool works in Docker.
+The plan is complete here. **Whether we really run it is decided later.** If yes, do it only after the tool works in Docker.
 1. Check that the account still works. AWS's newer **free plan** lasts at most 6 months, or until the credits end. Older accounts have different rules.
 2. Look at credits left, and when they end.
 3. Turn on the second check for the root user. Never make access keys for it.
