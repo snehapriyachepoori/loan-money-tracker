@@ -12,6 +12,7 @@ A practice project that follows business loan money after approval. It compares 
 | Problem | Done for practice; not confirmed by a real bank |
 | Causes | [Done for practice](fde/02_cause_effect.md); 18 causes tested on invented data |
 | AI model | [First test and cost](docs/25_ai_model_choice.md); [slides](slides/AI_model_choice.pptx) |
+| Cloud and sign-in | [AWS design and cost](docs/26_cloud_database_and_sign_in.md); nothing is running in the cloud |
 | Solution and first architecture | First version; [gaps are listed](docs/24_ready_for_architecture.md) |
 | Checks of practice data and early programs | [All passed](checks/results.md); this does not test the tool |
 | Practice loans | 120 open loans with known answers |

@@ -227,11 +227,11 @@ This is weak proof. The limits were chosen **after** seeing how our practice cir
 3. Some visits are chosen at random.
 4. Officer workload and loan size are not warning signs. Our data does not support them.
 
-The AI part has its own file: `25_ai_model_choice.md`.
+The AI part has its own file: `25_ai_model_choice.md`. Cloud, database and sign-in: `26_cloud_database_and_sign_in.md`.
 
 ## 9. Not solved
 - Cash and hidden accounts at other banks.
 - Borrower, seller and checker all lying together.
 - Staff targets and fear: management must act.
-- Running cost: not calculated yet.
+- Running cost: a first estimate is in file 26. Staff, security and building are not in it.
 - Security, law and real bank connections: not checked by experts.

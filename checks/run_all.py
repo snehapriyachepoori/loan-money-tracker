@@ -67,6 +67,12 @@ def ai():
     ok = c == ai_cost.work() and all(v['right'] == sum(r['pass'] for r in v['rows']) and f"{v['right']} of 15" in doc for v in e.values()) and '1,31,063' in doc
     return ok, f'right answers out of 15: {right}. The models were not asked again here'
 
+def cloud():
+    import json, cloud_cost
+    c = json.loads((R / 'experiments' / 'cloud_cost_results.json').read_text(encoding='utf-8')); doc = (R / 'docs' / '26_cloud_database_and_sign_in.md').read_text(encoding='utf-8')
+    want = ['Rs 263', 'Rs 1,667', 'Rs 48,018', 'Rs 823', 'Rs 1,89,588', 'Rs 355']; v = [c[k]['total_rs_month'] for k in c]
+    return c == cloud_cost.work() and v == [263, 1667, 48018, 189588] and [c[k]['total_rs_borrower_year'] for k in ('First version', 'Full bank')] == [823, 355] and all(w in doc for w in want), f'total a month in Rs: {v}'
+
 def links():
     bad = [f'{f.name}: {u}' for f in R.rglob('*.md') for u in re.findall(r'\]\(([^)#]+)', f.read_text(encoding='utf-8')) if '://' not in u and not (f.parent / u).exists()]
     return not bad, bad or 'all files that we link to exist'
@@ -81,7 +87,7 @@ for a in (('A1', 'All data queries run and give the saved results', queries), ('
           ('A3', 'The same practice loans can be made again', remake), ('A4', 'L4328 gives the right amount, and changes when a proof is removed', example),
           ('A5', 'Explained + not explained + waiting = paid, every day', sums), ('A6', 'Papers in the sample report are real practice papers', report),
           ('A7', 'Programs do not read the answers', no_answers), ('A8', 'Circle rule. **Not a fair test**', circle),
-          ('A9', 'Links between files work', links), ('A10', 'AI exam marks and costs in the document match the saved results', ai), ('A11', 'No email, computer path, key or locked loan in this repo', private)): check(*a)
+          ('A9', 'Links between files work', links), ('A10', 'AI exam marks and costs in the document match the saved results', ai), ('A11', 'Cloud costs in the document match the program', cloud), ('A12', 'No email, computer path, key or locked loan in this repo', private)): check(*a)
 good = sum(r[2] == 'Pass' for r in rows)
 out = ['# Check results', '', f'Run on {dt.date.today():%d %B %Y} with `python checks/run_all.py`. **{good} of {len(rows)} passed.** Do not edit by hand.', '',
        '**This does not mean the tool works. The tool is not built yet.** These checks cover the practice data and small early programs.', '',

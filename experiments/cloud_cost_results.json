@@ -1,0 +1,46 @@
+{
+ "Practice, on 10 hours": {
+  "database": 20,
+  "disk and backup": 243,
+  "app": 0,
+  "network": 0,
+  "keys": 0,
+  "cloud_rs_month": 263,
+  "ai_rs_month": 0,
+  "total_rs_month": 263,
+  "total_rs_borrower_year": null
+ },
+ "Practice, left on all month": {
+  "database": 1424,
+  "disk and backup": 243,
+  "app": 0,
+  "network": 0,
+  "keys": 0,
+  "cloud_rs_month": 1667,
+  "ai_rs_month": 0,
+  "total_rs_month": 1667,
+  "total_rs_borrower_year": null
+ },
+ "First version": {
+  "database": 11324,
+  "disk and backup": 1658,
+  "app": 3940,
+  "network": 11161,
+  "keys": 186,
+  "cloud_rs_month": 28269,
+  "ai_rs_month": 19749,
+  "total_rs_month": 48018,
+  "total_rs_borrower_year": 823
+ },
+ "Full bank": {
+  "database": 32481,
+  "disk and backup": 6632,
+  "app": 7879,
+  "network": 11161,
+  "keys": 372,
+  "cloud_rs_month": 58525,
+  "ai_rs_month": 131063,
+  "total_rs_month": 189588,
+  "total_rs_borrower_year": 355
+ }
+}

@@ -28,10 +28,10 @@
 | No. | Missing | Why it matters |
 |---|---|---|
 | G3 | Size at the busiest time | Decides how strong the system must be |
-| G4 | Running cost for each borrower. AI part is estimated in `docs/25_ai_model_choice.md`; the rest is open | First idea: below about Rs 800 a year |
-| G5 | Who may see, change and delete each kind of data, and how long we keep it | Private money data |
-| G6 | What happens with late, wrong or missing bank data | One bad file could blame honest people |
-| G7 | One list of decisions: what we chose, what we refused and why | Needed for audit and interviews |
+| G4 | Running cost for each borrower. AI part is estimated in `docs/25_ai_model_choice.md`; the AWS part is in `docs/26_cloud_database_and_sign_in.md`; staff and security are open | First idea: below about Rs 800 a year |
+| G5 | **First version in file 26.** How long to keep data is open. Who may see, change and delete each kind of data, and how long we keep it | Private money data |
+| G6 | **First version in file 26.** What happens with late, wrong or missing bank data | One bad file could blame honest people |
+| G7 | **Started in file 26 (D1 to D7).** One list of decisions: what we chose, what we refused and why | Needed for audit and interviews |
 
 ### C. Before we build (step 4)
 | No. | Missing | Why it matters |

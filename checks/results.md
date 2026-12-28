@@ -1,6 +1,6 @@
 # Check results
 
-Run on 28 December 2026 with `python checks/run_all.py`. **11 of 11 passed.** Do not edit by hand.
+Run on 28 December 2026 with `python checks/run_all.py`. **12 of 12 passed.** Do not edit by hand.
 
 **This does not mean the tool works. The tool is not built yet.** These checks cover the practice data and small early programs.
 
@@ -16,4 +16,5 @@ Run on 28 December 2026 with `python checks/run_all.py`. **11 of 11 passed.** Do
 | A8 | Circle rule. **Not a fair test** | Pass | circle loans 3 / found 3 / wrongly flagged 0 |
 | A9 | Links between files work | Pass | all files that we link to exist |
 | A10 | AI exam marks and costs in the document match the saved results | Pass | right answers out of 15: {'llama3.2:3b': 9, 'qwen2.5:7b': 13, 'gemma4:latest': 15}. The models were not asked again here |
-| A11 | No email, computer path, key or locked loan in this repo | Pass | 49 files checked |
+| A11 | Cloud costs in the document match the program | Pass | total a month in Rs: [263, 1667, 48018, 189588] |
+| A12 | No email, computer path, key or locked loan in this repo | Pass | 52 files checked |
