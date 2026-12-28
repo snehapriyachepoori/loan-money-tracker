@@ -16,6 +16,7 @@ A practice project that follows business loan money after approval. It compares 
 | Architecture | [Done for practice](fde/03_architecture.md), with [all decisions](fde/03_decision_register.md) and a [build and test guide](fde/03_build_and_test_guide.md); not confirmed by a real bank |
 | Checks of practice data and early programs | [All passed](checks/results.md); this does not test the tool |
 | Practice loans | 120 open loans with known answers |
+| Database | Runs in Docker; empty, no loan tables yet |
 | Working tool | **Not built yet** |
 | Independent test | Not done |
 
@@ -58,3 +59,12 @@ python experiments/score_circle_rule.py
 ```
 
 The circle score is **not a fair test**: its limits were chosen after seeing how the practice circles were made.
+
+### The database (optional)
+Needs Docker. Copy `.env.example` to `.env` and write your own practice password in it. Then:
+
+```
+docker compose up -d --wait
+python checks/check_database.py
+docker compose stop
+```

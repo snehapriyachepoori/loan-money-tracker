@@ -1,6 +1,6 @@
 # Build and test guide
 
-For step 4. **Step 1 is done; the tool itself is not built yet.** Do one step, see it pass, then go on.
+For step 4. **Steps 1 and 2 are done; the tool itself is not built yet.** Do one step, see it pass, then go on.
 
 ## Is the laptop ready?
 Checked on 28 December 2026.
@@ -45,7 +45,7 @@ loan-money-tracker/
 | Step | We make | Why | It passes when |
 |---|---|---|---|
 | **1 (done)** | WSL and Docker Desktop | Runs all parts the same way | `docker run hello-world` answers |
-| **2** | `compose.yaml` with PostgreSQL | A real database | It is healthy, and data stays after a restart |
+| **2 (done)** | `compose.yaml` with PostgreSQL | A real database | It is healthy, and data stays after a restart: `checks/check_database.py`, 6 of 6 on 28 December 2026 |
 | **3** | `schema.sql` | Database refuses wrong data | T2, T9, T21, T28 |
 | **4** | New practice data: owner, due date, action, decision, balance | Follow-up needs it | Checker finds 0 errors; locked loans stay locked |
 | **5** | `load.py` | Bad files must not enter | T6, T18, T24 |

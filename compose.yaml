@@ -1,0 +1,24 @@
+# Starts our practice database:  docker compose up -d --wait
+# Build step 2: only the database. The app joins in build step 11.
+name: loan-money-tracker
+
+services:
+  db:
+    image: pgvector/pgvector:1.0.0-pg18      # PostgreSQL 18 with document search. The exact version, so it never changes by surprise
+    environment:
+      POSTGRES_USER: ${DB_ADMIN:?copy .env.example to .env first}
+      POSTGRES_PASSWORD: ${DB_ADMIN_PASSWORD:?copy .env.example to .env first}
+      POSTGRES_DB: loans
+    ports:
+      - "127.0.0.1:${DB_PORT:-5433}:5432"    # laptop door 5433 -> box door 5432. Only this laptop can reach it
+    volumes:
+      - loan_data:/var/lib/postgresql        # keeps the data when the box is deleted
+    mem_limit: 1g                            # the laptop is small
+    healthcheck:                             # asks again and again: are you ready?
+      test: ["CMD-SHELL", "pg_isready -h 127.0.0.1 -U $$POSTGRES_USER -d loans"]
+      interval: 3s
+      timeout: 3s
+      retries: 20
+
+volumes:
+  loan_data:
