@@ -1,0 +1,29 @@
+{
+ "First version": {
+  "questions_busy_hour": 50,
+  "answers_at_once_needed": 2,
+  "seconds_95_of_100": 9.5,
+  "tokens_written_a_second": 8,
+  "papers_busy_night": 140,
+  "hours_to_read_them_one_by_one": 0.5,
+  "readers_needed": 1
+ },
+ "Full bank": {
+  "questions_busy_hour": 455,
+  "answers_at_once_needed": 3,
+  "seconds_95_of_100": 9.7,
+  "tokens_written_a_second": 76,
+  "papers_busy_night": 1280,
+  "hours_to_read_them_one_by_one": 4.6,
+  "readers_needed": 1
+ },
+ "Bank 10 times larger": {
+  "questions_busy_hour": 4570,
+  "answers_at_once_needed": 13,
+  "seconds_95_of_100": 9.7,
+  "tokens_written_a_second": 762,
+  "papers_busy_night": 12800,
+  "hours_to_read_them_one_by_one": 46.2,
+  "readers_needed": 8
+ }
+}

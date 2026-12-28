@@ -1,0 +1,42 @@
+# All decisions in one list
+
+28 December 2026. For each: what we chose, what we refused, why, and when to think again.
+
+## What and how
+
+| No. | We chose | We refused | Why | Think again if |
+|---|---|---|---|---|
+| D8 | Business loan money after approval | Payment scams | Banks lose their own money mostly through loans; narrow enough to finish | A bank has a bigger problem |
+| D9 | "Which money is not explained?" | "Who is cheating?" | Fair, and can be proved | Never |
+| D10 | Separate tool beside the bank's systems | Changing the main system | Safe, quick, fits other banks | The bank demands it inside |
+| D11 | Nightly copy | Live data | Enough for daily work. The check before payment is asked at that moment | Losses happen within hours |
+| D12 | Fixed rules count the money | AI counts | Same answer every time | Never |
+| D13 | A person decides | Automatic decisions | A mistake can hurt an honest person | Never |
+| D14 | One owner and one date for every question | A shared list | A shared job is nobody's job | Never |
+| D15 | Some visits by luck | Only suspicious loans | Seller papers can agree and still be wrong | Better proof exists |
+
+## AI
+
+| No. | We chose | We refused | Why | Think again if |
+|---|---|---|---|---|
+| D16 | Ready open model inside | Making one from zero; outside service first | Data control. It is **not** cheaper | The bank approves an outside service |
+| D17 | `gemma4` for practice | `qwen2.5:7b`, `llama3.2:3b` | 15 of 15 in our small exam | The bigger exam says otherwise |
+| D18 | One helper, read only, 5 calls | Many agents | Easier to test and control | Work needs separate experts |
+| D19 | Plain Python loop | LangGraph at the start | One short loop, 4 tools | Steps grow or must pause and continue |
+| D20 | Search with normal words first, then by meaning | Meaning search only | Policy numbers and names need exact words | Tests show the other is better |
+| D21 | No own ML model in version 1 | ML from the start | No finished loans to learn from | We have results, and it beats the rules |
+| D22 | A small AI door in our own code | Calling Ollama from everywhere | Change the model in one place | Never |
+
+## Data, place and safety
+
+| No. | We chose | We refused | Why | Think again if |
+|---|---|---|---|---|
+| D1 to D7 | Own database, RDS, ECS, one system for each bank, bank's sign-in, India, Docker first | | See [file 26, section 11](../docs/26_cloud_database_and_sign_in.md) | |
+| D23 | PostgreSQL also for document search | A separate search database | One thing to protect | Millions of documents |
+| D24 | Refuse a bad file completely | Load the good half | Half data can blame honest people | The bank can mark good parts safely |
+| D25 | History is add only | Editable records | Audit must trust it | Never |
+| D26 | Streamlit | A big web app | Quick; looks are not the goal | Many people use it daily |
+| D27 | Plan the busiest hour for 6 answers at once | 1 place | 1 place means about 95 seconds of waiting | Real use is known |
+| D28 | Practice data only | Real customer data | No permission, no security check | Bank, legal and security approve |
+
+**Open decision:** shall we really run it on AWS? Decided later. The plan is ready.

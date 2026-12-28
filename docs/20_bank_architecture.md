@@ -1,6 +1,6 @@
 # Meridian Bank: the whole architecture
 
-Version 2, 28 December 2026. Every department was reviewed again and the model connections were added (section 3). A design, not built. Meridian and its numbers are invented. Tool choices are proposals until the hand test is done.
+Version 2, 28 December 2026. Every department was reviewed again and the model connections were added (section 3). A design, not built. Meridian and its numbers are invented. Tool choices are proposals until the hand test is done. The final short design is `fde/03_architecture.md`.
 
 **One idea:** keep every bank system as it is. Add one shared layer, the **loan money tracker**, that joins what each segment already knows and gives each segment only what it needs.
 

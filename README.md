@@ -13,7 +13,7 @@ A practice project that follows business loan money after approval. It compares 
 | Causes | [Done for practice](fde/02_cause_effect.md); 18 causes tested on invented data |
 | AI model | [First test and cost](docs/25_ai_model_choice.md); [slides](slides/AI_model_choice.pptx) |
 | Cloud and sign-in | [AWS design and cost](docs/26_cloud_database_and_sign_in.md); nothing is running in the cloud |
-| Solution and first architecture | First version; [gaps are listed](docs/24_ready_for_architecture.md) |
+| Architecture | [Done for practice](fde/03_architecture.md), with [all decisions](fde/03_decision_register.md) and a [build and test guide](fde/03_build_and_test_guide.md); not confirmed by a real bank |
 | Checks of practice data and early programs | [All passed](checks/results.md); this does not test the tool |
 | Practice loans | 120 open loans with known answers |
 | Working tool | **Not built yet** |
@@ -40,7 +40,7 @@ A bill shows 9 weighing machines for Rs 1,84,500. A visit finds 3. So Rs 61,500 
 | `slides/` | Presentation on choosing the AI model |
 | `.vscode/` | One-click tasks for VS Code |
 
-Good places to start: [the problem](fde/01_problem_definition.md), [problems and solutions](docs/14_problems_and_solutions.md), [solution](docs/12_solution_before_tools.md), [architecture](docs/20_bank_architecture.md).
+Good places to start: [the problem](fde/01_problem_definition.md), [problems and solutions](docs/14_problems_and_solutions.md), [solution](docs/12_solution_before_tools.md), [architecture](fde/03_architecture.md).
 
 Some documents mention files by number (such as file 13) that are background notes and are not in this repository.
 

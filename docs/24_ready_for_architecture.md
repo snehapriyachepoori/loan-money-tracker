@@ -1,6 +1,6 @@
 # Are we ready to finish the architecture?
 
-28 December 2026. **Short answer: yes, we can now finish it.** G1 and G2 were closed on the same day. Our architecture is still version 2, not final.
+28 December 2026. **The architecture is now finished for practice:** `fde/03_architecture.md`. G4 and G5 are partly open, because only a real bank and lawyers can answer them.
 
 ## 1. Where everything is saved
 
@@ -27,11 +27,11 @@
 ### B. While we finish it (step 3)
 | No. | Missing | Why it matters |
 |---|---|---|
-| G3 | Size at the busiest time | Decides how strong the system must be |
+| G3 | **Closed with guesses.** 455 questions in the busiest hour of the full bank; plan for 6 answers at once (`fde/03_architecture.md`, section 8). Size at the busiest time | Decides how strong the system must be |
 | G4 | Running cost for each borrower. AI part is estimated in `docs/25_ai_model_choice.md`; the AWS part is in `docs/26_cloud_database_and_sign_in.md`; staff and security are open | First idea: below about Rs 800 a year |
-| G5 | **First version in file 26.** How long to keep data is open. Who may see, change and delete each kind of data, and how long we keep it | Private money data |
-| G6 | **First version in file 26.** What happens with late, wrong or missing bank data | One bad file could blame honest people |
-| G7 | **Started in file 26 (D1 to D7).** One list of decisions: what we chose, what we refused and why | Needed for audit and interviews |
+| G5 | **Proposal written** (`fde/03_architecture.md`, section 10); legal must decide the times. How long to keep data is open. Who may see, change and delete each kind of data, and how long we keep it | Private money data |
+| G6 | **Closed for practice** (`fde/03_architecture.md`, section 9). What happens with late, wrong or missing bank data | One bad file could blame honest people |
+| G7 | **Closed.** `fde/03_decision_register.md`, D1 to D28. | Needed for audit and interviews |
 
 ### C. Before we build (step 4)
 | No. | Missing | Why it matters |
@@ -79,4 +79,4 @@ G11 to G14 do not stop a practice project. They must stay written as limits.
 | T19 | Locked loans, **once**, at the end | Fair result | Whatever it shows, we publish it |
 
 ## 4. Next
-FDE step 3: close G3 to G7 and finish the architecture.
+FDE step 4: build, in the order of `fde/03_build_and_test_guide.md`. Close G8, G9 and G10 on the way.

@@ -73,6 +73,16 @@ def cloud():
     want = ['Rs 263', 'Rs 1,667', 'Rs 48,018', 'Rs 823', 'Rs 1,89,588', 'Rs 355']; v = [c[k]['total_rs_month'] for k in c]
     return c == cloud_cost.work() and v == [263, 1667, 48018, 189588] and [c[k]['total_rs_borrower_year'] for k in ('First version', 'Full bank')] == [823, 355] and all(w in doc for w in want), f'total a month in Rs: {v}'
 
+def busy():
+    import json, busy_hour
+    b = json.loads((R / 'experiments' / 'busy_hour_results.json').read_text(encoding='utf-8')); doc = (R / 'fde' / '03_architecture.md').read_text(encoding='utf-8'); f = b['Full bank']
+    return b == busy_hour.work() and f['answers_at_once_needed'] == 3 and '| 50 | 455 | 4,570 |' in doc and '| 2 | **3** | 13 |' in doc and '| 9.5 s | 9.7 s | 9.7 s |' in doc, f"full bank: {f['questions_busy_hour']} questions, {f['answers_at_once_needed']} answers at once needed"
+
+def design():
+    doc = (R / 'fde' / '03_architecture.md').read_text(encoding='utf-8'); rules = [l for l in doc.splitlines() if re.match(r'\| R\d+ \|', l)]
+    no_test = [f'V{n}' for n in range(1, 12) if not any(re.search(rf'\bV{n}\b', l) and re.search(r'\bT\d+', l.split('|')[-2]) for l in rules)]
+    return len(rules) == 16 and not no_test, no_test or f'{len(rules)} must-do points; all 11 must-never rules have a planned test'
+
 def links():
     bad = [f'{f.name}: {u}' for f in R.rglob('*.md') for u in re.findall(r'\]\(([^)#]+)', f.read_text(encoding='utf-8')) if '://' not in u and not (f.parent / u).exists()]
     return not bad, bad or 'all files that we link to exist'
@@ -87,7 +97,8 @@ for a in (('A1', 'All data queries run and give the saved results', queries), ('
           ('A3', 'The same practice loans can be made again', remake), ('A4', 'L4328 gives the right amount, and changes when a proof is removed', example),
           ('A5', 'Explained + not explained + waiting = paid, every day', sums), ('A6', 'Papers in the sample report are real practice papers', report),
           ('A7', 'Programs do not read the answers', no_answers), ('A8', 'Circle rule. **Not a fair test**', circle),
-          ('A9', 'Links between files work', links), ('A10', 'AI exam marks and costs in the document match the saved results', ai), ('A11', 'Cloud costs in the document match the program', cloud), ('A12', 'No email, computer path, key or locked loan in this repo', private)): check(*a)
+          ('A9', 'Links between files work', links), ('A10', 'AI exam marks and costs in the document match the saved results', ai), ('A11', 'Cloud costs in the document match the program', cloud), ('A12', 'No email, computer path, key or locked loan in this repo', private),
+          ('A13', 'Busiest hour in the design matches the program', busy), ('A14', 'Every must-never rule has a planned test in the design', design)): check(*a)
 good = sum(r[2] == 'Pass' for r in rows)
 out = ['# Check results', '', f'Run on {dt.date.today():%d %B %Y} with `python checks/run_all.py`. **{good} of {len(rows)} passed.** Do not edit by hand.', '',
        '**This does not mean the tool works. The tool is not built yet.** These checks cover the practice data and small early programs.', '',

@@ -5,6 +5,7 @@
     { "label": "2. Run all data queries", "type": "shell", "command": "python fde/run_queries.py", "problemMatcher": [] },
     { "label": "3. Work out AI cost", "type": "shell", "command": "python experiments/ai_cost.py", "problemMatcher": [] },
     { "label": "5. Work out cloud cost", "type": "shell", "command": "python experiments/cloud_cost.py", "problemMatcher": [] },
+    { "label": "6. Work out the busiest hour", "type": "shell", "command": "python experiments/busy_hour.py", "problemMatcher": [] },
     { "label": "4. Test an AI model (slow)", "type": "shell", "command": "python experiments/ai_model_test.py ${input:model}", "problemMatcher": [] }
   ],
   "inputs": [ { "id": "model", "type": "promptString", "description": "Name of an installed Ollama model", "default": "qwen2.5:7b" } ]
