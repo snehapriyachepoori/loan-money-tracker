@@ -1,6 +1,6 @@
 # Are we ready to finish the architecture?
 
-28 December 2026. **Short answer: not yet. FDE step 2, causes, must be finished first.** Our architecture is version 2, not final.
+28 December 2026. **Short answer: yes, we can now finish it.** G1 and G2 were closed on the same day. Our architecture is still version 2, not final.
 
 ## 1. Where everything is saved
 
@@ -21,14 +21,14 @@
 ### A. Before we finish the architecture
 | No. | Missing | Why it matters |
 |---|---|---|
-| G1 | **Causes supported by data (step 2)** | Otherwise we may build for the wrong cause |
-| G2 | A written assumption for each question only a real bank can answer | The design needs some answer; we must see which are guesses |
+| G1 | **Closed.** Causes supported by data: `fde/02_cause_effect.md` | Otherwise we may build for the wrong cause |
+| G2 | **Closed** (section 8 of the same file). A written assumption for each question only a real bank can answer | The design needs some answer; we must see which are guesses |
 
 ### B. While we finish it (step 3)
 | No. | Missing | Why it matters |
 |---|---|---|
 | G3 | Size at the busiest time | Decides how strong the system must be |
-| G4 | Running cost for each borrower | First idea: below about Rs 800 a year |
+| G4 | Running cost for each borrower. AI part is estimated in `docs/25_ai_model_choice.md`; the rest is open | First idea: below about Rs 800 a year |
 | G5 | Who may see, change and delete each kind of data, and how long we keep it | Private money data |
 | G6 | What happens with late, wrong or missing bank data | One bad file could blame honest people |
 | G7 | One list of decisions: what we chose, what we refused and why | Needed for audit and interviews |
@@ -39,6 +39,7 @@
 | G8 | Hand test on a few loans | Gives real targets for the empty places in the agreement |
 | G9 | New practice data: owner, due date, action, decision, balance, future repayments | Follow-up cannot be tested without it |
 | G10 | Docker and WSL on the computer | Needed to run the parts together |
+| G15 | Bigger AI exam (100 or more questions), and a test on a server with a graphics card | 15 questions on a laptop are only a first look |
 
 ### D. Only other people can give
 | No. | Missing | Why it matters |
@@ -78,4 +79,4 @@ G11 to G14 do not stop a practice project. They must stay written as limits.
 | T19 | Locked loans, **once**, at the end | Fair result | Whatever it shows, we publish it |
 
 ## 4. Next
-FDE step 2: test each cause with data, and mark it proved, likely or only a guess.
+FDE step 3: close G3 to G7 and finish the architecture.

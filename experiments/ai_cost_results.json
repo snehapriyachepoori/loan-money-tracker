@@ -1,0 +1,50 @@
+{
+ "Practice": {
+  "borrowers": 120,
+  "managers": 1,
+  "papers": 120,
+  "questions": 440,
+  "million_tokens_read": 2.8,
+  "million_tokens_written": 0.29,
+  "own_rs_month": 0,
+  "own_rs_borrower_year": 0,
+  "Claude Haiku 5.5": 40,
+  "Claude Sonnet 5.6": 791
+ },
+ "First version": {
+  "borrowers": 700,
+  "managers": 10,
+  "papers": 700,
+  "questions": 2200,
+  "million_tokens_read": 14.2,
+  "million_tokens_written": 1.46,
+  "own_rs_month": 19749,
+  "own_rs_borrower_year": 339,
+  "Claude Haiku 5.5": 200,
+  "Claude Sonnet 5.6": 4004
+ },
+ "Full bank": {
+  "borrowers": 6400,
+  "managers": 91,
+  "papers": 6400,
+  "questions": 20020,
+  "million_tokens_read": 129.7,
+  "million_tokens_written": 13.29,
+  "own_rs_month": 131063,
+  "own_rs_borrower_year": 246,
+  "Claude Haiku 5.5": 1822,
+  "Claude Sonnet 5.6": 36446
+ },
+ "Bank 10 times larger": {
+  "borrowers": 64000,
+  "managers": 914,
+  "papers": 64000,
+  "questions": 201080,
+  "million_tokens_read": 1302.5,
+  "million_tokens_written": 133.45,
+  "own_rs_month": 749379,
+  "own_rs_borrower_year": 141,
+  "Claude Haiku 5.5": 18297,
+  "Claude Sonnet 5.6": 365935
+ }
+}

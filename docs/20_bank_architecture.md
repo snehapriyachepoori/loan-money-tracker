@@ -221,6 +221,14 @@ This is weak proof. The limits were chosen **after** seeing how our practice cir
 6. Views: loan managers, operations and credit first. Other segments later.
 7. AI reading, then the helper, then our own model compared with the rules.
 
+### Changes to make after testing the causes (step 2)
+1. A promise with **no date** gives its own warning. It must never pass quietly.
+2. The check before payment uses the quote and the seller, because the bill usually comes later.
+3. Some visits are chosen at random.
+4. Officer workload and loan size are not warning signs. Our data does not support them.
+
+The AI part has its own file: `25_ai_model_choice.md`.
+
 ## 9. Not solved
 - Cash and hidden accounts at other banks.
 - Borrower, seller and checker all lying together.

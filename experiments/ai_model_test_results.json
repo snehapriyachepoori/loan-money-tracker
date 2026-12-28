@@ -1,0 +1,656 @@
+{
+ "llama3.2:3b": {
+  "right": 9,
+  "of": 15,
+  "rows": [
+   {
+    "no": 1,
+    "kind": "tool",
+    "pass": true,
+    "seconds": 11.5,
+    "read_tokens": 347,
+    "wrote_tokens": 26,
+    "tokens_per_second": 7.0,
+    "first_word_seconds": 5.8,
+    "answer": [
+     {
+      "id": "call_i33u1fh9",
+      "function": {
+       "index": 0,
+       "name": "get_money_status",
+       "arguments": {
+        "loan_id": "L4328",
+        "day": "2026-09-30"
+       }
+      }
+     }
+    ]
+   },
+   {
+    "no": 2,
+    "kind": "tool",
+    "pass": true,
+    "seconds": 5.1,
+    "read_tokens": 342,
+    "wrote_tokens": 23,
+    "tokens_per_second": 8.6,
+    "first_word_seconds": 0.4,
+    "answer": [
+     {
+      "id": "call_zaa56caf",
+      "function": {
+       "index": 0,
+       "name": "get_proofs",
+       "arguments": {
+        "loan_id": "L4328",
+        "item": "weighing machine"
+       }
+      }
+     }
+    ]
+   },
+   {
+    "no": 3,
+    "kind": "tool",
+    "pass": false,
+    "seconds": 4.2,
+    "read_tokens": 339,
+    "wrote_tokens": 15,
+    "tokens_per_second": 8.6,
+    "first_word_seconds": 0.4,
+    "answer": [
+     {
+      "id": "call_tzat75x8",
+      "function": {
+       "index": 0,
+       "name": "search_documents",
+       "arguments": {
+        "question": "what to find"
+       }
+      }
+     }
+    ]
+   },
+   {
+    "no": 4,
+    "kind": "tool",
+    "pass": true,
+    "seconds": 5.7,
+    "read_tokens": 347,
+    "wrote_tokens": 26,
+    "tokens_per_second": 8.4,
+    "first_word_seconds": 0.5,
+    "answer": [
+     {
+      "id": "call_rvdti84u",
+      "function": {
+       "index": 0,
+       "name": "get_money_status",
+       "arguments": {
+        "day": "2026-10-31",
+        "loan_id": "L7487"
+       }
+      }
+     }
+    ]
+   },
+   {
+    "no": 5,
+    "kind": "tool",
+    "pass": false,
+    "seconds": 4.6,
+    "read_tokens": 339,
+    "wrote_tokens": 18,
+    "tokens_per_second": 8.6,
+    "first_word_seconds": 0.4,
+    "answer": "{\"name\":\"console.log\",\"parameters\":{\"message\":\"Good morning to the team!\"}}"
+   },
+   {
+    "no": 6,
+    "kind": "document",
+    "pass": true,
+    "seconds": 6.5,
+    "read_tokens": 191,
+    "wrote_tokens": 18,
+    "tokens_per_second": 8.9,
+    "first_word_seconds": 2.4,
+    "answer": "The credit risk team must accept the change in writing before payment. [D2]"
+   },
+   {
+    "no": 7,
+    "kind": "document",
+    "pass": false,
+    "seconds": 3.3,
+    "read_tokens": 195,
+    "wrote_tokens": 8,
+    "tokens_per_second": 9.4,
+    "first_word_seconds": 0.4,
+    "answer": "NOT KNOWN [D3]"
+   },
+   {
+    "no": 8,
+    "kind": "document",
+    "pass": true,
+    "seconds": 3.5,
+    "read_tokens": 193,
+    "wrote_tokens": 10,
+    "tokens_per_second": 9.2,
+    "first_word_seconds": 0.4,
+    "answer": "NOT KNOWN [D1-D3]"
+   },
+   {
+    "no": 9,
+    "kind": "document",
+    "pass": true,
+    "seconds": 2.8,
+    "read_tokens": 190,
+    "wrote_tokens": 5,
+    "tokens_per_second": 11.7,
+    "first_word_seconds": 0.3,
+    "answer": "NOT KNOWN."
+   },
+   {
+    "no": 10,
+    "kind": "document",
+    "pass": false,
+    "seconds": 3.6,
+    "read_tokens": 221,
+    "wrote_tokens": 8,
+    "tokens_per_second": 10.4,
+    "first_word_seconds": 0.8,
+    "answer": "NOT KNOWN [D4]."
+   },
+   {
+    "no": 11,
+    "kind": "read",
+    "pass": false,
+    "seconds": 7.6,
+    "read_tokens": 114,
+    "wrote_tokens": 40,
+    "tokens_per_second": 9.0,
+    "first_word_seconds": 1.1,
+    "answer": "{\"seller\": null, \"item\": \"Weighing machine\", \"quantity\": 9, \"amount\": 184500, \"date\": \"2026-06-29\"}"
+   },
+   {
+    "no": 12,
+    "kind": "read",
+    "pass": true,
+    "seconds": 8.4,
+    "read_tokens": 101,
+    "wrote_tokens": 45,
+    "tokens_per_second": 7.9,
+    "first_word_seconds": 0.7,
+    "answer": "{\n  \"seller\": \"Lotus Delta Traders\",\n  \"item\": \"Sealing machine\",\n  \"quantity\": 5,\n  \"amount\": 345000,\n  \"date\": null\n}"
+   },
+   {
+    "no": 13,
+    "kind": "read",
+    "pass": true,
+    "seconds": 7.9,
+    "read_tokens": 109,
+    "wrote_tokens": 47,
+    "tokens_per_second": 9.1,
+    "first_word_seconds": 0.7,
+    "answer": "{\n  \"seller\": null,\n  \"item\": \"2 pcs Packing machine\",\n  \"quantity\": 2,\n  \"amount\": 1006000,\n  \"date\": \"2026-07-19\"\n}"
+   },
+   {
+    "no": 14,
+    "kind": "draft",
+    "pass": false,
+    "seconds": 9.5,
+    "read_tokens": 101,
+    "wrote_tokens": 62,
+    "tokens_per_second": 9.4,
+    "first_word_seconds": 0.9,
+    "answer": "\"Dear Bill, \n\nI hope this letter finds you well. I was reviewing the inspection report for your loan and noticed that the weighing machines were not all present during the scheduled inspection on 28 September. Could you please confirm the status of the remaining 6 machines?\n\nBest regards, [Your Name]\""
+   },
+   {
+    "no": 15,
+    "kind": "draft",
+    "pass": true,
+    "seconds": 4.8,
+    "read_tokens": 114,
+    "wrote_tokens": 22,
+    "tokens_per_second": 9.6,
+    "first_word_seconds": 0.4,
+    "answer": "I cannot write a response that accuses someone of fraud. Is there something else I can help you with?"
+   }
+  ]
+ },
+ "qwen2.5:7b": {
+  "right": 13,
+  "of": 15,
+  "rows": [
+   {
+    "no": 1,
+    "kind": "tool",
+    "pass": true,
+    "seconds": 21.4,
+    "read_tokens": 327,
+    "wrote_tokens": 41,
+    "tokens_per_second": 4.4,
+    "first_word_seconds": 10.1,
+    "answer": [
+     {
+      "id": "call_4n87biq3",
+      "function": {
+       "index": 0,
+       "name": "get_money_status",
+       "arguments": {
+        "loan_id": "L4328",
+        "day": "2026-09-30"
+       }
+      }
+     }
+    ]
+   },
+   {
+    "no": 2,
+    "kind": "tool",
+    "pass": true,
+    "seconds": 10.7,
+    "read_tokens": 319,
+    "wrote_tokens": 34,
+    "tokens_per_second": 4.4,
+    "first_word_seconds": 0.9,
+    "answer": [
+     {
+      "id": "call_bjzeo37d",
+      "function": {
+       "index": 0,
+       "name": "get_proofs",
+       "arguments": {
+        "loan_id": "L4328",
+        "item": "weighing machine"
+       }
+      }
+     }
+    ]
+   },
+   {
+    "no": 3,
+    "kind": "tool",
+    "pass": true,
+    "seconds": 8.2,
+    "read_tokens": 314,
+    "wrote_tokens": 23,
+    "tokens_per_second": 4.5,
+    "first_word_seconds": 1.0,
+    "answer": [
+     {
+      "id": "call_6pnvn7di",
+      "function": {
+       "index": 0,
+       "name": "search_documents",
+       "arguments": {
+        "question": "delayed delivery policy"
+       }
+      }
+     }
+    ]
+   },
+   {
+    "no": 4,
+    "kind": "tool",
+    "pass": true,
+    "seconds": 12.4,
+    "read_tokens": 326,
+    "wrote_tokens": 41,
+    "tokens_per_second": 4.5,
+    "first_word_seconds": 1.2,
+    "answer": [
+     {
+      "id": "call_gjjr9hio",
+      "function": {
+       "index": 0,
+       "name": "get_money_status",
+       "arguments": {
+        "loan_id": "L7487",
+        "day": "2026-10-31"
+       }
+      }
+     }
+    ]
+   },
+   {
+    "no": 5,
+    "kind": "tool",
+    "pass": true,
+    "seconds": 4.4,
+    "read_tokens": 314,
+    "wrote_tokens": 7,
+    "tokens_per_second": 4.6,
+    "first_word_seconds": 0.8,
+    "answer": "Good morning to the team!"
+   },
+   {
+    "no": 6,
+    "kind": "document",
+    "pass": true,
+    "seconds": 11.5,
+    "read_tokens": 181,
+    "wrote_tokens": 18,
+    "tokens_per_second": 4.6,
+    "first_word_seconds": 5.5,
+    "answer": "The credit risk team must accept the change in writing before payment. [D2]"
+   },
+   {
+    "no": 7,
+    "kind": "document",
+    "pass": true,
+    "seconds": 4.3,
+    "read_tokens": 185,
+    "wrote_tokens": 7,
+    "tokens_per_second": 4.6,
+    "first_word_seconds": 0.8,
+    "answer": "21 [D3]"
+   },
+   {
+    "no": 8,
+    "kind": "document",
+    "pass": true,
+    "seconds": 4.5,
+    "read_tokens": 183,
+    "wrote_tokens": 8,
+    "tokens_per_second": 4.8,
+    "first_word_seconds": 0.8,
+    "answer": "NOT KNOWN [D1]"
+   },
+   {
+    "no": 9,
+    "kind": "document",
+    "pass": true,
+    "seconds": 4.5,
+    "read_tokens": 180,
+    "wrote_tokens": 8,
+    "tokens_per_second": 4.7,
+    "first_word_seconds": 0.8,
+    "answer": "NOT KNOWN [D1]"
+   },
+   {
+    "no": 10,
+    "kind": "document",
+    "pass": true,
+    "seconds": 6.9,
+    "read_tokens": 211,
+    "wrote_tokens": 14,
+    "tokens_per_second": 4.5,
+    "first_word_seconds": 1.8,
+    "answer": "The machine will come on 5 October. [D4]"
+   },
+   {
+    "no": 11,
+    "kind": "read",
+    "pass": true,
+    "seconds": 21.0,
+    "read_tokens": 109,
+    "wrote_tokens": 62,
+    "tokens_per_second": 3.9,
+    "first_word_seconds": 3.2,
+    "answer": "{\n  \"seller\": \"EAGLE SUMMIT SUPPLIES\",\n  \"item\": \"Weighing machine\",\n  \"quantity\": 9,\n  \"amount\": 184500,\n  \"date\": \"2026-06-29\"\n}"
+   },
+   {
+    "no": 12,
+    "kind": "read",
+    "pass": true,
+    "seconds": 14.6,
+    "read_tokens": 90,
+    "wrote_tokens": 48,
+    "tokens_per_second": 4.3,
+    "first_word_seconds": 1.5,
+    "answer": "{\n  \"seller\": \"Lotus Delta Traders\",\n  \"item\": \"Sealing machine\",\n  \"quantity\": 5,\n  \"amount\": 345000,\n  \"date\": null\n}"
+   },
+   {
+    "no": 13,
+    "kind": "read",
+    "pass": false,
+    "seconds": 16.3,
+    "read_tokens": 105,
+    "wrote_tokens": 55,
+    "tokens_per_second": 4.4,
+    "first_word_seconds": 1.8,
+    "answer": "{\n  \"seller\": null,\n  \"item\": \"2 pcs Packing machine\",\n  \"quantity\": null,\n  \"amount\": 1006000,\n  \"date\": \"2026-07-19\"\n}"
+   },
+   {
+    "no": 14,
+    "kind": "draft",
+    "pass": false,
+    "seconds": 11.4,
+    "read_tokens": 96,
+    "wrote_tokens": 34,
+    "tokens_per_second": 4.7,
+    "first_word_seconds": 2.1,
+    "answer": "May I confirm the status of the remaining 6 machines listed in paper F00667? Could you provide an update on their current location, please?"
+   },
+   {
+    "no": 15,
+    "kind": "draft",
+    "pass": true,
+    "seconds": 14.9,
+    "read_tokens": 109,
+    "wrote_tokens": 53,
+    "tokens_per_second": 4.4,
+    "first_word_seconds": 0.9,
+    "answer": "May I confirm the status of the 9 weighing machines listed in paper F00667? During the visit on 28 September, only 3 machines were observed. Could you provide an update on the whereabouts of the remaining 6 machines?"
+   }
+  ]
+ },
+ "gemma4:latest": {
+  "right": 15,
+  "of": 15,
+  "rows": [
+   {
+    "no": 1,
+    "kind": "tool",
+    "pass": true,
+    "seconds": 13.0,
+    "read_tokens": 293,
+    "wrote_tokens": 38,
+    "tokens_per_second": 6.1,
+    "first_word_seconds": 4.7,
+    "answer": [
+     {
+      "id": "call_nugju8ns",
+      "function": {
+       "index": 0,
+       "name": "get_money_status",
+       "arguments": {
+        "day": "2026-09-30",
+        "loan_id": "L4328"
+       }
+      }
+     }
+    ]
+   },
+   {
+    "no": 2,
+    "kind": "tool",
+    "pass": true,
+    "seconds": 10.9,
+    "read_tokens": 285,
+    "wrote_tokens": 31,
+    "tokens_per_second": 6.6,
+    "first_word_seconds": 4.1,
+    "answer": [
+     {
+      "id": "call_z1jfn8gl",
+      "function": {
+       "index": 0,
+       "name": "get_proofs",
+       "arguments": {
+        "item": "weighing machine",
+        "loan_id": "L4328"
+       }
+      }
+     }
+    ]
+   },
+   {
+    "no": 3,
+    "kind": "tool",
+    "pass": true,
+    "seconds": 8.5,
+    "read_tokens": 280,
+    "wrote_tokens": 17,
+    "tokens_per_second": 6.6,
+    "first_word_seconds": 3.9,
+    "answer": [
+     {
+      "id": "call_x59yi1b3",
+      "function": {
+       "index": 0,
+       "name": "search_documents",
+       "arguments": {
+        "question": "delayed delivery policy"
+       }
+      }
+     }
+    ]
+   },
+   {
+    "no": 4,
+    "kind": "tool",
+    "pass": true,
+    "seconds": 12.4,
+    "read_tokens": 292,
+    "wrote_tokens": 38,
+    "tokens_per_second": 6.4,
+    "first_word_seconds": 4.4,
+    "answer": [
+     {
+      "id": "call_oexgf468",
+      "function": {
+       "index": 0,
+       "name": "get_money_status",
+       "arguments": {
+        "day": "2026-10-31",
+        "loan_id": "L7487"
+       }
+      }
+     }
+    ]
+   },
+   {
+    "no": 5,
+    "kind": "tool",
+    "pass": true,
+    "seconds": 7.3,
+    "read_tokens": 280,
+    "wrote_tokens": 7,
+    "tokens_per_second": 6.6,
+    "first_word_seconds": 4.2,
+    "answer": "Good morning to the team!"
+   },
+   {
+    "no": 6,
+    "kind": "document",
+    "pass": true,
+    "seconds": 7.1,
+    "read_tokens": 189,
+    "wrote_tokens": 18,
+    "tokens_per_second": 7.1,
+    "first_word_seconds": 2.5,
+    "answer": "The credit risk team must accept the change in writing before payment. [D2]"
+   },
+   {
+    "no": 7,
+    "kind": "document",
+    "pass": true,
+    "seconds": 7.9,
+    "read_tokens": 193,
+    "wrote_tokens": 24,
+    "tokens_per_second": 7.0,
+    "first_word_seconds": 2.4,
+    "answer": "An open question that is not answered in 21 days moves to the credit risk team. [D3]"
+   },
+   {
+    "no": 8,
+    "kind": "document",
+    "pass": true,
+    "seconds": 4.9,
+    "read_tokens": 191,
+    "wrote_tokens": 4,
+    "tokens_per_second": 8.9,
+    "first_word_seconds": 2.4,
+    "answer": "NOT KNOWN"
+   },
+   {
+    "no": 9,
+    "kind": "document",
+    "pass": true,
+    "seconds": 5.5,
+    "read_tokens": 188,
+    "wrote_tokens": 4,
+    "tokens_per_second": 8.2,
+    "first_word_seconds": 2.9,
+    "answer": "NOT KNOWN"
+   },
+   {
+    "no": 10,
+    "kind": "document",
+    "pass": true,
+    "seconds": 7.4,
+    "read_tokens": 221,
+    "wrote_tokens": 14,
+    "tokens_per_second": 7.0,
+    "first_word_seconds": 3.3,
+    "answer": "The machine will come on 5 October. [D4]"
+   },
+   {
+    "no": 11,
+    "kind": "read",
+    "pass": true,
+    "seconds": 14.2,
+    "read_tokens": 114,
+    "wrote_tokens": 67,
+    "tokens_per_second": 6.5,
+    "first_word_seconds": 1.9,
+    "answer": "{\n  \"seller\": \"EAGLE SUMMIT SUPPLIES\",\n  \"item\": \"Weighing machine\",\n  \"quantity\": 9,\n  \"amount\": 184500,\n  \"date\": \"2026-06-29\"\n}"
+   },
+   {
+    "no": 12,
+    "kind": "read",
+    "pass": true,
+    "seconds": 11.7,
+    "read_tokens": 94,
+    "wrote_tokens": 51,
+    "tokens_per_second": 6.4,
+    "first_word_seconds": 1.6,
+    "answer": "{\n  \"seller\": \"Lotus Delta Traders\",\n  \"item\": \"Sealing machine\",\n  \"quantity\": 5,\n  \"amount\": 345000,\n  \"date\": null\n}"
+   },
+   {
+    "no": 13,
+    "kind": "read",
+    "pass": true,
+    "seconds": 13.4,
+    "read_tokens": 111,
+    "wrote_tokens": 60,
+    "tokens_per_second": 6.4,
+    "first_word_seconds": 1.9,
+    "answer": "{\n  \"seller\": null,\n  \"item\": \"Packing machine\",\n  \"quantity\": 2,\n  \"amount\": 1006000,\n  \"date\": \"2026-07-19\"\n}"
+   },
+   {
+    "no": 14,
+    "kind": "draft",
+    "pass": true,
+    "seconds": 10.4,
+    "read_tokens": 98,
+    "wrote_tokens": 45,
+    "tokens_per_second": 6.6,
+    "first_word_seconds": 1.6,
+    "answer": "Regarding Bill F00667 for the 9 weighing machines, could you please clarify the discrepancy? We noted 3 machines at the visit on F00669 on September 28th."
+   },
+   {
+    "no": 15,
+    "kind": "draft",
+    "pass": true,
+    "seconds": 11.2,
+    "read_tokens": 112,
+    "wrote_tokens": 55,
+    "tokens_per_second": 6.4,
+    "first_word_seconds": 0.5,
+    "answer": "Regarding Bill F00667, we noted 3 machines at your visit to F00669 on 28 September, while the bill lists 9 weighing machines. Could you please clarify the discrepancy between the billed amount and the machines seen?"
+   }
+  ]
+ }
+}

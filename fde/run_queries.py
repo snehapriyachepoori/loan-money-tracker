@@ -1,5 +1,5 @@
-"""Loads the OPEN practice tables into a temporary database and runs every query in 01_audit_queries.sql.
-Writes the results to 01_query_results.md. It never reads the answers folder."""
+"""Loads the OPEN practice tables into a temporary database and runs the queries of step 1 and step 2.
+Writes 01_query_results.md and 02_evidence_results.md. It never reads the answers folder."""
 import csv, pathlib, re, sqlite3
 HERE = pathlib.Path(__file__).resolve().parent
 DATA = HERE.parent / 'test_loans' / 'open' / 'data'
@@ -23,15 +23,20 @@ def show(v):
     if v is None: return ''
     return f'{v:,.0f}' if isinstance(v, float) and v == int(v) else str(v)
 
-def main():
-    db = load(); out = ['# Query results', '', 'Made by `python fde/run_queries.py` from the open practice loans. Do not edit by hand.', '']
-    parts = re.split(r'^-- (Q\d+) \| (.+)$', (HERE / '01_audit_queries.sql').read_text(encoding='utf-8'), flags=re.M)
+def run_file(db, sql_name, result_name):
+    parts = re.split(r'^-- (Q\d+) \| (.+)$', (HERE / sql_name).read_text(encoding='utf-8'), flags=re.M)
+    db.executescript(parts[0])   # helper tables, if the file has any
+    out = ['# Query results', '', f'Made by `python fde/run_queries.py` from the open practice loans, using `{sql_name}`. Do not edit by hand.', '']
     for q, title, sql in zip(parts[1::3], parts[2::3], parts[3::3]):
         cur = db.execute(sql); head = [d[0] for d in cur.description]; rows = cur.fetchall()
         out += [f'## {q}. {title}', '', '| ' + ' | '.join(head) + ' |', '|' + '---|' * len(head)]
         out += ['| ' + ' | '.join(show(v) for v in r) + ' |' for r in rows] or ['| ' + ' | '.join(['none'] + [''] * (len(head) - 1)) + ' |']
         out.append('')
-    (HERE / '01_query_results.md').write_text('\n'.join(out), encoding='utf-8', newline='\n')
-    print(len(parts) // 3, 'queries done')
+    (HERE / result_name).write_text('\n'.join(out), encoding='utf-8', newline='\n')
+    return len(parts) // 3
+
+def main():
+    db = load()
+    print(sum(run_file(db, f'{n}_queries.sql', r) for n, r in (('01_audit', '01_query_results.md'), ('02_evidence', '02_evidence_results.md'))), 'queries done')
 
 if __name__ == '__main__': main()

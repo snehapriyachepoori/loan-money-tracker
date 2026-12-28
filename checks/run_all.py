@@ -17,8 +17,8 @@ def check(no, what, test):
     rows.append((no, what, 'Pass' if ok else 'FAIL', str(seen).replace('|', '/'))); print(*rows[-1], sep=' | ')
 
 def queries():
-    f = R / 'fde' / '01_query_results.md'; before = f.read_text(encoding='utf-8'); code, out = run('fde/run_queries.py')
-    return code == 0 and f.read_text(encoding='utf-8') == before, out.strip() + '; same results as the saved file'
+    fs = [R / 'fde' / n for n in ('01_query_results.md', '02_evidence_results.md')]; before = [f.read_text(encoding='utf-8') for f in fs]; code, out = run('fde/run_queries.py')
+    return code == 0 and [f.read_text(encoding='utf-8') for f in fs] == before, out.strip() + '; same results as the saved files'
 
 def loans():
     code, out = run('check_test_loans.py', 'open', cwd=R / 'test_loans'); line = next(l for l in out.splitlines() if 'errors' in l)
@@ -60,12 +60,19 @@ def no_answers():
 def circle():
     code, out = run('experiments/score_circle_rule.py'); return code == 0 and 'found 3 | wrongly flagged 0' in out, out.strip()
 
+def ai():
+    import json, ai_cost
+    e = json.loads((R / 'experiments' / 'ai_model_test_results.json').read_text(encoding='utf-8')); c = json.loads((R / 'experiments' / 'ai_cost_results.json').read_text(encoding='utf-8'))
+    doc = (R / 'docs' / '25_ai_model_choice.md').read_text(encoding='utf-8'); right = {m: v['right'] for m, v in e.items()}
+    ok = c == ai_cost.work() and all(v['right'] == sum(r['pass'] for r in v['rows']) and f"{v['right']} of 15" in doc for v in e.values()) and '1,31,063' in doc
+    return ok, f'right answers out of 15: {right}. The models were not asked again here'
+
 def links():
     bad = [f'{f.name}: {u}' for f in R.rglob('*.md') for u in re.findall(r'\]\(([^)#]+)', f.read_text(encoding='utf-8')) if '://' not in u and not (f.parent / u).exists()]
     return not bad, bad or 'all files that we link to exist'
 
 def private():
-    files = [f for f in R.rglob('*') if f.is_file() and '.git' not in f.parts and f.suffix in ('.md', '.py', '.sql', '.csv')]
+    files = [f for f in R.rglob('*') if f.is_file() and '.git' not in f.parts and f.suffix in ('.md', '.py', '.sql', '.csv', '.json')]
     pat = re.compile(r'[\w.+-]+@(?!anthropic\.com)[\w-]+\.\w+|C:[\\/]+Users[\\/]+\w+|sk-[A-Za-z0-9_-]{16,}|ghp_\w{20,}')
     bad = [f.name for f in files if pat.search(f.read_text(encoding='utf-8-sig'))]
     return not bad and not list(R.rglob('locked_do_not_open')), bad or f'{len(files)} files checked'
@@ -74,7 +81,7 @@ for a in (('A1', 'All data queries run and give the saved results', queries), ('
           ('A3', 'The same practice loans can be made again', remake), ('A4', 'L4328 gives the right amount, and changes when a proof is removed', example),
           ('A5', 'Explained + not explained + waiting = paid, every day', sums), ('A6', 'Papers in the sample report are real practice papers', report),
           ('A7', 'Programs do not read the answers', no_answers), ('A8', 'Circle rule. **Not a fair test**', circle),
-          ('A9', 'Links between files work', links), ('A10', 'No email, computer path, key or locked loan in this repo', private)): check(*a)
+          ('A9', 'Links between files work', links), ('A10', 'AI exam marks and costs in the document match the saved results', ai), ('A11', 'No email, computer path, key or locked loan in this repo', private)): check(*a)
 good = sum(r[2] == 'Pass' for r in rows)
 out = ['# Check results', '', f'Run on {dt.date.today():%d %B %Y} with `python checks/run_all.py`. **{good} of {len(rows)} passed.** Do not edit by hand.', '',
        '**This does not mean the tool works. The tool is not built yet.** These checks cover the practice data and small early programs.', '',

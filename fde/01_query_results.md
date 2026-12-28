@@ -1,6 +1,6 @@
 # Query results
 
-Made by `python fde/run_queries.py` from the open practice loans. Do not edit by hand.
+Made by `python fde/run_queries.py` from the open practice loans, using `01_audit_queries.sql`. Do not edit by hand.
 
 ## Q01. How many rows are in each table?
 
