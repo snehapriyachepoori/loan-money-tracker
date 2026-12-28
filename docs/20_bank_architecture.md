@@ -1,6 +1,6 @@
 # Meridian Bank: the whole architecture
 
-Version 1, 28 December 2026. A first design, not built. Meridian and its numbers are invented. Tool choices are proposals until the hand test is done.
+Version 2, 28 December 2026. Every department was reviewed again and the model connections were added (section 3). A design, not built. Meridian and its numbers are invented. Tool choices are proposals until the hand test is done.
 
 **One idea:** keep every bank system as it is. Add one shared layer, the **loan money tracker**, that joins what each segment already knows and gives each segment only what it needs.
 
@@ -20,7 +20,10 @@ flowchart TB
   E --> F[4. Follow-up list: owner, date, reason, decision]:::code
   F --> H[5. People: ask, visit, help, decide]:::person
   H --> DB
-  F --> V[6. A view for each segment]:::code
+  E --> K[Who first? Rules now, own ML model later]:::ai --> F
+  G[AI helper: tools and document search]:::ai
+  DB --> G --> H
+  F --> V[6. A view for each department]:::code
   F --> W[Bank's own warning system]:::data
   A[Access limits and history cover every part]:::person
 ```
@@ -38,27 +41,97 @@ Grey = data and existing systems. Green = our fixed code. Purple = AI. Orange = 
 | Gold and farming | 480 | No | Need different checks |
 | Depositors | 6,000 in deposits | Not checked | They are protected by better lending |
 
-## 3. Which bank segment gives and gets what
+## 3. Every department, looked at afresh
 
-| Segment | It gives us | We give it | What changes in its work |
-|---|---|---|---|
-| **Branches** | Local knowledge, borrower details | Missing papers list | Fewer repeat visits by the customer |
-| **Business lending** | Promise, calls, visits | Today's short list with reasons | Checks the right loans first |
-| **Credit risk** | Limits, terms, industry settings | Unexplained money by trade, early signs | Better terms on the next loan |
-| **Operations** | Payment requests | "Ready" or "missing" before payment | Problem stops while money is still here |
-| **Collections** | Repayments, reasons for delay | Full loan story, early signs | Helps earlier, asks less |
-| **Fraud and laundering** | Its decisions | Circle map and evidence | Starts with a joined picture |
-| **Compliance** | Rules and time limits | History, dates, due actions | Records are ready |
-| **Legal** | What the contract allows | Evidence and the borrower's reply | Stronger, fairer notices |
-| **Finance** | Tool cost, losses | Money at risk, expected against real repayments | Fewer surprises |
-| **Marketing** | Which campaign brought the loan | Group results by loan type and trade, **no names** | Targets good loans, not only many loans |
-| **Internal audit** | Audit questions | Read-only history of every change | Checks all skipped steps, not only samples |
-| **IT** | Nightly copy, sign-in | Health report, manual fallback | Main system is not changed |
-| **People and training** | Staff roles | Common process mistakes, no names | Better training |
-| **Treasury** | Nothing at first | Only an expected repayment total, later | Small help with cash planning |
-| **Management** | Decisions and targets | Growth **and** unexplained money together | Sees both sides |
+Written new in version 2. The people and needs are our own practice thinking, not real interviews.
 
-Retail lending is not served in the first version.
+**Five parts a department can connect to:**
+
+| Short name | What it is | What it may do |
+|---|---|---|
+| **Rules** | Fixed code | Count, compare, watch dates |
+| **Reader** | AI that reads papers | Take facts from letters and bills; a person confirms |
+| **Helper** | AI agent with tools and document search (RAG) | Answer questions with proof; draft messages |
+| **Model** | Our own ML model, **later** | Say which loans may become seriously late, so people check them first |
+| **Follow-up** | List and history | Keep owner, date, reason and decision |
+
+### A. Departments that work on the loan every day
+
+| Department | Main question | It gives | It gets | Connected to | Its last word |
+|---|---|---|---|---|---|
+| **Branches** | What paper is missing? | Borrower details, local knowledge | Missing papers list | Reader, Follow-up | None on alerts about its own loans |
+| **Business lending** | Whom do I check today, and why? | Promise, calls, visits, **checked reason for delay** | Short list, facts, draft question | All five | Contacting the borrower |
+| **Operations** | Is this payment ready? | Payment request | Ready or missing, with reason | Rules, Reader | Releasing the payment |
+| **Credit risk** | Is this loan still safe? | Limits, industry settings, decisions | Unexplained money, linked risk later | Rules, Helper, **Model (owner)**, Follow-up | Hard cases and new terms |
+| **Collections** | Who needs help before it is too late? | Repayments, results of new plans | Early list with the full story | Rules, Helper, **Model**, Follow-up | Help plan, with credit risk |
+
+### B. Departments that protect the bank and the borrower
+
+| Department | Main question | It gives | It gets | Connected to | Its last word |
+|---|---|---|---|---|---|
+| **Fraud and laundering** | Is this a strong suspicion? | Private decision | Circle map, linked accounts, proof | Rules, Helper, private Follow-up. **Not the model** | Sending a case for investigation |
+| **Compliance** | Did we follow the rules on time? | Rules and time limits | Due dates, missing steps | Helper for rules, Follow-up | Reporting to RBI |
+| **Legal** | Does the contract allow this? | Allowed checks, notice wording | Proof and the borrower's reply | Reader, Helper, Follow-up | Legal notices |
+| **Internal audit** | Can I trust all this? | Findings | Read-only history, random sample, **model test results** | Follow-up, tests the Rules and **Model** | Its own independent opinion |
+
+### C. Departments that plan and support
+
+| Department | Main question | It gives | It gets | Connected to | Its last word |
+|---|---|---|---|---|---|
+| **Finance** | How much money is at risk? | Costs, losses, recovered money | Group totals; expected late loans later | Rules, **Model totals only** | Official accounts |
+| **Marketing** | Which campaigns bring good loans? | Loan source | Group results by loan type and trade | Rules totals. **Not the model, no names** | Campaigns |
+| **IT** | Is it safe and running? | Data copy, sign-in | Health and error reports | Runs all five | Safe running, switch-off |
+| **People and training** | Where do staff need help? | Training | Common process mistakes, no names | Follow-up totals only | Training |
+| **Treasury** | How much repayment money will come? | Nothing at first | Expected repayment total, later | Rules totals; **Model totals, perhaps** | Cash plans |
+| **Management and board** | Are we growing safely? | Targets, decisions | Growth, unexplained money and overdue cases together | Rules totals, **Model results and mistakes** | Policy |
+| **Retail lending** | Not in version 1 | Nothing | Nothing | None | None |
+
+### D. How our own model connects
+
+**One model, one job:** *"How likely is this loan to become seriously late in the next six months?"* It does **not** say who misused money.
+
+| Direction | Department | Connection |
+|---|---|---|
+| **Teaches it** | Business lending | Checked reasons for delay |
+| | Collections | What finally happened |
+| | Finance | Money lost and recovered |
+| **Uses each result** | Business lending, collections, credit risk | Order of checking, with the main reasons |
+| **Uses totals only** | Finance, management, perhaps treasury | Group numbers, never one person |
+| **Controls it** | Credit risk | Owner; approves changes |
+| | Compliance and legal | Allowed use and fairness |
+| | Internal audit | Independent test |
+| | IT | Runs it and can switch it off |
+| **Must not use it** | Marketing | A risk score must not become a selling tool |
+| | Fraud team | "May be late" is not a sign of fraud |
+| | Loan approval | It is made for existing loans, not for refusing new ones |
+
+**When may it be connected?** Only after there are finished loans to learn from, it beats the fixed rules on new loans, and someone independent has tested it. Until then, **rules fill its place**.
+
+**A trap:** if people check only loans the model chooses, it learns only from its own choices. So a few loans are chosen at random every month.
+
+**For Finance:** these totals are for planning. Official loss accounts need their own approved method.
+
+### E. How work passes between departments
+
+| Situation | Path |
+|---|---|
+| Normal loan | Credit risk → operations → business lending → closed |
+| Something is missing | Rules → business lending → borrower → proof → closed |
+| Nobody acts | Follow-up → head of lending → credit risk → management |
+| Honest trouble | Business lending → collections and credit risk → new plan |
+| Strong suspicion | Rules → fraud team → compliance and legal. The borrower and loan manager are not told first |
+| Rule or model is wrong | Any team → credit risk → audit checks the change → IT puts it in place |
+
+### F. When departments want different things
+
+| Conflict | What we do |
+|---|---|
+| Marketing wants speed; credit wants checks | Normal payments pass quickly; only unusual ones wait. Both see waiting time |
+| Collections wants repayment; fraud team wants secrecy | The case is locked to the fraud team, and collections sees only "wait for instructions" |
+| Finance wants low cost; audit wants more proof | Check large and unusual loans fully, and a small sample of the rest |
+| Legal wants strong proof; operations cannot wait | Operations may hold a payment under the contract; the reason is recorded |
+
+Details of days, reports and human stops are in `22_who_does_what.md`.
 
 ## 4. How we handle circular money
 
@@ -120,9 +193,10 @@ This is weak proof. The limits were chosen **after** seeing how our practice cir
 | One loan record | PostgreSQL | Join by ID or account number, never by name alone |
 | Rules | Python | Every result shows its reason and proof |
 | Industry settings | Database table | Every change is recorded |
-| Reading papers | AI model, chosen later by test | Person confirms important fields |
+| Reading papers (Reader) | AI model, chosen later by test | Person confirms important fields |
+| Helper | AI agent with read-only tools; document search inside PostgreSQL | Shows its source; drafts only; limited steps |
 | Follow-up | PostgreSQL + Streamlit | No alert without an owner and date |
-| Ranking | Rules first; ML later | Only the order of checking |
+| Ranking (Model) | Rules first; own ML model later | Only the order of checking; section 3D |
 | History | Add-only table | Nobody can quietly change it |
 | Access | Bank sign-in and roles | See only what the job needs |
 
@@ -145,7 +219,7 @@ This is weak proof. The limits were chosen **after** seeing how our practice cir
 4. Check before payment.
 5. Circle rule, after harder test cases exist.
 6. Views: loan managers, operations and credit first. Other segments later.
-7. AI reading, then ML comparison.
+7. AI reading, then the helper, then our own model compared with the rules.
 
 ## 9. Not solved
 - Cash and hidden accounts at other banks.

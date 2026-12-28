@@ -59,7 +59,7 @@ Made by `experiments/monthly_status_one_loan.py`.
 | 10. Repayment trouble | Shows the full story | Collections, with credit risk | **People only** |
 | 11. Month end | Makes the reports | Management reads and acts | **Management** |
 
-**Our own ML model works in only one place: point 5, the order of checking.** It is not needed for the first version.
+**Our own ML model has only one job: point 5, the order of checking.** Lending, collections and credit risk see its results; finance and management see totals only. All connections are in `20_bank_architecture.md`, section 3D. It is not needed for the first version.
 
 ## 5. Every day, every month, every quarter
 
