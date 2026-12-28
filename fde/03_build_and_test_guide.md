@@ -1,6 +1,6 @@
 # Build and test guide
 
-For step 4. **Nothing here is built yet.** Do one step, see it pass, then go on.
+For step 4. **Step 1 is done; the tool itself is not built yet.** Do one step, see it pass, then go on.
 
 ## Is the laptop ready?
 Checked on 28 December 2026.
@@ -12,7 +12,8 @@ Checked on 28 December 2026.
 | Free disk | 54 GB | Yes |
 | Virtual machine part of Windows | Running | Yes |
 | Python | 3.13 | Yes |
-| WSL and Docker Desktop | Not installed | **Install first** |
+| WSL and Docker Desktop | Installed on 28 December 2026; `hello-world` answered | Yes |
+| Port 5432 | Used by another PostgreSQL | We use 5433 |
 
 [Docker's own page](https://docs.docker.com/desktop/setup/install/windows-install/) asks for 8 GB of memory and WSL 2.1.5 or newer.
 
@@ -43,7 +44,7 @@ loan-money-tracker/
 
 | Step | We make | Why | It passes when |
 |---|---|---|---|
-| **1** | WSL and Docker Desktop | Runs all parts the same way | `docker run hello-world` answers |
+| **1 (done)** | WSL and Docker Desktop | Runs all parts the same way | `docker run hello-world` answers |
 | **2** | `compose.yaml` with PostgreSQL | A real database | It is healthy, and data stays after a restart |
 | **3** | `schema.sql` | Database refuses wrong data | T2, T9, T21, T28 |
 | **4** | New practice data: owner, due date, action, decision, balance | Follow-up needs it | Checker finds 0 errors; locked loans stay locked |

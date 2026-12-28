@@ -38,7 +38,7 @@
 |---|---|---|
 | G8 | Hand test on a few loans | Gives real targets for the empty places in the agreement |
 | G9 | New practice data: owner, due date, action, decision, balance, future repayments | Follow-up cannot be tested without it |
-| G10 | Docker and WSL on the computer | Needed to run the parts together |
+| G10 | **Closed.** Docker and WSL on the computer | Needed to run the parts together |
 | G15 | Bigger AI exam (100 or more questions), and a test on a server with a graphics card | 15 questions on a laptop are only a first look |
 
 ### D. Only other people can give
@@ -79,4 +79,4 @@ G11 to G14 do not stop a practice project. They must stay written as limits.
 | T19 | Locked loans, **once**, at the end | Fair result | Whatever it shows, we publish it |
 
 ## 4. Next
-FDE step 4: build, in the order of `fde/03_build_and_test_guide.md`. Close G8, G9 and G10 on the way.
+FDE step 4: build, in the order of `fde/03_build_and_test_guide.md`. Close G8 and G9 on the way.
