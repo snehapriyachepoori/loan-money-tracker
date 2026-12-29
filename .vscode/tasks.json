@@ -9,6 +9,7 @@
     { "label": "7. Start the database", "type": "shell", "command": "docker compose up -d --wait", "problemMatcher": [] },
     { "label": "8. Test the database", "type": "shell", "command": "python checks/check_database.py", "problemMatcher": [] },
     { "label": "9. Stop the database (data is kept)", "type": "shell", "command": "docker compose stop", "problemMatcher": [] },
+    { "label": "10. Test the tables", "type": "shell", "command": "python checks/check_tables.py", "problemMatcher": [] },
     { "label": "4. Test an AI model (slow)", "type": "shell", "command": "python experiments/ai_model_test.py ${input:model}", "problemMatcher": [] }
   ],
   "inputs": [ { "id": "model", "type": "promptString", "description": "Name of an installed Ollama model", "default": "qwen2.5:7b" } ]

@@ -71,6 +71,7 @@ New tests: **T27** promise without a date gives a warning. **T28** a question wi
 **How free is the AI?** It may choose which read-only tool to use. It may not write to the loan data, send, pay or close. We use **one** helper, not many agents.
 
 ## 5. The tables
+Made on 29 December 2026: 18 tables in `db/schema.sql`. Also `staff`, `confirmations` and `usual_prices`.
 
 | Table | Keeps | Important rule |
 |---|---|---|
@@ -88,7 +89,7 @@ New tests: **T27** promise without a date gives a warning. **T28** a question wi
 | `history` | Who did what, and when | Add only |
 | `loads` | Each nightly file, counts, result | Same file twice = nothing changes |
 
-New compared with our practice data: owner, due date, action, decision, balance and future repayments (gap G9). We make them at the start of step 4.
+New compared with our practice data: owner, due date, action, decision, balance and future repayments (gap G9). The tables have a place for owner, due date, action and decision. The practice data comes in build step 4.
 
 ## 6. The life of a question
 
@@ -96,17 +97,20 @@ New compared with our practice data: owner, due date, action, decision, balance 
 stateDiagram-v2
   [*] --> New: rule finds something
   New --> Asked: manager asks
+  New --> Higher: nobody asked by the date
   Asked --> Answered: borrower replies
   Asked --> Higher: no answer by the date
   Answered --> Closed: second person agrees
+  Answered --> Higher: nobody decided by the date
   Answered --> Watching: reason accepted, new date
   Watching --> New: date passes, no proof
   Higher --> Closed: credit risk decides
-  Higher --> Private: strong suspicion
   Closed --> New: new facts arrive
 ```
 
-Only a person moves a question to Closed, Watching or Private. Only the clock moves it to Higher.
+Only a person moves a question to Closed or Watching. Only the clock moves it to Higher.
+
+**Changed while building:** a question that nobody touched could stay New for ever, so it can now move Higher. "Private" was a state; the manager would have seen it. It is now a separate table that only the fraud team and audit can read.
 
 ## 7. The AI helper's tools
 

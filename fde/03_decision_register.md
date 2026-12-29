@@ -38,5 +38,9 @@
 | D26 | Streamlit | A big web app | Quick; looks are not the goal | Many people use it daily |
 | D27 | Plan the busiest hour for 6 answers at once | 1 place | 1 place means about 95 seconds of waiting | Real use is known |
 | D28 | Practice data only | Real customer data | No permission, no security check | Bank, legal and security approve |
+| D29 | The database checks the rules too | Checks only in Python | Python code can have mistakes | Never |
+| D30 | Two weak users: one for the app, one for the nightly job | One boss user for all | A mistake in the app then does less harm | Never |
+| D31 | The database writes history by itself | The app writes it | The app could forget a line or write a false one | Never |
+| D32 | Private cases are a separate, hidden table | "Private" as a state of a question | The manager would see that something is suspected | Never |
 
 **Open decision:** shall we really run it on AWS? Decided later. The plan is ready.

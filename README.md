@@ -16,7 +16,7 @@ A practice project that follows business loan money after approval. It compares 
 | Architecture | [Done for practice](fde/03_architecture.md), with [all decisions](fde/03_decision_register.md) and a [build and test guide](fde/03_build_and_test_guide.md); not confirmed by a real bank |
 | Checks of practice data and early programs | [All passed](checks/results.md); this does not test the tool |
 | Practice loans | 120 open loans with known answers |
-| Database | Runs in Docker; empty, no loan tables yet |
+| Database | Runs in Docker: [18 tables](db/schema.sql) that refuse mistakes; no data in them yet |
 | Working tool | **Not built yet** |
 | Independent test | Not done |
 
@@ -37,6 +37,7 @@ A bill shows 9 weighing machines for Rs 1,84,500. A visit finds 3. So Rs 61,500 
 | `docs/` | Problems, causes, solution, agreement, data list and architecture |
 | `test_loans/` | Practice loans, the program that makes them and the checker |
 | `experiments/` | Small early tests, with their limits written down |
+| `db/` | The database tables, their rules and the program that makes them |
 | `checks/` | One program that runs every check, and its results |
 | `slides/` | Presentation on choosing the AI model |
 | `.vscode/` | One-click tasks for VS Code |
@@ -65,6 +66,8 @@ Needs Docker. Copy `.env.example` to `.env` and write your own practice password
 
 ```
 docker compose up -d --wait
+python db/setup.py
 python checks/check_database.py
+python checks/check_tables.py
 docker compose stop
 ```

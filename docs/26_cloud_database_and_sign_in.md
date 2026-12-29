@@ -89,7 +89,7 @@ The app signs in to the database with a **15-minute pass**, not a saved password
 2. **Database:** hides rows the person may not see, even if the app has a mistake.
 3. **History:** records who saw or changed what. It can only be added to.
 
-Example of lock 2. **Not run yet; we test it in step 4.**
+Example of lock 2. **The real locks are in `db/schema.sql`; tested in our practice database on 29 December 2026, not in AWS.**
 
 ```sql
 ALTER TABLE loans ENABLE ROW LEVEL SECURITY;
@@ -103,7 +103,7 @@ SELECT set_config('app.user_id', 'M07', true); -- true = only for this one reque
 SELECT loan_id FROM loans;                     -- only M07's loans
 COMMIT;
 
-GRANT INSERT, SELECT ON history TO loan_app;   -- no UPDATE, no DELETE
+GRANT SELECT ON history TO loan_app;           -- the database writes history by itself; the app cannot
 ```
 
 **Limits of this lock:** a database superuser still sees everything, so the app must never use one. The app also tells the database who is asking, so a broken app could give the wrong name. That is why all three locks are needed.
