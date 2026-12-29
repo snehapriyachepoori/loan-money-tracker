@@ -10,3 +10,5 @@ __pycache__/
 .pytest_cache/
 # office lock files
 ~$*
+# files from the bank, and practice deliveries
+incoming/

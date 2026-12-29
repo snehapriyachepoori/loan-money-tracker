@@ -41,6 +41,9 @@ Daily loans have no payment marks, because loan and sales money are mixed. They 
 ## Part two: follow-up
 What people did after the questions were asked, from December 2026 to February 2027: [follow_up](follow_up/README.md).
 
+## As a bank delivery
+`python test_loans/make_delivery.py <new folder>` packs the open loans as 12 files and a control note, for `app/load.py`. The answers are never packed.
+
 ## Commands
 `python make_test_loans.py open open` makes the same open set again.
 `python check_test_loans.py open` checks it.

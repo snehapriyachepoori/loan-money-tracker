@@ -16,7 +16,8 @@ A practice project that follows business loan money after approval. It compares 
 | Architecture | [Done for practice](fde/03_architecture.md), with [all decisions](fde/03_decision_register.md) and a [build and test guide](fde/03_build_and_test_guide.md); not confirmed by a real bank |
 | Checks of practice data and early programs | [All passed](checks/results.md); this does not test the tool |
 | Practice loans | 120 open loans with known answers, and [three months of follow-up](test_loans/follow_up/README.md) |
-| Database | Runs in Docker: [19 tables](db/) that refuse mistakes; no data in them yet |
+| Database | Runs in Docker: [20 tables](db/) that refuse mistakes |
+| Loading bank files | [Works on practice data](app/load.py): a delivery goes in whole, or not at all |
 | Working tool | **Not built yet** |
 | Independent test | Not done |
 
@@ -66,9 +67,14 @@ Needs Docker. Copy `.env.example` to `.env` and write your own practice password
 
 ```
 docker compose up -d --wait
+pip install -r requirements.txt
 python db/setup.py
+python db/add_practice_staff.py
+python test_loans/make_delivery.py incoming/2026-11-30
+python app/load.py incoming/2026-11-30
 python checks/check_database.py
 python checks/check_tables.py
 python checks/check_follow_up_data.py
+python checks/check_load.py
 docker compose stop
 ```

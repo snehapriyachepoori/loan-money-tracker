@@ -71,7 +71,7 @@ New tests: **T27** promise without a date gives a warning. **T28** a question wi
 **How free is the AI?** It may choose which read-only tool to use. It may not write to the loan data, send, pay or close. We use **one** helper, not many agents.
 
 ## 5. The tables
-Made on 29 December 2026: 19 tables. 18 are in `db/schema.sql`; `balances` came with the first change, `db/changes/01_balances_and_papers.sql`. Also `staff`, `confirmations` and `usual_prices`.
+Made on 29 December 2026: 20 tables. 18 are in `db/schema.sql`. `balances` and `set_aside` came with numbered changes in `db/changes`. Also `staff`, `confirmations` and `usual_prices`.
 
 | Table | Keeps | Important rule |
 |---|---|---|
@@ -87,7 +87,8 @@ Made on 29 December 2026: 19 tables. 18 are in `db/schema.sql`; `balances` came 
 | `private_cases` | Strong suspicion | Fraud team only |
 | `documents` | Policy and loan letters in small parts | File, page, version |
 | `history` | Who did what, and when | Add only |
-| `loads` | Each nightly file, counts, result | Same file twice = nothing changes |
+| `loads` | Each delivery from the bank, counts, result | Same delivery twice = nothing changes |
+| `set_aside` | Bank rows that could not go in, with the reason | Never lost; closed when a good copy comes |
 
 The first practice loans had no owner, due date, action, decision, balance or future repayments (gap G9). They are now in `test_loans/follow_up`, for December 2026 to February 2027.
 
@@ -148,9 +149,15 @@ Program: `experiments/busy_hour.py`. A simulation, using our guesses: 10 questio
 | Did it come before 5 in the morning? | Old list stays, with "data of yesterday" |
 | Are rows and total money the same as the bank's control note? | Refuse the whole file |
 | Same file as before? | Do nothing |
-| Unknown loan or account? | Put that row aside for a person |
+| Is a day missing between our last data and this delivery? | Refuse the whole delivery |
+| Older than what we have? | Refuse the whole delivery |
+| Unknown loan? | Put that row aside for a person |
+| Unknown account? | **Let it in.** It is a fact we want to see |
+| Old payment comes again with other details? | Put aside. The first one stays |
 | Date in the future, or amount below zero? | Put aside |
-| More than 5% of rows put aside? | Refuse the whole file |
+| More than 5% of rows put aside, and at least 5 rows? | Refuse the whole delivery |
+
+Built on 29 December 2026 in `app/load.py`. One delivery is 12 files and a control note; if one file is refused, all are. The 5 in the morning alarm is not built.
 
 The numbers 5 in the morning and 5% are proposals. **[Bank]** While data is old, **no new question is sent about anybody.**
 

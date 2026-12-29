@@ -44,5 +44,7 @@
 | D32 | Private cases are a separate, hidden table | "Private" as a state of a question | The manager would see that something is suspected | Never |
 | D33 | Database changes are small numbered files, each run once | Change `schema.sql`, or make the database new | A real database has data in it and cannot be made new | Never |
 | D34 | 21 days to finish a question, then 9 days for credit risk; 7 days to ask again after a broken promise | No fixed days | A forgotten question must move by itself. The days are our proposal | A real bank gives its own days |
+| D35 | One delivery = 12 files together, all or nothing | Load each file alone | Payments without their visits could blame honest people | A bank cannot send them together |
+| D36 | Bad rows are kept in a table for a person; never repaired by the program | Guess, or drop the row | A guess can be wrong, and a lost row is never seen | Never |
 
 **Open decision:** shall we really run it on AWS? Decided later. The plan is ready.

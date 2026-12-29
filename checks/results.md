@@ -17,7 +17,7 @@ Run on 29 December 2026 with `python checks/run_all.py`. **15 of 15 passed.** Do
 | A9 | Links between files work | Pass | all files that we link to exist |
 | A10 | AI exam marks and costs in the document match the saved results | Pass | right answers out of 15: {'llama3.2:3b': 9, 'qwen2.5:7b': 13, 'gemma4:latest': 15}. The models were not asked again here |
 | A11 | Cloud costs in the document match the program | Pass | total a month in Rs: [263, 1667, 48018, 189588] |
-| A12 | No email, computer path, key or locked loan in this repo | Pass | 81 files checked |
+| A12 | No email, computer path, key or locked loan in this repo | Pass | 100 files checked |
 | A13 | Busiest hour in the design matches the program | Pass | full bank: 455 questions, 3 answers at once needed |
 | A14 | Every must-never rule has a planned test in the design | Pass | 16 must-do points; all 11 must-never rules have a planned test |
 | A15 | Follow-up practice data agrees with its answers, and can be made again | Pass | follow-up data: errors 0; end states agree 45/45; clock moves 21; refused actions 3; kinds of moves 11/11; made again: 14 files, 0 different |
