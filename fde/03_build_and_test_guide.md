@@ -1,6 +1,6 @@
 # Build and test guide
 
-For step 4. **Steps 1 to 3 are done; the tool itself is not built yet.** Do one step, see it pass, then go on.
+For step 4. **Steps 1 to 4 are done; the tool itself is not built yet.** Do one step, see it pass, then go on.
 
 ## Is the laptop ready?
 Checked on 28 December 2026.
@@ -46,8 +46,8 @@ loan-money-tracker/
 |---|---|---|---|
 | **1 (done)** | WSL and Docker Desktop | Runs all parts the same way | `docker run hello-world` answers |
 | **2 (done)** | `compose.yaml` with PostgreSQL | A real database | It is healthy, and data stays after a restart: `checks/check_database.py`, 6 of 6 on 28 December 2026 |
-| **3 (done)** | `db/schema.sql` | Database refuses wrong data | T2, T9, T21, T28, and the database part of T4, T7, T8, T10, T11: `checks/check_tables.py`, 61 of 61 on 29 December 2026 |
-| **4** | New practice data: owner, due date, action, decision, balance | Follow-up needs it | Checker finds 0 errors; locked loans stay locked |
+| **3 (done)** | `db/schema.sql` | Database refuses wrong data | T2, T9, T21, T28, and the database part of T4, T7, T8, T10, T11: `checks/check_tables.py`, 64 of 64 on 29 December 2026 |
+| **4 (done)** | `test_loans/follow_up`: owner, due date, action, decision, balance | Follow-up needs it | Checker finds 0 errors; locked loans stay locked: `test_loans/check_follow_up.py`, and `checks/check_follow_up_data.py`, 8 of 8 on 29 December 2026 |
 | **5** | `load.py` | Bad files must not enter | T6, T18, T24 |
 | **6** | `rules.py` | Heart of the tool | T1, T3, T5, T7, T27; L4328 gives Rs 1,23,000 |
 | **7** | Hand test on a few loans | Fair targets | Targets are written before we see the tool's score |

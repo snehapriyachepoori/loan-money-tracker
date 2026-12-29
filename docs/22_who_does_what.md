@@ -107,6 +107,7 @@ The work stops here and waits for a person:
 **Danger:** people may click "yes" without looking. So the tool shows the proof, asks for a reason, and audit checks a sample.
 
 ## 8. What is still missing
-- Practice data has no owner, due date, action or decision.
+- The first practice loans have no owner, due date, action or decision. Part two (`test_loans/follow_up`) has them.
+- The table on "If nobody acts" also has a reminder on day 7 and a head of lending on day 14. These two are not in the data yet.
 - Days and limits need the hand test and a real loan manager.
 - A manager on leave needs a named replacement.

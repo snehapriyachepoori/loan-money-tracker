@@ -44,7 +44,7 @@ Version 2, 28 December 2026. SOW deliverable D2. Owners, update times and permis
 - What the loan contract allows us to check (lawyer)
 
 ## Data we were missing (added 28 December 2026)
-None of this is in the practice loans yet. "Now" means needed for version 1.
+"Now" means needed for version 1. Since 29 December 2026, alerts, actions, decisions, account balance and future repayments are in `test_loans/follow_up`. The reason for delay is there only as text. The rest is still missing.
 
 | Data | Fields | Why it matters | Owner | May we use it? | When |
 |---|---|---|---|---|---|

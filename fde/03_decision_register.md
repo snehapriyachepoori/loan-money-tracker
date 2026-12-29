@@ -42,5 +42,7 @@
 | D30 | Two weak users: one for the app, one for the nightly job | One boss user for all | A mistake in the app then does less harm | Never |
 | D31 | The database writes history by itself | The app writes it | The app could forget a line or write a false one | Never |
 | D32 | Private cases are a separate, hidden table | "Private" as a state of a question | The manager would see that something is suspected | Never |
+| D33 | Database changes are small numbered files, each run once | Change `schema.sql`, or make the database new | A real database has data in it and cannot be made new | Never |
+| D34 | 21 days to finish a question, then 9 days for credit risk; 7 days to ask again after a broken promise | No fixed days | A forgotten question must move by itself. The days are our proposal | A real bank gives its own days |
 
 **Open decision:** shall we really run it on AWS? Decided later. The plan is ready.

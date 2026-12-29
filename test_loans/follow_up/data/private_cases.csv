@@ -1,0 +1,6 @@
+﻿day,loan_id,opened_by,why,papers
+2026-12-03,L7461,FR01,Money seems to come back from the same accounts,P01794;P01788;P01792
+2026-12-03,L7930,FR01,Money seems to come back from the same accounts,P00717;P00718;P00716
+2026-12-03,L8563,FR01,Money seems to come back from the same accounts,P03271;P03273;P03277
+2026-12-03,L1679,CR01,The borrower does not know this loan. The manager must not be told,P02670
+2026-12-03,L1435,CR01,Seller and borrower seem to be linked,P00609

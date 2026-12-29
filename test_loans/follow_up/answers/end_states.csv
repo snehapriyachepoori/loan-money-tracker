@@ -1,0 +1,46 @@
+﻿question_no,loan_id,case,state,owner_id,due_on,decision,overdue
+Q001,L1096,normal,closed,OF02,2026-12-22,change accepted,no
+Q002,L1204,last day,closed,OF34,2026-12-22,change accepted,no
+Q003,L1356,promise broken twice,closed,CR02,2027-01-31,not recovered,no
+Q004,L1385,normal,closed,OF19,2026-12-22,moved to help,no
+Q005,L1435,"no answer, stuck",higher,CR03,2026-12-31,,yes
+Q006,L1778,normal,closed,OF38,2026-12-22,money returned,no
+Q007,L2103,no answer,closed,CR01,2026-12-31,not recovered,no
+Q008,L2181,"no answer, late end",closed,CR01,2026-12-31,not recovered,no
+Q009,L2212,normal,closed,OF21,2026-12-22,not recovered,no
+Q010,L2266,normal,closed,OF04,2026-12-22,money returned,no
+Q011,L2480,normal,closed,OF19,2026-12-22,money returned,no
+Q012,L2620,normal,closed,OF35,2026-12-22,not recovered,no
+Q013,L2802,normal,closed,OF36,2026-12-22,moved to help,no
+Q014,L2991,normal,closed,OF17,2026-12-22,moved to help,no
+Q015,L4174,opened again,higher,CR01,2027-02-17,,yes
+Q016,L4191,not decided,closed,CR01,2026-12-31,moved to help,no
+Q017,L4227,normal,closed,OF26,2026-12-22,moved to help,no
+Q018,L4328,forgotten,closed,CR02,2026-12-31,money returned,no
+Q019,L4614,wrong person,closed,OF21,2026-12-22,money returned,no
+Q020,L5146,normal,closed,OF46,2026-12-22,not recovered,no
+Q021,L5159,last day,closed,OF26,2026-12-22,moved to help,no
+Q022,L5555,forgotten,closed,CR01,2026-12-31,not recovered,no
+Q023,L5716,normal,closed,OF18,2026-12-22,money returned,no
+Q024,L6527,"no answer, stuck",higher,CR02,2026-12-31,,yes
+Q025,L6593,"no answer, late end",closed,CR02,2026-12-31,not recovered,no
+Q026,L6616,normal,closed,OF51,2026-12-22,money returned,no
+Q027,L7487,"forgotten, stuck",higher,CR02,2026-12-31,,yes
+Q028,L7540,"forgotten, stuck",higher,CR01,2026-12-31,,yes
+Q029,L7598,manager left,closed,OF04,2026-12-22,money returned,no
+Q030,L7728,normal,closed,OF18,2026-12-22,moved to help,no
+Q031,L8394,no answer,closed,CR01,2026-12-31,not recovered,no
+Q032,L8508,no answer,closed,CR01,2026-12-31,not recovered,no
+Q033,L8689,not decided,closed,CR03,2026-12-31,not recovered,no
+Q034,L8691,"watch, paper came",closed,OF28,2027-01-15,not recovered,no
+Q035,L8750,not decided,closed,CR01,2026-12-31,change accepted,no
+Q036,L8812,no answer,closed,CR03,2026-12-31,moved to help,no
+Q037,L8851,normal,closed,OF34,2026-12-22,money returned,no
+Q038,L9365,alone,closed,OF02,2026-12-22,change accepted,no
+Q039,L9393,"no answer, stuck",higher,CR01,2026-12-31,,yes
+Q040,L9974,forgotten,closed,CR02,2026-12-31,moved to help,no
+Q041,L4788,normal,closed,OF35,2027-01-25,explained,no
+Q042,L4846,"watch, paper came",closed,OF43,2027-02-05,explained,no
+Q043,L6856,promise broken once,closed,OF20,2027-02-12,explained,no
+Q044,L7111,normal,closed,OF32,2027-01-25,explained,no
+Q045,L6900,still in time,asked,OF53,2027-03-08,,no

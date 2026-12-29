@@ -38,6 +38,9 @@ Daily loans have no payment marks, because loan and sales money are mixed. They 
 - **The same maker wrote the stories and will help build the tool.** Someone else should add their own cases later.
 - The locked set has only 22 misuse loans, so one loan changes the score by about 5 points.
 
+## Part two: follow-up
+What people did after the questions were asked, from December 2026 to February 2027: [follow_up](follow_up/README.md).
+
 ## Commands
 `python make_test_loans.py open open` makes the same open set again.
 `python check_test_loans.py open` checks it.

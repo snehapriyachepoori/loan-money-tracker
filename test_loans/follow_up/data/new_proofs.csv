@@ -1,0 +1,14 @@
+﻿proof_id,loan_id,kind,proof_date,given_by,seller_name,item,quantity,amount,serial_numbers,what_was_seen
+F90001,L8691,visit,2027-01-13,outside checker,,Button machine,0,,,boxes were empty
+F90002,L4788,visit,2027-01-12,outside checker,,Paint booth,1,,PA433125,in place and working
+F90003,L4846,visit,2027-02-03,outside checker,,Cooling unit,1,,CO712047,in place and working
+F90004,L6856,visit,2027-02-10,outside checker,,Button machine,2,,BU256550;BU989573,in place and working
+F90005,L7111,visit,2027-01-11,outside checker,,Fabric cutter,2,,FA356732;FA162132,in place and working
+F90006,L1882,delivery note,2026-12-15,seller,Lotus Pearl Machines,Wood cutting machine,2,,WO225321;WO850347,
+F90007,L1882,visit,2026-12-16,outside checker,,Wood cutting machine,2,,WO225321;WO850347,in place and working
+F90008,L2567,delivery note,2026-12-14,seller,Lotus Star Traders,Sewing machine,16,,SE259222;SE676012;SE549410;SE331843;SE108265;SE173403;SE624914;SE135206;SE642177;SE211552;SE600568;SE902857;SE107158;SE380745;SE510352;SE710267,
+F90009,L2567,visit,2026-12-15,outside checker,,Sewing machine,16,,SE259222;SE676012;SE549410;SE331843;SE108265;SE173403;SE624914;SE135206;SE642177;SE211552;SE600568;SE902857;SE107158;SE380745;SE510352;SE710267,in place and working
+F90010,L3520,delivery note,2026-12-23,seller,River Eagle Supplies,Cooling unit,1,,CO670522,
+F90011,L3520,visit,2026-12-24,outside checker,,Cooling unit,1,,CO670522,in place and working
+F90012,L9920,delivery note,2026-12-17,seller,Lotus Bright Works,Sealing machine,4,,SE740345;SE747358;SE210294;SE287640,
+F90013,L9920,visit,2026-12-18,outside checker,,Sealing machine,4,,SE740345;SE747358;SE210294;SE287640,in place and working

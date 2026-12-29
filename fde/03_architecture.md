@@ -71,7 +71,7 @@ New tests: **T27** promise without a date gives a warning. **T28** a question wi
 **How free is the AI?** It may choose which read-only tool to use. It may not write to the loan data, send, pay or close. We use **one** helper, not many agents.
 
 ## 5. The tables
-Made on 29 December 2026: 18 tables in `db/schema.sql`. Also `staff`, `confirmations` and `usual_prices`.
+Made on 29 December 2026: 19 tables. 18 are in `db/schema.sql`; `balances` came with the first change, `db/changes/01_balances_and_papers.sql`. Also `staff`, `confirmations` and `usual_prices`.
 
 | Table | Keeps | Important rule |
 |---|---|---|
@@ -89,7 +89,7 @@ Made on 29 December 2026: 18 tables in `db/schema.sql`. Also `staff`, `confirmat
 | `history` | Who did what, and when | Add only |
 | `loads` | Each nightly file, counts, result | Same file twice = nothing changes |
 
-New compared with our practice data: owner, due date, action, decision, balance and future repayments (gap G9). The tables have a place for owner, due date, action and decision. The practice data comes in build step 4.
+The first practice loans had no owner, due date, action, decision, balance or future repayments (gap G9). They are now in `test_loans/follow_up`, for December 2026 to February 2027.
 
 ## 6. The life of a question
 
@@ -104,13 +104,14 @@ stateDiagram-v2
   Answered --> Higher: nobody decided by the date
   Answered --> Watching: reason accepted, new date
   Watching --> New: date passes, no proof
+  Watching --> Answered: the promised paper came
   Higher --> Closed: credit risk decides
   Closed --> New: new facts arrive
 ```
 
 Only a person moves a question to Closed or Watching. Only the clock moves it to Higher.
 
-**Changed while building:** a question that nobody touched could stay New for ever, so it can now move Higher. "Private" was a state; the manager would have seen it. It is now a separate table that only the fraud team and audit can read.
+**Changed while building:** a question that nobody touched could stay New for ever, so it can now move Higher. "Private" was a state; the manager would have seen it. It is now a separate table that only the fraud team and audit can read. The practice data showed a third gap: a borrower who kept a promise had to be asked again. Now a person can move Watching to Answered when the paper comes.
 
 ## 7. The AI helper's tools
 

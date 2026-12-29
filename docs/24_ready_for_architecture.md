@@ -31,13 +31,13 @@
 | G4 | Running cost for each borrower. AI part is estimated in `docs/25_ai_model_choice.md`; the AWS part is in `docs/26_cloud_database_and_sign_in.md`; staff and security are open | First idea: below about Rs 800 a year |
 | G5 | **Proposal written** (`fde/03_architecture.md`, section 10); legal must decide the times. How long to keep data is open. Who may see, change and delete each kind of data, and how long we keep it | Private money data |
 | G6 | **Closed for practice** (`fde/03_architecture.md`, section 9). What happens with late, wrong or missing bank data | One bad file could blame honest people |
-| G7 | **Closed.** `fde/03_decision_register.md`, D1 to D32. | Needed for audit and interviews |
+| G7 | **Closed.** `fde/03_decision_register.md`, D1 to D34. | Needed for audit and interviews |
 
 ### C. Before we build (step 4)
 | No. | Missing | Why it matters |
 |---|---|---|
 | G8 | Hand test on a few loans | Gives real targets for the empty places in the agreement |
-| G9 | New practice data: owner, due date, action, decision, balance, future repayments | Follow-up cannot be tested without it |
+| G9 | **Closed.** New practice data: `test_loans/follow_up` | Needed to test follow-up |
 | G10 | **Closed.** Docker and WSL on the computer | Needed to run the parts together |
 | G15 | Bigger AI exam (100 or more questions), and a test on a server with a graphics card | 15 questions on a laptop are only a first look |
 
@@ -79,4 +79,4 @@ G11 to G14 do not stop a practice project. They must stay written as limits.
 | T19 | Locked loans, **once**, at the end | Fair result | Whatever it shows, we publish it |
 
 ## 4. Next
-FDE step 4: build, in the order of `fde/03_build_and_test_guide.md`. Close G8 and G9 on the way.
+FDE step 4: build, in the order of `fde/03_build_and_test_guide.md`. Close G8 on the way.

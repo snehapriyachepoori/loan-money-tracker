@@ -1,0 +1,46 @@
+﻿question_no,loan_id,item_no,raised_on,question,amount,owner_id,due_on,next_owner
+Q001,L1096,,2026-12-01,"The bill is for Power backup unit, which is not in the promise. What changed?",495000,OF02,2026-12-22,CR02
+Q002,L1204,,2026-12-01,"The bill is for Power backup unit, which is not in the promise. What changed?",225000,OF34,2026-12-22,CR02
+Q003,L1356,1,2026-12-01,Mould: the visitor saw closed boxes. Can they be opened at a second visit?,740000,OF51,2026-12-22,CR02
+Q004,L1385,,2026-12-01,"Sales were less than half of last year for three months. What happened, and how can we help?",,OF19,2026-12-22,CR01
+Q005,L1435,2,2026-12-01,Drill machine: no visit and no photo yet. When can we see it?,420000,OF43,2026-12-22,CR03
+Q006,L1778,1,2026-12-01,Edge machine: no visit and no photo yet. When can we see it?,271000,OF38,2026-12-22,CR02
+Q007,L2103,,2026-12-01,The borrower has not answered us yet. Please talk to the borrower in person.,896000,OF11,2026-12-22,CR01
+Q008,L2181,,2026-12-01,Money went to shops that are not part of the business. What was it for?,3350028,OF04,2026-12-22,CR01
+Q009,L2212,,2026-12-01,"Rs 1012500 went to Other Lender Ltd, which is not in the promise. What was it for?",1012500,OF21,2026-12-22,CR01
+Q010,L2266,2,2026-12-01,Button machine: the bill is above the usual price. Is there a reason?,129000,OF04,2026-12-22,CR03
+Q011,L2480,,2026-12-01,Money went to shops that are not part of the business. What was it for?,806143,OF19,2026-12-22,CR03
+Q012,L2620,,2026-12-01,Reported stock grew more than the buying. Can we count the stock together?,,OF35,2026-12-22,CR02
+Q013,L2802,,2026-12-01,"A repayment is more than 60 days late. What happened, and how can we help?",,OF36,2026-12-22,CR01
+Q014,L2991,,2026-12-01,"Sales were less than half of last year for three months. What happened, and how can we help?",,OF17,2026-12-22,CR03
+Q015,L4174,,2026-12-01,The borrower has not answered us yet. Please talk to the borrower in person.,,OF27,2026-12-22,CR01
+Q016,L4191,,2026-12-01,"Sales were less than half of last year for three months. What happened, and how can we help?",,OF47,2026-12-22,CR01
+Q017,L4227,,2026-12-01,"A repayment is more than 60 days late. What happened, and how can we help?",,OF26,2026-12-22,CR01
+Q018,L4328,1,2026-12-01,The bill says 9 x Weighing machine. The visit saw 3. Where are the others?,123000,OF11,2026-12-22,CR02
+Q019,L4614,3,2026-12-01,Mould: the machine number needs a second look. Can we see the machine?,670000,OF21,2026-12-22,CR02
+Q020,L5146,,2026-12-01,Money went to shops that are not part of the business. What was it for?,1687684,OF46,2026-12-22,CR01
+Q021,L5159,,2026-12-01,"A repayment is more than 60 days late. What happened, and how can we help?",,OF26,2026-12-22,CR02
+Q022,L5555,3,2026-12-01,Air compressor: the machine number needs a second look. Can we see the machine?,290000,OF32,2026-12-22,CR01
+Q023,L5716,,2026-12-01,"Rs 481000 went to Other Lender Ltd, which is not in the promise. What was it for?",481000,OF18,2026-12-22,CR01
+Q024,L6527,,2026-12-01,Reported stock grew more than the buying. Can we count the stock together?,,OF41,2026-12-22,CR02
+Q025,L6593,1,2026-12-01,Lifting crane: no visit and no photo yet. When can we see it?,304500,OF42,2026-12-22,CR02
+Q026,L6616,,2026-12-01,"Rs 548500 went to Family Motors, which is not in the promise. What was it for?",548500,OF51,2026-12-22,CR01
+Q027,L7487,3,2026-12-01,Lathe machine: no visit and no photo yet. When can we see it?,953000,OF46,2026-12-22,CR02
+Q028,L7540,,2026-12-01,"Sales were less than half of last year for three months. What happened, and how can we help?",,OF43,2026-12-22,CR01
+Q029,L7598,,2026-12-01,"Rs 268500 went to City Jewel House, which is not in the promise. What was it for?",268500,OF03,2026-12-22,CR03
+Q030,L7728,,2026-12-01,"Sales were less than half of last year for three months. What happened, and how can we help?",,OF18,2026-12-22,CR02
+Q031,L8394,1,2026-12-01,The bill says 7 x Weighing machine. The visit saw 6. Where are the others?,24500,OF24,2026-12-22,CR01
+Q032,L8508,,2026-12-01,"Rs 1022000 went to Home Style Interiors, which is not in the promise. What was it for?",1022000,OF52,2026-12-22,CR01
+Q033,L8689,4,2026-12-01,Weighing machine: the bill is above the usual price. Is there a reason?,149600,OF40,2026-12-22,CR03
+Q034,L8691,1,2026-12-01,Button machine: the visitor saw closed boxes. Can they be opened at a second visit?,203000,OF28,2026-12-22,CR03
+Q035,L8750,,2026-12-01,"The bill is for Moulding machine, which is not in the promise. What changed?",245000,OF16,2026-12-22,CR01
+Q036,L8812,,2026-12-01,"Sales were less than half of last year for three months. What happened, and how can we help?",,OF35,2026-12-22,CR03
+Q037,L8851,2,2026-12-01,Fabric cutter: the bill is above the usual price. Is there a reason?,152000,OF34,2026-12-22,CR03
+Q038,L9365,,2026-12-01,"The bill is for Power backup unit, which is not in the promise. What changed?",830000,OF02,2026-12-22,CR03
+Q039,L9393,1,2026-12-01,The bill says 2 x Wood cutting machine. The visit saw 1. Where are the others?,213000,OF08,2026-12-22,CR01
+Q040,L9974,,2026-12-01,"A repayment is more than 60 days late. What happened, and how can we help?",,OF26,2026-12-22,CR02
+Q041,L4788,,2027-01-04,The number on one photo is not the same as on the bill. Can we get a new photo?,,OF35,2027-01-25,CR03
+Q042,L4846,,2027-01-04,The number on one photo is not the same as on the bill. Can we get a new photo?,,OF43,2027-01-25,CR03
+Q043,L6856,,2027-01-04,The number on one photo is not the same as on the bill. Can we get a new photo?,,OF20,2027-01-25,CR01
+Q044,L7111,2,2027-01-04,Fabric cutter: the new date has passed and no proof has come. Where is it?,211000,OF32,2027-01-25,CR03
+Q045,L6900,,2027-02-15,The number on one photo is not the same as on the bill. Can we get a new photo?,,OF53,2027-03-08,CR03

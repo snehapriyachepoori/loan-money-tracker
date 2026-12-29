@@ -1,9 +1,10 @@
-"""Makes the tables and database users in our practice database, one time. It never deletes anything.
+"""Makes the tables and database users in our practice database, one time, and then adds each new change once. It never deletes anything.
 RUN: python db/setup.py      (Docker Desktop and the database must be running)"""
 import pathlib, secrets, shutil, subprocess, sys
 R = pathlib.Path(__file__).resolve().parent.parent
 ENV = R / '.env'
 SCHEMA = R / 'db' / 'schema.sql'
+CHANGES = sorted((R / 'db' / 'changes').glob('[0-9][0-9]_*.sql'))     # 01_..., 02_...
 DOCKER = shutil.which('docker') or r'C:\Program Files\Docker\Docker\resources\bin\docker.exe'
 
 
@@ -27,13 +28,30 @@ def add_missing_passwords():
 
 
 def make_tables(db='loans', schema=SCHEMA):
-    return psql(pathlib.Path(schema).read_text(encoding='utf-8'), db)
+    worked, answer, problem = psql(pathlib.Path(schema).read_text(encoding='utf-8'), db)
+    return (worked, answer, problem) if not worked else add_changes(db)
+
+
+def add_changes(db='loans'):
+    """Runs only the changes this database does not have yet. The number of the last one is kept as a note on the schema."""
+    worked, note, problem = psql("SELECT obj_description('public'::regnamespace)", db)
+    if not worked: return worked, note, problem
+    last, new = int(note) if note.isdigit() else 0, []
+    for f in CHANGES:
+        number = int(f.name[:2])
+        if number <= last: continue
+        worked, _, problem = psql(f"{f.read_text(encoding='utf-8')}\nCOMMENT ON SCHEMA public IS '{number}';", db)      # both or nothing
+        if not worked: return False, '', f'{f.name}: {problem}'
+        new.append(f.name)
+    return True, ', '.join(new), ''
 
 
 if __name__ == '__main__':
     worked, count, problem = psql("SELECT count(*) FROM pg_tables WHERE schemaname = 'public'")
     if not worked: sys.exit(f'The database does not answer: {problem}')
-    if count != '0': sys.exit(f'{count} tables are already there. Nothing was changed.')
+    if count != '0':
+        worked, new, problem = add_changes()
+        sys.exit(f'{count} tables were already there. New changes: {new or "none"}' if worked else f'Nothing was changed: {problem}')
     add_missing_passwords()
     worked, _, problem = make_tables()
     if not worked: sys.exit(f'Nothing was made: {problem}')

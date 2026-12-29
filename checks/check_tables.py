@@ -1,10 +1,11 @@
 """Tests build step 3: does the database itself refuse mistakes? We try to break each rule.
 Uses a separate database, loans_test, which is made at the start and deleted at the end. The real one is only looked at.
 RUN: python checks/check_tables.py      (the database must be running)"""
-import concurrent.futures, csv, pathlib, subprocess, sys
+import concurrent.futures, pathlib, subprocess, sys
 R = pathlib.Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(R / 'db')); sys.dont_write_bytecode = True
 from setup import DOCKER, SCHEMA, make_tables, psql, settings
+from practice_rows import load_sql
 schema = sys.argv[1] if len(sys.argv) > 1 else SCHEMA          # another file and name may be given, to prove that the tests can fail
 TEST = sys.argv[2] if len(sys.argv) > 2 else 'loans_test'
 assert TEST.startswith('loans_t')
@@ -76,6 +77,9 @@ def seeing():
     gives('V11', 'Manager and private cases: rows, and rows in history', '0|0', 'M1', "SELECT (SELECT count(*) FROM private_cases), (SELECT count(*) FROM history WHERE table_name='private_cases')")
     gives('V11', 'Fraud team and audit do see them', '1|1', 'F1', "SELECT (SELECT count(*) FROM private_cases), (SELECT count(*) FROM history WHERE table_name='private_cases')")
     refused('V11', 'Manager cannot open a private case', 'row-level security', 'M1', "INSERT INTO private_cases (loan_id, why, papers, opened_by) VALUES ('L1','x','{P1}','M1')")
+    money = "INSERT INTO balances VALUES ('B1','2026-11-30',-500),('B2','2026-11-30',900)"
+    gives('V8', 'Manager sees the account balance of own borrowers only', 'B1|-500', 'M1', ('job', money), ('M1', 'SELECT borrower_id, balance FROM balances'))
+    refused('Data', 'Two balances for one day', 'duplicate key', 'job', money, money)
     refused('Users', 'The app cannot change a payment', 'permission denied', 'C1', 'UPDATE payments SET amount = 1')
     refused('Users', 'The app cannot delete a question', 'permission denied', 'C1', 'DELETE FROM follow_ups')
     refused('Users', 'The nightly job cannot read private cases', 'permission denied', 'job', 'SELECT * FROM private_cases')
@@ -95,6 +99,7 @@ def following():
     refused('Moves', 'Jumping from new to closed', 'not allowed', 'M1', move('closed', CLOSE + "'M1'"))
     refused('Moves', 'A person moves it higher', 'only the clock', 'M1', move('higher'))
     gives('Moves', 'The clock moves a forgotten question higher', 'higher', 'job', move('higher'), 'SELECT state FROM follow_ups')
+    gives('Moves', 'The promised paper came: watching to answered', 'answered', 'M1', *ANSWERED, move('watching', ", reason = 'in repair', due_on = '2026-11-20'"), move('answered'), 'SELECT state FROM follow_ups')
     refused('Moves', 'Accepting a delay without a reason', 'watching_needs_reason', 'M1', *ANSWERED, move('watching'))
     refused('Moves', 'Starting a question as closed', 'start as new', 'M1', "INSERT INTO follow_ups (loan_id, question, owner_id, due_on, state) VALUES ('L1','x','M1','2026-10-19','closed')")
     gives('V9', 'History keeps who, before and after', 'M1|new|asked', 'M1', move('asked'), "SELECT who, old_values->>'state', new_values->>'state' FROM history WHERE action = 'UPDATE' AND table_name = 'follow_ups'")
@@ -104,23 +109,7 @@ def following():
 
 def practice_data():
     """All 120 open practice loans must fit, loaded by the weak nightly user. Never the locked loans, never the answers."""
-    d = R / 'test_loans' / 'open' / 'data'; text = lambda n: (d / f'{n}.csv').read_text(encoding='utf-8-sig')
-    names = [f.stem for f in sorted(d.glob('*.csv'))]; rows = {n: list(csv.DictReader(text(n).splitlines())) for n in names}
-    managers = sorted({r['officer_id'] for r in rows['loans']})
-    sql = 'INSERT INTO staff VALUES ' + ','.join(f"('{m}','Practice officer {m}','manager')" for m in managers) + ';\nSET SESSION AUTHORIZATION loan_job;\n'
-    for n in names: sql += f"CREATE TEMP TABLE raw_{n} ({', '.join(c + ' text' for c in rows[n][0])});\nCOPY raw_{n} FROM STDIN (FORMAT csv, HEADER);\n{text(n).strip()}\n\\.\n"
-    sql += """INSERT INTO borrowers SELECT borrower_id, business_name, owner_name, trade, started_on::date, address, phone FROM raw_borrowers;
-INSERT INTO sellers SELECT account_no, seller_name, owner_name, started_on::date, address, phone FROM raw_sellers;
-INSERT INTO loans SELECT loan_id, borrower_id, loan_type, approved_amount::bigint, approved_on::date, branch, officer_id, times_renewed::int FROM raw_loans;
-INSERT INTO promises SELECT loan_id, item_no::int, item, quantity::int, agreed_amount::bigint, seller_name, expected_by::date FROM raw_promises;
-INSERT INTO payments SELECT payment_id, loan_id, paid_on::date, direction, amount::bigint, party_name, party_account, bank_note FROM raw_payments;
-INSERT INTO proofs SELECT proof_id, loan_id, kind, proof_date::date, given_by, seller_name, item, quantity::int, amount::bigint, coalesce(string_to_array(serial_numbers, ';'), '{}'), what_was_seen FROM raw_proofs;
-INSERT INTO messages (loan_id, sent_on, from_whom, text, accepted) SELECT loan_id, sent_on::date, from_whom, text, bank_accepted = 'yes' FROM raw_messages;
-INSERT INTO confirmations SELECT loan_id, contacted_on::date, result FROM raw_confirmations;
-INSERT INTO repayments SELECT loan_id, due_on::date, amount_due::bigint, paid_on::date, amount_paid::bigint FROM raw_repayments;
-INSERT INTO monthly_figures SELECT loan_id, (month || '-01')::date, sales_this_year::bigint, sales_last_year::bigint, stock_reported::bigint FROM raw_monthly_figures;
-INSERT INTO usual_prices SELECT item, low_price::bigint, high_price::bigint FROM raw_usual_prices;
-"""
+    sql, rows = load_sql(); names = list(rows)
     sql += 'SELECT ' + ", ".join(f'(SELECT count(*) FROM {n})' for n in names) + ', (SELECT sum(amount) FROM payments), (SELECT count(*) FROM promises WHERE expected_by IS NULL);\nROLLBACK;'
     ok, out, err = psql(sql, TEST + '_data')
     want = '|'.join(map(str, [*(len(rows[n]) for n in names), sum(int(p['amount']) for p in rows['payments']), sum(not p['expected_by'] for p in rows['promises'])]))

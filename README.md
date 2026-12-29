@@ -15,8 +15,8 @@ A practice project that follows business loan money after approval. It compares 
 | Cloud and sign-in | [AWS design and cost](docs/26_cloud_database_and_sign_in.md); nothing is running in the cloud |
 | Architecture | [Done for practice](fde/03_architecture.md), with [all decisions](fde/03_decision_register.md) and a [build and test guide](fde/03_build_and_test_guide.md); not confirmed by a real bank |
 | Checks of practice data and early programs | [All passed](checks/results.md); this does not test the tool |
-| Practice loans | 120 open loans with known answers |
-| Database | Runs in Docker: [18 tables](db/schema.sql) that refuse mistakes; no data in them yet |
+| Practice loans | 120 open loans with known answers, and [three months of follow-up](test_loans/follow_up/README.md) |
+| Database | Runs in Docker: [19 tables](db/) that refuse mistakes; no data in them yet |
 | Working tool | **Not built yet** |
 | Independent test | Not done |
 
@@ -69,5 +69,6 @@ docker compose up -d --wait
 python db/setup.py
 python checks/check_database.py
 python checks/check_tables.py
+python checks/check_follow_up_data.py
 docker compose stop
 ```

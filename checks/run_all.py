@@ -1,6 +1,6 @@
 """Runs every check we have today and writes checks/results.md.
 These check our practice data and small early programs. The real tool is not built, so it is not tested here.
-Only the test-loan checker and the circle scorer may read the answers."""
+Only the makers and checkers of practice data and the circle scorer may read the answers."""
 import csv, datetime as dt, pathlib, re, shutil, subprocess, sys, tempfile
 R = pathlib.Path(__file__).resolve().parent.parent
 DATA = R / 'test_loans' / 'open' / 'data'
@@ -31,6 +31,12 @@ def remake():
         shutil.copy(R / 'test_loans' / 'make_test_loans.py', t); code, out = run('make_test_loans.py', 'open', 'open', cwd=t)
         old = sorted((R / 'test_loans' / 'open').rglob('*.csv')); bad = [p.name for p in old if clean(p) != clean(pathlib.Path(t) / 'open' / p.relative_to(R / 'test_loans' / 'open'))]
     return code == 0 and old and not bad, f'{len(old)} files, {len(bad)} different'
+
+def follow_up():
+    code, out = run('test_loans/check_follow_up.py'); F = R / 'test_loans' / 'follow_up'; clean = lambda p: p.read_bytes().replace(b'\r\n', b'\n')
+    with tempfile.TemporaryDirectory() as t:
+        made, _ = run('test_loans/make_follow_up.py', t); old = sorted(F.rglob('*.csv')); bad = [p.name for p in old if clean(p) != clean(pathlib.Path(t) / p.relative_to(F))]
+    return code == 0 and made == 0 and len(old) == 14 and not bad, out.split('; warnings')[0].strip() + f'; made again: {len(old)} files, {len(bad)} different'
 
 def example():
     import monthly_status_one_loan as m
@@ -98,7 +104,8 @@ for a in (('A1', 'All data queries run and give the saved results', queries), ('
           ('A5', 'Explained + not explained + waiting = paid, every day', sums), ('A6', 'Papers in the sample report are real practice papers', report),
           ('A7', 'Programs do not read the answers', no_answers), ('A8', 'Circle rule. **Not a fair test**', circle),
           ('A9', 'Links between files work', links), ('A10', 'AI exam marks and costs in the document match the saved results', ai), ('A11', 'Cloud costs in the document match the program', cloud), ('A12', 'No email, computer path, key or locked loan in this repo', private),
-          ('A13', 'Busiest hour in the design matches the program', busy), ('A14', 'Every must-never rule has a planned test in the design', design)): check(*a)
+          ('A13', 'Busiest hour in the design matches the program', busy), ('A14', 'Every must-never rule has a planned test in the design', design),
+          ('A15', 'Follow-up practice data agrees with its answers, and can be made again', follow_up)): check(*a)
 good = sum(r[2] == 'Pass' for r in rows)
 out = ['# Check results', '', f'Run on {dt.date.today():%d %B %Y} with `python checks/run_all.py`. **{good} of {len(rows)} passed.** Do not edit by hand.', '',
        '**This does not mean the tool works. The tool is not built yet.** These checks cover the practice data and small early programs.', '',
