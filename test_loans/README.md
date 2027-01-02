@@ -19,7 +19,8 @@ They are not the same. Some honest people look strange, and one misuse in the op
 | Mark | Rule |
 |---|---|
 | Explained | Bill, **and** a visit that saw it working, or a delivery note and photo with the same serial number |
-| Waiting | Not more than 30 days late, or a small mismatch, a closed box or an accepted delay |
+| Waiting | Not more than 30 days late, or a small mismatch, or an accepted delay. A closed box waits only until 30 days after the date |
+| No date | The machine is expected 120 days after approval |
 | Not explained | More than 30 days late with no good proof; not in the promise and not accepted; missing pieces; a serial number already seen in another loan |
 | Cannot see | Cash |
 | Price | Above the usual high price + 10%, the extra part is not explained, unless the bank accepted a reason |

@@ -1,6 +1,6 @@
 # FDE step 3: How will we solve it?
 
-Final design for practice, 28 December 2026. **Designed, not built.** Meridian Bank is invented. A real bank must confirm sections marked **[Bank]**.
+Final design for practice, 28 December 2026. **Partly built**: see `00_status.md`. Meridian Bank is invented. A real bank must confirm sections marked **[Bank]**.
 
 This page joins all earlier design files. Details: [whole bank](../docs/20_bank_architecture.md), [people](../docs/22_who_does_what.md), [report](../docs/23_report_with_proof.md), [AI model](../docs/25_ai_model_choice.md), [cloud and sign-in](../docs/26_cloud_database_and_sign_in.md).
 
@@ -71,7 +71,7 @@ New tests: **T27** promise without a date gives a warning. **T28** a question wi
 **How free is the AI?** It may choose which read-only tool to use. It may not write to the loan data, send, pay or close. We use **one** helper, not many agents.
 
 ## 5. The tables
-Made on 29 December 2026: 20 tables. 18 are in `db/schema.sql`. `balances` and `set_aside` came with numbered changes in `db/changes`. Also `staff`, `confirmations` and `usual_prices`.
+21 tables. 18 are in `db/schema.sql`. `balances`, `set_aside` and `private_signs` came with numbered changes in `db/changes`. Also `staff`, `confirmations` and `usual_prices`.
 
 | Table | Keeps | Important rule |
 |---|---|---|
@@ -84,7 +84,8 @@ Made on 29 December 2026: 20 tables. 18 are in `db/schema.sql`. `balances` and `
 | `repayments`, `monthly_figures` | Money coming back; sales, stock | Late is kept apart from not explained |
 | `results` | Explained, not explained, waiting, cannot see | Day, rule version, paper numbers |
 | `follow_ups` | Owner, due date, state, decision, reason | No owner or date = refused |
-| `private_cases` | Strong suspicion | Fraud team only |
+| `private_signs` | Strong signs found by the rules | Fraud team and audit only. A person decides if it becomes a case |
+| `private_cases` | Strong suspicion | Fraud team and audit only |
 | `documents` | Policy and loan letters in small parts | File, page, version |
 | `history` | Who did what, and when | Add only |
 | `loads` | Each delivery from the bank, counts, result | Same delivery twice = nothing changes |

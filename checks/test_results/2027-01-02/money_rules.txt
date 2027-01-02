@@ -1,0 +1,78 @@
+Pass | Paid and billed, 30 days late: still waiting | (0, 0, 100000, 0) none: the money fits, or is not due yet
+Pass | One day later: ask | (0, 100000, 0, 0) ask: item 1: Rs 1,00,000 has no good proof, 31 days after the date 2026-06-01
+Pass | T27: no date: waits 120 + 30 days, with a warning | (0, 0, 100000, 0) none: the money fits, or is not due yet; item 1: the promise has no date. We expect it on 2026-06-29, 120 days after approval
+Pass | No date, one day more: ask | (0, 100000, 0, 0) ask: item 1: Rs 1,00,000 has no good proof, 31 days after the date 2026-06-29; item 1: the promise has no date. We expect it on 2026-06-29, 120 days aft
+Pass | Visit saw all 10 | (100000, 0, 0, 0) none: the money fits, or is not due yet
+Pass | Visit saw 3 of 10 | (30000, 70000, 0, 0) ask: item 1: Rs 30,000 is explained: a visit on 2026-06-02 saw 3 of 10; item 1: Rs 70,000 is for 7 of 10 Drill that the visit did not see
+Pass | Visit BEFORE the date saw 3 of 10: the rest may still come | (30000, 0, 70000, 0) none: the money fits, or is not due yet
+Pass | Visit found nothing at all | (0, 100000, 0, 0) ask: item 1: Rs 1,00,000 is for 10 of 10 Drill that the visit did not see
+Pass | First visit saw 10, the newest only 4: the newest counts | (40000, 60000, 0, 0) ask: item 1: Rs 40,000 is explained: a visit on 2026-06-15 saw 4 of 10; item 1: Rs 60,000 is for 6 of 10 Drill that the visit did not see
+Pass | Visitor says 12, but 10 were promised: never more than paid | (100000, 0, 0, 0) none: the money fits, or is not due yet
+Pass | Closed boxes: look | (0, 0, 100000, 0) look: item 1: Rs 1,00,000 waits: the visit says: closed boxes, not opened
+Pass | Closed boxes, 31 days late: ask | (0, 100000, 0, 0) ask: item 1: Rs 1,00,000 is not explained: the visit says: closed boxes, not opened, and it is 31 days after the date 2026-06-01
+Pass | Words we do not know on a visit: a person looks | (0, 0, 100000, 0) look: item 1: Rs 1,00,000 waits: the visit says: hard to say
+Pass | Visit saw other machines than on the bill | (0, 0, 100000, 0) look: item 1: Rs 1,00,000 waits: the visit saw other serial numbers than the bill
+Pass | Seen by a visit, but no bill | (0, 0, 100000, 0) look: item 1: Rs 1,00,000 waits: the visit saw it, but there is no bill
+Pass | Delivery note and photo, same serial numbers | (100000, 0, 0, 0) none: the money fits, or is not due yet
+Pass | Photo with one wrong number | (90000, 0, 10000, 0) look: item 1: Rs 90,000 is explained: delivery note and photo show the same serial numbers; item 1: Rs 10,000 waits: serial numbers on photo, deliver
+Pass | Photo alone is not enough | (0, 100000, 0, 0) ask: item 1: Rs 1,00,000 has no good proof, 31 days after the date 2026-06-01
+Pass | T5: accepted delay is shown, and waits for the new date | (0, 0, 100000, 0) look: item 1: Rs 1,00,000 waits for proof of Drill, expected on 2026-09-01; item 1: the bank accepted on 2026-06-01: Drill is delayed. New date 2026-09-
+Pass | Accepted delay is over too | (0, 100000, 0, 0) ask: item 1: Rs 1,00,000 has no good proof, 31 days after the date 2026-09-01; item 1: the bank accepted on 2026-06-01: Drill is delayed. New date 2026-
+Pass | The bank did not accept the delay | (0, 100000, 0, 0) ask: item 1: Rs 1,00,000 has no good proof, 31 days after the date 2026-06-01
+Pass | Accepted delay, but for another machine | (0, 100000, 0, 0) ask: item 1: Rs 1,00,000 has no good proof, 31 days after the date 2026-06-01
+Pass | Price exactly 10% above usual: fine | (100000, 0, 0, 0) none: the money fits, or is not due yet
+Pass | Price above that: only the extra part | (88000, 12000, 0, 0) ask: item 1: Rs 12,000 is above the usual price of Drill plus 10%; item 1: Rs 88,000 is explained: a visit on 2026-06-02 saw 10 of 10
+Pass | High price with an accepted reason | (100000, 0, 0, 0) none: the money fits, or is not due yet; item 1: the bank accepted on 2026-06-01: Drill costs more, larger size
+Pass | Another machine was bought | (0, 100000, 0, 0) ask: item 1: Rs 1,00,000 was paid for Lathe, but Drill was promised
+Pass | Another machine, and the bank accepted it | (100000, 0, 0, 0) none: the money fits, or is not due yet; item 1: the bank accepted on 2026-06-01: We buy Lathe instead of Drill
+Pass | 4 serial numbers already in an older loan | (60000, 40000, 0, 0) ask: item 1: Rs 40,000 is for 4 of 10 Drill: this serial number is already in older papers of another loan; item 1: Rs 60,000 is explained: a visit o
+Pass | Paid to a car dealer | (0, 100000, 0, 0) ask: other money: Rs 1,00,000 went to Cars Ltd (CAR), which fits no promise
+Pass | T7: almost the same seller name, other account: not joined | (0, 100000, 0, 0) ask: other money: Rs 1,00,000 went to Good Toolz (BILL), which fits no promise
+Pass | Right name, but an account nobody knows | (0, 100000, 0, 0) ask: other money: Rs 1,00,000 went to Good Tools (BILL), which fits no promise
+Pass | Two sellers with the same name: joined only if the amount fits, with a warning | (100000, 0, 0, 0) none: the money fits, or is not due yet; item 1: two sellers have this name. Check the account number
+Pass | Two sellers with the same name, and the amount does not fit | (0, 70000, 0, 0) ask: other money: Rs 70,000 went to Good Tools (BILL), which fits no promise; item 1: two sellers have this name. Check the account number
+Pass | No account: name alone is not enough | (0, 70000, 0, 0) ask: other money: Rs 70,000 went to Good Tls (BILL), which fits no promise
+Pass | No account: name AND amount fit | (100000, 0, 0, 0) none: the money fits, or is not due yet
+Pass | Paid in two parts | (100000, 0, 0, 0) none: the money fits, or is not due yet
+Pass | Paid 20,000 more than the bill | (100000, 20000, 0, 0) ask: item 1: Rs 20,000 is more than the Rs 1,00,000 on the paper; item 1: Rs 1,00,000 is explained: a visit on 2026-06-02 saw 10 of 10
+Pass | Cash | (0, 0, 0, 100000) look: other money: Rs 1,00,000 was taken as cash. The bank cannot see where it went
+Pass | The missing money came back | (30000, 0, 0, 0) none: the money fits, or is not due yet; item 1: Rs 70,000 came back
+Pass | Only half of it came back | (30000, 35000, 0, 0) ask: item 1: Rs 30,000 is explained: a visit on 2026-06-02 saw 3 of 10; item 1: Rs 70,000 is for 7 of 10 Drill that the visit did not see; item 1: Rs
+Pass | More came back than was paid: stop, do not guess | more money came back than was paid
+Pass | V6: a paper of this loan waits for a person: no blame | (30000, 0, 0, 70000) look: item 1: Rs 30,000 is explained: a visit on 2026-06-02 saw 3 of 10; item 1: Rs 70,000 is for 7 of 10 Drill that the visit did not see; 1 bank ro
+Pass | Nothing paid yet | (0, 0, 0, 0) none: the money fits, or is not due yet
+Pass | Repayment 60 days late: only a note | (100000, 0, 0, 0) none: the money fits, or is not due yet; repayment of Rs 5,000 due on 2026-04-21 is 60 days late
+Pass | Repayment 61 days late: ask, but the money stays explained | (100000, 0, 0, 0) ask: the money fits, or is not due yet; a repayment is more than 60 days late; repayment of Rs 5,000 due on 2026-04-20 is 61 days late
+Pass | V11: borrower does not know the loan: private sign only | (100000, 0, 0, 0) none: the money fits, or is not due yet
+Pass | Daily loan: we cannot see which rupee is which | (0, 0, 0, 100000) none: daily loan: loan money and sales money are mixed, so we look at patterns only
+Pass | Daily: 16% personal spending | (0, 0, 0, 100000) ask: daily loan: loan money and sales money are mixed, so we look at patterns only; Rs 16,000 (16% of money out) looks like personal spending
+Pass | Daily: 15% is not yet a question | (0, 0, 0, 100000) none: daily loan: loan money and sales money are mixed, so we look at patterns only
+Pass | Daily: 31% cash | (0, 0, 0, 100000) look: daily loan: loan money and sales money are mixed, so we look at patterns only; Rs 31,000 (31% of money out) was taken as cash
+Pass | Daily: sales fell by 40% | (0, 0, 0, 100000) ask: daily loan: loan money and sales money are mixed, so we look at patterns only; sales of the last 3 months fell by 40%. Ask how the bank can help
+Pass | Daily: stock doubled, sales did not | (0, 0, 0, 100000) ask: daily loan: loan money and sales money are mixed, so we look at patterns only; reported stock grew from Rs 10 to Rs 20, but sales did not
+Pass | V11: money in a circle 3 times: private, the manager sees nothing new | (0, 0, 0, 100000) none: daily loan: loan money and sales money are mixed, so we look at patterns only
+Pass | In a circle only 2 times: no sign | (0, 0, 0, 100000) none: daily loan: loan money and sales money are mixed, so we look at patterns only
+Pass | Without data the rules stop | there is no data
+Pass | T31: the rules use only the database: no answer files, no AI | 2026-11-30: 120 loans. Ask 40, look 16, nothing to do 64
+Pass | L4328 shows Rs 1,23,000 not explained | (2142000, 2019000, 123000, 0, 0, 'ask')
+Pass | All 120 loans have a result | 120
+Pass | L4328 month by month is the same as in our design document | June to October
+Pass | T1: the parts add up, for 13 month ends | 3324 results
+Pass | V1: every paid rupee is in the result | all term loans, all days
+Pass | V1: no payment is used for two items | none
+Pass | T3: every paper number exists, belongs to this loan, and was known on that day | 16090
+Pass | T4: no word of blame in any result | none
+Pass | Same day again gives exactly the same | no change, no history line
+Pass | A day without data is refused | we have data only until 2026-11-30
+Pass | V11: managers see the result, but not the private sign | 4 loans
+Pass | V11: and the result gives no hint | no hint
+Pass | Fraud team and audit see the signs; credit risk does not | 4, 4, 0
+Pass | V8: another manager does not see the result of L4328 | OF01
+Pass | Money right to the rupee in 79 of 80 term loans. Known difference: L6856 | ['L6856']
+Pass | Action right in 119 of 120 loans. Known difference: L4174 | ['L4174']
+     | What we flag: {'honest: ask': 4, 'honest: look': 16, 'honest: none': 58, 'honest failure: ask': 10, 'honest failure: none': 1, 'misuse: ask': 29, 'misuse: none': 2}
+Pass | T6: a new visit has a broken date: L4328 is not blamed while the row waits | (2142000, 2019000, 0, 0, 123000, 'look')
+Pass | The visit is corrected (4 seen) and money for 5 came back: closed by itself | (2039500, 2039500, 0, 0, 0, 'none')
+Pass | The old days did not change | November still says Rs 1,23,000
+Pass | No question without a paper | none
+76 of 76 passed

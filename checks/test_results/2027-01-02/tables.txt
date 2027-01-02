@@ -1,0 +1,65 @@
+Pass | V1 | Same payment twice | duplicate key value violates unique constraint "payments_pkey"
+Pass | C2 | A question without an owner | null value in column "owner_id" of relation "follow_ups" violates not-null constraint
+Pass | V8 | Manager sees only own loans | L1
+Pass | Data | All practice rows and every rupee fit | 5,614 rows, Rs 834,457,189
+Pass | V1 | Payment for an unknown loan | insert or update on table "payments" violates foreign key constraint "payments_loan_id_fkey"
+Pass | C2 | A question without a date | null value in column "due_on" of relation "follow_ups" violates not-null constraint
+Pass | V8 | The other manager too | L2
+Pass | V1 | Payment of 0 rupees | new row for relation "payments" violates check constraint "payments_amount_check"
+Pass | V10 | Two people close it: this must work | closed
+Pass | V8 | Credit risk sees all | L1,L2
+Pass | V1 | Even the boss: UPDATE payments SET amount = 1 | payments can only be added to
+Pass | V10 | One person decides and closes | new row for relation "follow_ups" violates check constraint "closing_needs_two_people"
+Pass | V1 | Even the boss: DELETE FROM payments | payments can only be added to
+Pass | V8 | Audit sees all | L1,L2
+Pass | V10 | Closing with no second person | new row for relation "follow_ups" violates check constraint "closing_needs_two_people"
+Pass | V1 | Even the boss: TRUNCATE payments | payments can only be added to
+Pass | V8 | Fraud team sees only loans with a private case | L1
+Pass | V10 | Signing with another person's name | sign a check with your own name
+Pass | V2 | A result that adds up is saved | 123000
+Pass | V10 | Changing a decision while closing it | sign a decision with your own name
+Pass | V8 | Operations: nothing yet (build step 9) | 
+Pass | V2 | A result that loses one rupee | new row for relation "results" violates check constraint "parts_add_up"
+Pass | V10 | The nightly job closes a question | only a person may do this
+Pass | V8 | A person who left sees nothing | 
+Pass | V2 | A minus number that hides a mistake | new row for relation "results" violates check constraint "results_not_explained_check"
+Pass | Moves | Jumping from new to closed | this move is not allowed: new to closed
+Pass | V3 | A result without a paper | new row for relation "results" violates check constraint "needs_papers"
+Pass | V8 | Not signed in sees nothing | 
+Pass | Moves | A person moves it higher | only the clock moves a question higher
+Pass | V3 | A result without a reason | new row for relation "results" violates check constraint "results_reason_check"
+Pass | V8 | Manager one asks directly for loan L2 | 0|0|0
+Pass | Moves | The clock moves a forgotten question higher | higher
+Pass | V4 | A decision called "fraud" | new row for relation "follow_ups" violates check constraint "follow_ups_decision_check"
+Pass | V8 | Manager one asks a question about L2 | new row violates row-level security policy for table "follow_ups"
+Pass | Moves | The promised paper came: watching to answered | answered
+Pass | V6 | "Cannot see" has its own place | 184500|0
+Pass | V8 | Audit tries to write | new row violates row-level security policy for table "follow_ups"
+Pass | Moves | Accepting a delay without a reason | new row for relation "follow_ups" violates check constraint "watching_needs_reason"
+Pass | V7 | Two sellers may have the same name | 2
+Pass | Moves | Starting a question as closed | a question must start as new, without a decision
+Pass | V11 | Manager and private cases: rows, and rows in history | 0|0
+Pass | V7 | One account cannot be two sellers | duplicate key value violates unique constraint "sellers_pkey"
+Pass | V11 | Fraud team and audit do see them | 1|1
+Pass | V9 | History keeps who, before and after | M1|new|asked
+Pass | C1 | A promise with no date marks itself | t|f
+Pass | V11 | Manager cannot open a private case | new row violates row-level security policy for table "private_cases"
+Pass | V9 | The app writes a false history line | permission denied for table history
+Pass | C1 | Nobody can hide that mark | cannot insert a non-DEFAULT value into column "incomplete"
+Pass | V9 | Even the boss: UPDATE history SET who = 'x' | history can only be added to
+Pass | V8 | Manager sees the account balance of own borrowers only | B1|-500
+Pass | Data | Money came back without a day | new row for relation "repayments" violates check constraint "repayments_check"
+Pass | V9 | Even the boss: DELETE FROM history | history can only be added to
+Pass | Data | Two balances for one day | duplicate key value violates unique constraint "balances_pkey"
+Pass | Data | The same file twice | duplicate key value violates unique constraint "same_file_once"
+Pass | V9 | Even the boss: TRUNCATE history | history can only be added to
+Pass | Users | The app cannot change a payment | permission denied for table payments
+Pass | Data | A load that lost a row | new row for relation "loads" violates check constraint "loads_check"
+Pass | Users | The app cannot delete a question | permission denied for table follow_ups
+Pass | Users | The nightly job cannot read private cases | permission denied for table private_cases
+Pass | Users | App and job have no boss powers | 0
+Pass | Users | No table without a row lock; nobody may delete | 0|0
+Pass | Users | loan_app signs in to the real database; a wrong password is refused | as it should
+Pass | Users | loan_job signs in to the real database; a wrong password is refused | as it should
+Pass | Data | The real database has the same tables as the tested file | same
+64 of 64 passed

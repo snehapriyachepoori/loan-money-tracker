@@ -13,7 +13,11 @@
     { "label": "11. Play the three practice months", "type": "shell", "command": "python checks/check_follow_up_data.py", "problemMatcher": [] },
     { "label": "12. Test the loading of bank files", "type": "shell", "command": "python checks/check_load.py", "problemMatcher": [] },
     { "label": "13. How old is our data?", "type": "shell", "command": "python app/load.py", "problemMatcher": [] },
+    { "label": "14. Work out all loans", "type": "shell", "command": "python app/rules.py", "problemMatcher": [] },
+    { "label": "15. Show one loan", "type": "shell", "command": "python app/rules.py ${input:loan}", "problemMatcher": [] },
+    { "label": "16. Test the money rules", "type": "shell", "command": "python checks/check_rules.py", "problemMatcher": [] },
+    { "label": "17. Run all tests and keep the results", "type": "shell", "command": "python checks/save_results.py", "problemMatcher": [] },
     { "label": "4. Test an AI model (slow)", "type": "shell", "command": "python experiments/ai_model_test.py ${input:model}", "problemMatcher": [] }
   ],
-  "inputs": [ { "id": "model", "type": "promptString", "description": "Name of an installed Ollama model", "default": "qwen2.5:7b" } ]
+  "inputs": [ { "id": "model", "type": "promptString", "description": "Name of an installed Ollama model", "default": "qwen2.5:7b" }, { "id": "loan", "type": "promptString", "description": "Loan number", "default": "L4328" } ]
 }

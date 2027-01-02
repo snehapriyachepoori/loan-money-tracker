@@ -1,5 +1,5 @@
 """Runs every check we have today and writes checks/results.md.
-These check our practice data and small early programs. The real tool is not built, so it is not tested here.
+These check our practice data and small early programs. The real tool is only partly built. The parts that need the database have their own tests: check_tables, check_load, check_rules, check_follow_up_data.
 Only the makers and checkers of practice data and the circle scorer may read the answers."""
 import csv, datetime as dt, pathlib, re, shutil, subprocess, sys, tempfile
 R = pathlib.Path(__file__).resolve().parent.parent
@@ -37,6 +37,9 @@ def follow_up():
     with tempfile.TemporaryDirectory() as t:
         made, _ = run('test_loans/make_follow_up.py', t); old = sorted(F.rglob('*.csv')); bad = [p.name for p in old if clean(p) != clean(pathlib.Path(t) / p.relative_to(F))]
     return code == 0 and made == 0 and len(old) == 14 and not bad, out.split('; warnings')[0].strip() + f'; made again: {len(old)} files, {len(bad)} different'
+
+def small_rules():
+    code, out = run('checks/check_rules.py', 'small'); return code == 0, out.strip().splitlines()[-1]
 
 def example():
     import monthly_status_one_loan as m
@@ -105,10 +108,11 @@ for a in (('A1', 'All data queries run and give the saved results', queries), ('
           ('A7', 'Programs do not read the answers', no_answers), ('A8', 'Circle rule. **Not a fair test**', circle),
           ('A9', 'Links between files work', links), ('A10', 'AI exam marks and costs in the document match the saved results', ai), ('A11', 'Cloud costs in the document match the program', cloud), ('A12', 'No email, computer path, key or locked loan in this repo', private),
           ('A13', 'Busiest hour in the design matches the program', busy), ('A14', 'Every must-never rule has a planned test in the design', design),
-          ('A15', 'Follow-up practice data agrees with its answers, and can be made again', follow_up)): check(*a)
+          ('A15', 'Follow-up practice data agrees with its answers, and can be made again', follow_up),
+          ('A16', 'Money rules on small hand-made loans', small_rules)): check(*a)
 good = sum(r[2] == 'Pass' for r in rows)
 out = ['# Check results', '', f'Run on {dt.date.today():%d %B %Y} with `python checks/run_all.py`. **{good} of {len(rows)} passed.** Do not edit by hand.', '',
-       '**This does not mean the tool works. The tool is not built yet.** These checks cover the practice data and small early programs.', '',
+       '**This does not mean the tool works. It is only partly built.** These checks cover the practice data, early programs and the money rules on small hand-made loans.', '',
        '| No. | What we checked | Result | What we saw |', '|---|---|---|---|'] + ['| ' + ' | '.join(r) + ' |' for r in rows]
 (R / 'checks' / 'results.md').write_text('\n'.join(out) + '\n', encoding='utf-8', newline='\n')
 sys.exit(good != len(rows))

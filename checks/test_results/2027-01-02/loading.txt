@@ -1,0 +1,57 @@
+Pass | Before the first file we say "no data" | no data
+Pass | Loans whose managers we do not know | loans.csv: 120 of 120 rows are bad. Most often: manager_id is not known
+Pass | All 120 practice loans go in | 5614 rows: 5614 new, 0 changed, 0 already there, 0 set aside, in 0.5 s
+Pass | Every table has as many rows as its file | 5614
+Pass | Every rupee is there | payments Rs 834,457,189
+Pass | Each payment is the same as in the file, cell by cell | 3670 payments
+Pass | T2: same delivery again changes nothing | we already have this delivery. Nothing changed
+Pass | Same rows in a new delivery are counted once | 5614 rows: 0 new, 0 changed, 5614 already there, 0 set aside
+Pass | T24: half of the file is missing | payments.csv: the bank says 10 rows, the file has 5
+Pass | File stops in the middle of a line | payments.csv is damaged
+Pass | One amount is different from the bank total | payments.csv: the bank says Rs 10000 in total, the file has Rs 18000
+Pass | One file is missing | missing or unknown files: proofs.csv
+Pass | One file too many | missing or unknown files: extra.csv
+Pass | Control note is missing | control.json is missing
+Pass | Control note is broken | control.json cannot be read
+Pass | Control note forgets the payments | control.json does not name exactly our 12 files
+Pass | Column names changed | payments.csv has other columns than we agreed
+Pass | Two columns changed places | payments.csv has other columns than we agreed
+Pass | Not a text file | payments.csv is damaged
+Pass | T6: one day is missing between | days are missing: we have data until 2026-11-30, this starts on 2026-12-02
+Pass | Older than what we have | we already have newer data, of 2026-11-30
+Pass | Data day is tomorrow | the data day is in the future
+Pass | Too many bad rows (6 of 10) | payments.csv: 6 of 10 rows are bad. Most often: loan_id is not known
+Pass | Folder is empty | control.json is missing
+Pass | Every refusal is written down with a reason | 17 refusals
+Pass | Status says "old data" and why | old data
+Pass | Payment for an unknown loan | ('loan_id is not known', 4); the 2 good rows are in
+Pass | Status is now "fresh", with 1 row waiting | 2026-12-01
+Pass | Amount below zero | ('amount is not allowed', 4); the 2 good rows are in
+Pass | Amount is zero | ('amount is not allowed', 4); the 2 good rows are in
+Pass | Amount written as 1,84,500 | ('amount is not a whole number', 4); the 2 good rows are in
+Pass | Amount with paise | ('amount is not a whole number', 4); the 2 good rows are in
+Pass | Amount is empty | ('amount is empty', 4); the 2 good rows are in
+Pass | Payment day in the future | ('paid_on is in the future', 4); the 2 good rows are in
+Pass | Day written as 01/12/2026 | ('paid_on is not a date', 4); the 2 good rows are in
+Pass | A day that does not exist | ('paid_on is not a date', 4); the 2 good rows are in
+Pass | Direction is neither in nor out | ('direction is not allowed', 4); the 2 good rows are in
+Pass | Unknown kind of proof | ('kind is not allowed', 2); the 2 good rows are in
+Pass | Repayment has money but no day | ('the values do not fit together', 2); the 2 good rows are in
+Pass | Old payment comes with another amount | ('this came before with different details', 4); the 2 good rows are in
+Pass | V1: the old payment did not change | still Rs 1,84,500
+Pass | Same number twice in one file, two amounts | ('this number is in the file twice, with different details', 5); the 2 good rows are in
+Pass | Same row twice in one file counts once | 2 rows: 1 new, 0 changed, 1 already there, 0 set aside
+Pass | A new loan without its borrower waits, and its promise waits too | 2 rows: 0 new, 0 changed, 0 already there, 2 set aside
+Pass | A corrected row closes the waiting one | T00017
+Pass | A changed phone number: updated, and history keeps the old one | loan_job|t
+Pass | Dangerous text is stored as plain text | x'); DROP TABLE payments; --
+Pass | Telugu, quotes and a new line survive | the same text came back
+Pass | A balance below zero is allowed | -250
+Pass | The loader is the weak user: it cannot delete or change a payment | refused 3 times
+Pass | Waiting rows: manager sees none | 0
+Pass | Waiting rows: credit_risk sees them | 17
+Pass | T18: five loads of one delivery at the same moment | ['loaded', 'same', 'same', 'same', 'same']
+Pass | T18: stopped suddenly while writing 1,00,000 payments: nothing stays | killed while writing
+Pass | T18: after the stop, the same delivery goes in whole | 100000 rows: 100000 new, 0 changed, 0 already there, 0 set aside, in 6 s
+Pass | No row disappeared in any load | 42 tries
+56 of 56 passed

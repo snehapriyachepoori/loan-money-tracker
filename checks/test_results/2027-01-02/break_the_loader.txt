@@ -1,0 +1,10 @@
+Caught | row count not checked | T24: half of the file is missing | payments.csv: the bank says Rs 10000 in total, the file has Rs 5000
+Caught | total not checked | One amount is different from the bank total | DATA CHANGED
+Caught | missing days not noticed | T6: one day is missing between | DATA CHANGED
+Caught | old delivery accepted | Older than what we have | payments.csv: 10 of 10 rows are bad. Most often: paid_on is in the future
+Caught | changed payment ignored | Old payment comes with another amount | ('the values do not fit together', 2); the 2 good rows are in
+Caught | same delivery not noticed | The program stopped: psycopg.errors.UniqueViolation: duplicate key value violates unique constraint "same_file_once"
+Caught | bad-row limit off | Loans whose managers we do not know | DATA CHANGED
+Caught | no waiting line for two loads | T18: five loads of one delivery at the same moment | ['loaded']
+Caught | not all-or-nothing | Loans whose managers we do not know | DATA CHANGED
+9 of 9 caught

@@ -31,7 +31,7 @@
 | G4 | Running cost for each borrower. AI part is estimated in `docs/25_ai_model_choice.md`; the AWS part is in `docs/26_cloud_database_and_sign_in.md`; staff and security are open | First idea: below about Rs 800 a year |
 | G5 | **Proposal written** (`fde/03_architecture.md`, section 10); legal must decide the times. How long to keep data is open. Who may see, change and delete each kind of data, and how long we keep it | Private money data |
 | G6 | **Closed for practice** (`fde/03_architecture.md`, section 9). What happens with late, wrong or missing bank data | One bad file could blame honest people |
-| G7 | **Closed.** `fde/03_decision_register.md`, D1 to D36. | Needed for audit and interviews |
+| G7 | **Closed.** `fde/03_decision_register.md`, D1 to D41. | Needed for audit and interviews |
 
 ### C. Before we build (step 4)
 | No. | Missing | Why it matters |

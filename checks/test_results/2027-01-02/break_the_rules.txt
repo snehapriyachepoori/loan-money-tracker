@@ -1,0 +1,13 @@
+Caught | late limit 29 | Paid and billed, 30 days late: still waiting | (0, 100000, 0, 0) ask: item 1: Rs 1,00,000 has no good proof, 30 days after the date 2026-06-01
+Caught | no-date promise never late | No date, one day more: ask | (0, 0, 100000, 0) none: the money fits, or is not due yet; item 1: the promise has no date. We expect it on 2299-12-14, 99999 days after appr
+Caught | oldest visit counts | First visit saw 10, the newest only 4: the newest counts | (100000, 0, 0, 0) none: the money fits, or is not due yet
+Caught | visit before the date blames | Visit BEFORE the date saw 3 of 10: the rest may still come | (30000, 70000, 0, 0) ask: item 1: Rs 30,000 is explained: a visit on 2026-05-20 saw 3 of 10; item 1: Rs 70,00
+Caught | names joined without amount | Two sellers with the same name, and the amount does not fit | (70000, 0, 0, 0) none: the money fits, or is not due yet; item 1: two sellers have this name. Check the acco
+Caught | name alone is enough | No account: name alone is not enough | (70000, 0, 0, 0) none: the money fits, or is not due yet
+Caught | unaccepted message counts | The bank did not accept the delay | (0, 0, 100000, 0) look: item 1: Rs 1,00,000 waits for proof of Drill, expected on 2026-09-01; item 1: the bank accepted on 2026-06-01:
+Caught | refund ignored | The missing money came back | (30000, 70000, 0, 0) ask: item 1: Rs 30,000 is explained: a visit on 2026-06-02 saw 3 of 10; item 1: Rs 70,000 is for 7 of 10 Drill that the
+Caught | cash is blamed | Cash | (0, 100000, 0, 0) look: other money: Rs 0 was taken as cash. The bank cannot see where it went
+Caught | waiting rows ignored | V6: a paper of this loan waits for a person: no blame | (30000, 70000, 0, 0) ask: item 1: Rs 30,000 is explained: a visit on 2026-06-02 saw 3 of 10; item 1: Rs 70,000 is 
+Caught | circle shown to the manager | V11: money in a circle 3 times: private, the manager sees nothing new | (0, 0, 0, 100000) ask: daily loan: loan money and sales money are mixed, so we look at patterns on
+Caught | double serial ignored | 4 serial numbers already in an older loan | (100000, 0, 0, 0) none: the money fits, or is not due yet
+12 of 12 caught

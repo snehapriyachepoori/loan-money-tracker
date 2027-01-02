@@ -1,0 +1,6 @@
+Pass | It starts and is healthy | 18.7 (Debian 18.7-1.pgdg13+5)
+Pass | Document search is inside | pgvector 1.0.0
+Pass | Only this laptop can reach it | 127.0.0.1:5433
+Pass | Right password enters, wrong password is refused | refused as it should
+Pass | Data stays after a restart | row is there
+Pass | Data stays after the box is deleted and made again | old box 200869, new box d3a7b8, row is there

@@ -1,0 +1,21 @@
+MONEY L1356 closed_box | ours [1588500, 0, 740000, 0] | answer [1588500, 740000, 0, 0] | {'1': [0, 740000, 0, 0]}
+MONEY L2103 unknown_borrower | ours [0, 751000, 145000, 0] | answer [0, 896000, 0, 0] | {'1': [0, 145000, 0, 0], '2': [0, 570000, 0, 0], '3': [0, 181000, 0, 0]}
+MONEY L6856 serial_typo | ours [1246000, 0, 108500, 0] | answer [1137500, 0, 217000, 0] | {'3': [0, 0, 217000, 0]}
+MONEY L8691 closed_box | ours [1421000, 0, 203000, 0] | answer [1421000, 203000, 0, 0] | {'1': [0, 203000, 0, 0]}
+term loans right to the rupee 76 of 80 rupees in the wrong place 1196500
+ACTION L1060 clean | answer none | ours look | item 1: Rs 2,52,000 waits for proof of Air compressor. Without a date it can never become late; item 2: Rs 2,44,000 waits for proof of Cooling unit. Without a d
+ACTION L1356 closed_box | answer ask | ours look | item 1: Rs 7,40,000 waits: the visit says: closed boxes, not opened
+ACTION L1385 d_fail | answer ask | ours look | daily loan: loan money and sales money are mixed, so we look at patterns only; sales of the last 3 months fell by 66%. The business may need help
+ACTION L1882 late_told | answer look | ours none | everything fits, or is not due yet
+ACTION L2991 d_renewed | answer ask | ours look | daily loan: loan money and sales money are mixed, so we look at patterns only; sales of the last 3 months fell by 74%. The business may need help
+ACTION L3520 late_told | answer look | ours none | everything fits, or is not due yet
+ACTION L4174 unknown_borrower | answer ask | ours look | item 2: Rs 7,55,000 waits for proof of Packing machine. Without a date it can never become late
+ACTION L4191 d_renewed | answer ask | ours look | daily loan: loan money and sales money are mixed, so we look at patterns only; sales of the last 3 months fell by 70%. The business may need help
+ACTION L6061 clean | answer none | ours look | item 1: Rs 3,60,500 waits for proof of Drill machine. Without a date it can never become late
+ACTION L7540 d_fail | answer ask | ours look | daily loan: loan money and sales money are mixed, so we look at patterns only; sales of the last 3 months fell by 69%. The business may need help
+ACTION L7728 d_fail | answer ask | ours look | daily loan: loan money and sales money are mixed, so we look at patterns only; sales of the last 3 months fell by 75%. The business may need help
+ACTION L8691 closed_box | answer ask | ours look | item 1: Rs 2,03,000 waits: the visit says: closed boxes, not opened
+ACTION L8812 d_fail | answer ask | ours look | daily loan: loan money and sales money are mixed, so we look at patterns only; sales of the last 3 months fell by 71%. The business may need help
+ACTION L9920 late_told | answer look | ours none | everything fits, or is not due yet
+Counter({('none', 'none'): 58, ('ask', 'ask'): 35, ('look', 'look'): 13, ('ask', 'look'): 9, ('look', 'none'): 3, ('none', 'look'): 2})
+Counter({('honest', 'none'): 59, ('misuse', 'ask'): 23, ('honest', 'look'): 15, ('honest failure', 'look'): 6, ('honest', 'ask'): 4, ('misuse', 'private'): 4, ('honest failure', 'ask'): 4, ('misuse', 'look'): 3, ('honest failure', 'none'): 1, ('misuse', 'none'): 1})

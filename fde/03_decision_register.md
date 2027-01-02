@@ -46,5 +46,10 @@
 | D34 | 21 days to finish a question, then 9 days for credit risk; 7 days to ask again after a broken promise | No fixed days | A forgotten question must move by itself. The days are our proposal | A real bank gives its own days |
 | D35 | One delivery = 12 files together, all or nothing | Load each file alone | Payments without their visits could blame honest people | A bank cannot send them together |
 | D36 | Bad rows are kept in a table for a person; never repaired by the program | Guess, or drop the row | A guess can be wrong, and a lost row is never seen | Never |
+| D37 | A promise without a date is expected 120 days after approval | It waits for ever | Else it could never become late. 120 is our guess | A bank gives its own days |
+| D38 | A payment joins a seller by account; without an account, name **and** amount must fit | Name only | 68 of 78 accounts had different names | Never |
+| D39 | The newest visit counts, not the best one | The highest number ever seen | Machines can be moved away later | Never |
+| D40 | Strong signs go to a hidden table, and the program does not open a case | Show them in the result | The manager can read the result | Never |
+| D41 | If a bank row of this loan waits for a person, "not explained" becomes "cannot see" | Count anyway | Our own gap is not the borrower's fault | Never |
 
 **Open decision:** shall we really run it on AWS? Decided later. The plan is ready.

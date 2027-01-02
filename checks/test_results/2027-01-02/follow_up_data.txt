@@ -1,0 +1,9 @@
+Pass | Every row of the three months fits the tables | yes
+Pass | Every question ends as the answers say | 45 of 45
+Pass | The database refuses only the wrong actions | A035: this person does not see the question; A069: this person does not see the question; A092: new row for relation "follow_ups" violates check const
+Pass | The clock moves only forgotten questions | 21 moves
+Pass | History kept every accepted action | 161 lines
+Pass | The manager sees the normal question, but not the private case | ['1', '0', '0']
+Pass | Four secret loans have no question at all | ['0']
+Pass | No row is lost | [3679, 777, 1360, 1037, 53]
+8 of 8 passed
